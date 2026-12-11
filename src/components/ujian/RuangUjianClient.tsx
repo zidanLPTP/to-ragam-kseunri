@@ -400,6 +400,33 @@ export function RuangUjianClient({ sesiId }: RuangUjianClientProps) {
     };
   }, [jadwalkanSimpanServer, jawabanPeserta, raguRagu, statusUjian]);
 
+  // Proteksi ringan anti-inspect (klik kanan & shortcut DevTools) saat ujian berlangsung
+  useEffect(() => {
+    if (statusUjian !== "berlangsung") return;
+
+    function cegahKlikKanan(e: MouseEvent) {
+      e.preventDefault();
+    }
+
+    function cegahShortcutDevTools(e: KeyboardEvent) {
+      const tombol = e.key.toUpperCase();
+      if (
+        e.key === "F12" ||
+        (e.ctrlKey && e.shiftKey && (tombol === "I" || tombol === "J" || tombol === "C")) ||
+        (e.ctrlKey && tombol === "U")
+      ) {
+        e.preventDefault();
+      }
+    }
+
+    document.addEventListener("contextmenu", cegahKlikKanan);
+    document.addEventListener("keydown", cegahShortcutDevTools);
+    return () => {
+      document.removeEventListener("contextmenu", cegahKlikKanan);
+      document.removeEventListener("keydown", cegahShortcutDevTools);
+    };
+  }, [statusUjian]);
+
   function pilihJawaban(idSoal: string, huruf: string) {
     const jawabanBaru = { ...jawabanPeserta, [idSoal]: huruf };
     setJawabanPeserta(jawabanBaru);

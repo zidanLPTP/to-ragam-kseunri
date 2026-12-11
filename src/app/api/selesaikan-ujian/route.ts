@@ -93,6 +93,13 @@ export async function POST(request: Request) {
       );
     }
 
+    if (sesi.status_ujian === "selesai") {
+      return NextResponse.json(
+        { pesan: "Ujian ini sudah selesai dan skor telah dikunci." },
+        { status: 409 }
+      );
+    }
+
     const { data: peserta } = await supabase
       .from("peserta")
       .select("nama_lengkap, asal_sma")

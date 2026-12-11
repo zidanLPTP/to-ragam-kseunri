@@ -4,11 +4,8 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import {
   ArrowRight,
-  Award,
   BookOpen,
   CheckCircle2,
-  CloudCheck,
-  CloudOff,
   Home,
 } from "lucide-react";
 import type {
@@ -117,19 +114,8 @@ export function KartuRaporUtbk({ sesiId, dataAwal }: KartuRaporUtbkProps) {
         >
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-center">
             <div>
-              <span
-                className="inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold"
-                style={{
-                  backgroundColor: "var(--warna-primer-lembut)",
-                  color: "var(--warna-primer)",
-                }}
-              >
-                <Award className="h-3.5 w-3.5" />
-                Rapor Hasil Try Out UTBK-SNBT
-              </span>
-
               <h1
-                className="mt-3 text-2xl font-bold tracking-tight sm:text-3xl"
+                className="text-2xl font-bold tracking-tight sm:text-3xl"
                 style={{ color: "var(--warna-teks-utama)" }}
               >
                 {dataRapor.nama_lengkap}
@@ -158,29 +144,6 @@ export function KartuRaporUtbk({ sesiId, dataAwal }: KartuRaporUtbkProps) {
                   <strong className="angka-tabular">
                     {dataRapor.jumlah_benar_total} / 170
                   </strong>
-                </span>
-
-                <span
-                  className="inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5"
-                  style={{
-                    backgroundColor: "var(--warna-latar-utama)",
-                    color: "var(--warna-teks-sekunder)",
-                  }}
-                >
-                  {dataRapor.status_sinkron_sheets ? (
-                    <>
-                      <CloudCheck
-                        className="h-4 w-4"
-                        style={{ color: "var(--warna-primer)" }}
-                      />
-                      Tersinkron ke Google Sheets
-                    </>
-                  ) : (
-                    <>
-                      <CloudOff className="h-4 w-4" />
-                      Tersimpan di Sesi Lokal
-                    </>
-                  )}
                 </span>
               </div>
             </div>
