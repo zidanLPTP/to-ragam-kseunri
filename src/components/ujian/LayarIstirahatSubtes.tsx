@@ -78,7 +78,7 @@ export function LayarIstirahatSubtes({
             className="mt-1 text-lg font-bold"
             style={{ color: "var(--warna-teks-utama)" }}
           >
-            {subtesBerikutnya.kode} &mdash; {subtesBerikutnya.nama}
+            {subtesBerikutnya.kode} - {subtesBerikutnya.nama}
           </h2>
 
           <div

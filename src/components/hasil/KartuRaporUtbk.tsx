@@ -229,7 +229,7 @@ export function KartuRaporUtbk({ sesiId, dataAwal }: KartuRaporUtbkProps) {
                       className="font-semibold"
                       style={{ color: "var(--warna-teks-utama)" }}
                     >
-                      {kode} &mdash; {NAMA_SUBTES[kode]}
+                      {kode} - {NAMA_SUBTES[kode]}
                     </span>
                     <span
                       className="angka-tabular font-bold"

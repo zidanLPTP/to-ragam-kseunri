@@ -182,7 +182,7 @@ export function DaftarPembahasanSubtes({
               className="text-base font-bold sm:text-lg"
               style={{ color: "var(--warna-teks-utama)" }}
             >
-              {subtesAktif.kode} &mdash; {subtesAktif.nama}
+              {subtesAktif.kode} - {subtesAktif.nama}
             </h1>
 
             <div className="flex flex-wrap gap-2">

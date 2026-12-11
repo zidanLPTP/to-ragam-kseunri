@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "TryOut PKSE UNRI — Simulasi UTBK-SNBT",
+  title: "TryOut PKSE UNRI | Simulasi UTBK-SNBT",
   description:
     "Simulasi Try Out UTBK-SNBT PKSE UNRI berisi 170 soal dalam 7 subtes lengkap dengan rapor skor dan pembahasan.",
   icons: {
@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     apple: "/apple-touch-icon.png",
   },
   openGraph: {
-    title: "TryOut PKSE UNRI — Simulasi UTBK-SNBT",
+    title: "TryOut PKSE UNRI | Simulasi UTBK-SNBT",
     description:
       "Simulasi Try Out UTBK-SNBT PKSE UNRI berisi 170 soal dalam 7 subtes lengkap dengan rapor skor dan pembahasan.",
     images: ["/images/og-tryout.png"],
