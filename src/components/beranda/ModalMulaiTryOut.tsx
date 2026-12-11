@@ -85,7 +85,11 @@ export function ModalMulaiTryOut({
         // Abaikan jika localStorage tidak tersedia
       }
 
-      router.push(`/ujian/${data.sesi_id}`);
+      if (data.sudah_selesai) {
+        router.push(`/hasil/${data.sesi_id}`);
+      } else {
+        router.push(`/ujian/${data.sesi_id}`);
+      }
     } catch {
       setPesanError("Koneksi bermasalah. Periksa internet Anda lalu coba lagi.");
       setSedangMemuat(false);

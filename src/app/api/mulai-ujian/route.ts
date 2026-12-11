@@ -77,12 +77,11 @@ export async function POST(request: Request) {
     if (daftarPeserta && daftarPeserta.length > 0) {
       pesertaId = daftarPeserta[0].id;
 
-      // Cek apakah peserta memiliki sesi ujian yang belum selesai
-      const { data: sesiAktif, error: errorCariSesi } = await supabase
+      // Cek sesi ujian terbaru milik peserta (baik yang berlangsung maupun sudah selesai)
+      const { data: sesiTerbaru, error: errorCariSesi } = await supabase
         .from("sesi_ujian")
         .select("id, subtes_aktif, paket_id, status_ujian")
         .eq("peserta_id", pesertaId)
-        .neq("status_ujian", "selesai")
         .order("diperbarui_pada", { ascending: false })
         .limit(1);
 
@@ -93,10 +92,11 @@ export async function POST(request: Request) {
         );
       }
 
-      if (sesiAktif && sesiAktif.length > 0) {
-        const sesi = sesiAktif[0];
+      if (sesiTerbaru && sesiTerbaru.length > 0) {
+        const sesi = sesiTerbaru[0];
         return NextResponse.json({
           dipulihkan: true,
+          sudah_selesai: sesi.status_ujian === "selesai",
           mode_simulasi: false,
           sesi_id: sesi.id,
           subtes_aktif: sesi.subtes_aktif,
