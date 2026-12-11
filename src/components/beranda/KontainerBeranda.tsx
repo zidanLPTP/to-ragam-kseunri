@@ -112,9 +112,10 @@ export function KontainerBeranda({ manifest }: KontainerBerandaProps) {
                 className="mt-4 max-w-2xl text-base leading-relaxed sm:text-lg"
                 style={{ color: "var(--warna-teks-sekunder)" }}
               >
-                {manifest.deskripsi} Dilengkapi sistem penguncian subtes (
-                <em>subtest-locking</em>), jeda istirahat antar-subtes, serta
-                penilaian bobot soal skala UTBK 200–1000.
+                Platform simulasi UTBK-SNBT resmi untuk siswa binaan{" "}
+                <strong>Ragam PKSE UNRI</strong>. Berisi 170 soal dalam 7
+                subtes lengkap dengan penilaian skala UTBK 200&ndash;1000, jeda
+                istirahat antar-subtes, serta pembahasan terperinci.
               </p>
 
               <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
