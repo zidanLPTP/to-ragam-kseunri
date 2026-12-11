@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <rect x="4" y="4" width="40" height="40" rx="12" fill="#EBF4EE"/>
+  <path d="M12 14C12 12.8954 12.8954 12 14 12H24V34H14C12.8954 34 12 33.1046 12 32V14Z" fill="#FFFFFF" stroke="#2E8B57" stroke-width="2.2"/>
+  <path d="M36 14C36 12.8954 35.1046 12 34 12H24V34H34C35.1046 34 36 33.1046 36 32V14Z" fill="#FFFFFF" stroke="#2E8B57" stroke-width="2.2"/>
+  <path d="M15.5 17.5H20.5M15.5 22H20.5M27.5 17.5H32.5M27.5 22H32.5" stroke="#2E8B57" stroke-width="2" stroke-linecap="round"/>
+  <rect x="23" y="25" width="16" height="11" rx="3" fill="#2E8B57"/>
+  <text x="31" y="33" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="7.5" font-weight="700">ID</text>
+</svg>

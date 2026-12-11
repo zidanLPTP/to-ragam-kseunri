@@ -98,12 +98,20 @@ export function LayarPilihSubtes({
                     )}
                   </div>
 
-                  <h2
-                    className="mt-3 text-base font-bold"
-                    style={{ color: "var(--warna-teks-utama)" }}
-                  >
-                    {subtes.urutan}. {subtes.nama}
-                  </h2>
+                  <div className="mt-3 flex items-center gap-3">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={`/images/subtes/${subtes.kode.toLowerCase()}.svg`}
+                      alt={`Ikon ${subtes.nama}`}
+                      className="h-10 w-10 shrink-0 rounded-xl object-contain"
+                    />
+                    <h2
+                      className="text-base font-bold"
+                      style={{ color: "var(--warna-teks-utama)" }}
+                    >
+                      {subtes.urutan}. {subtes.nama}
+                    </h2>
+                  </div>
 
                   <div
                     className="mt-2 flex items-center gap-4 text-xs"

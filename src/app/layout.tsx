@@ -5,6 +5,16 @@ export const metadata: Metadata = {
   title: "TryOut PKSE UNRI — Simulasi UTBK-SNBT",
   description:
     "Simulasi Try Out UTBK-SNBT PKSE UNRI berisi 170 soal dalam 7 subtes lengkap dengan rapor skor dan pembahasan.",
+  icons: {
+    icon: "/favicon.ico",
+    apple: "/apple-touch-icon.png",
+  },
+  openGraph: {
+    title: "TryOut PKSE UNRI — Simulasi UTBK-SNBT",
+    description:
+      "Simulasi Try Out UTBK-SNBT PKSE UNRI berisi 170 soal dalam 7 subtes lengkap dengan rapor skor dan pembahasan.",
+    images: ["/images/og-tryout.png"],
+  },
 };
 
 export default function RootLayout({

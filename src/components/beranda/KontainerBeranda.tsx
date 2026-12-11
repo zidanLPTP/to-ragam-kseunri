@@ -7,7 +7,6 @@ import {
   CheckCircle2,
   Clock,
   FileText,
-  GraduationCap,
   Lock,
   ShieldAlert,
 } from "lucide-react";
@@ -70,12 +69,12 @@ export function KontainerBeranda({ manifest }: KontainerBerandaProps) {
       >
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
           <div className="flex items-center gap-2.5">
-            <div
-              className="flex h-9 w-9 items-center justify-center rounded-xl text-white"
-              style={{ backgroundColor: "var(--warna-primer)" }}
-            >
-              <GraduationCap className="h-5 w-5" />
-            </div>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/logo-pkse-unri.svg"
+              alt="Logo PKSE UNRI"
+              className="h-9 w-9 rounded-xl object-contain"
+            />
             <span
               className="text-base font-bold tracking-tight sm:text-lg"
               style={{ color: "var(--warna-teks-utama)" }}

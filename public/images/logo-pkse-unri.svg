@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="#EBF4EE" stroke="#2E8B57" stroke-width="5"/>
+  <!-- Buku Terbuka -->
+  <path d="M28 84C28 80.6863 30.6863 78 34 78H60V98H34C30.6863 98 28 95.3137 28 92V84Z" fill="#2E8B57"/>
+  <path d="M100 84C100 80.6863 97.3137 78 94 78H68V98H94C97.3137 98 100 95.3137 100 92V84Z" fill="#236E44"/>
+  <path d="M32 74C42 70 54 71 64 77C74 71 86 70 96 74V88C86 84 74 85 64 91C54 85 42 84 32 88V74Z" fill="#FFFFFF" stroke="#2E8B57" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Obor / Bintang Prestasi -->
+  <path d="M64 24L68.5 36.5L81 41L68.5 45.5L64 58L59.5 45.5L47 41L59.5 36.5L64 24Z" fill="#2E8B57"/>
+  <circle cx="64" cy="41" r="5" fill="#F59E0B"/>
+  <!-- Lengkungan Perisai Akademik -->
+  <path d="M38 56C38 41.6406 49.6406 30 64 30" stroke="#2E8B57" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 6"/>
+  <path d="M90 56C90 41.6406 78.3594 30 64 30" stroke="#2E8B57" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 6"/>
+</svg>
