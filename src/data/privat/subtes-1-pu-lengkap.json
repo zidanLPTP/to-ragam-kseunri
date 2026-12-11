@@ -1,0 +1,725 @@
+{
+  "urutan": 1,
+  "kode": "PU",
+  "nama": "Penalaran Umum",
+  "jumlah_soal": 30,
+  "durasi_menit": 30,
+  "petunjuk": "Petunjuk: Pilihlah satu jawaban yang paling tepat pada setiap soal.",
+  "daftar_soal": [
+    {
+      "id_soal": "pu-01",
+      "nomor": 1,
+      "stimulus": null,
+      "pertanyaan": "Di Negara X, Angkatan bersenjata meliputi Tentara, Polisi, dan Korps Pemuda. Semua anggota Angkatan bersenjata pandai menembak dan beladiri. Yanto sangat pandai melakukan beladiri, tetapi tidak pandai menembak.\nSimpulan berdasarkan informasi tersebut adalah Yanto adalah Korps Pemuda yang tidak pandai menembak.\nManakah pernyataan berikut yang menggambarkan kualitas simpulan tersebut?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Simpulan tersebut pasti benar.",
+        "B": "Simpulan tersebut mungkin benar.",
+        "C": "Simpulan tersebut pasti salah.",
+        "D": "Simpulan tidak relevan dengan informasi yang diberikan.",
+        "E": "Simpulan tidak dapat dinilai karena informasi tidak cukup."
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. Simpulan tersebut pasti salah.\nSemua anggota Angkatan bersenjata (termasuk Korps Pemuda) pandai menembak. Yanto tidak pandai menembak, berarti Yanto bukan anggota Korps Pemuda. Simpulan pasti salah."
+    },
+    {
+      "id_soal": "pu-02",
+      "nomor": 2,
+      "stimulus": null,
+      "pertanyaan": "Seseorang akan diizinkan masuk ke dalam laboratorium jika sudah mengenakan jas putih, telah mencuci tangan, dan tidak sedang menderita penyakit menular. Ani saat ini sudah mengenakan jas putih dan telah mencuci tangan, tetapi saat ini sedang tidak cukup sehat.\nSimpulan berdasarkan informasi tersebut adalah Ani saat ini diizinkan masuk ke dalam laboratorium.\nManakah pernyataan berikut yang menggambarkan kualitas simpulan tersebut?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Simpulan tersebut pasti benar.",
+        "B": "Simpulan tersebut mungkin benar.",
+        "C": "Simpulan tersebut pasti salah.",
+        "D": "Simpulan tidak relevan dengan informasi yang diberikan.",
+        "E": "Simpulan tidak dapat dinilai karena informasi tidak cukup."
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. Simpulan tersebut pasti salah.\nSyarat masuk harus terpenuhi ketiganya. Ani sedang tidak sehat (menderita penyakit menular), sehingga syarat ketiga tidak terpenuhi. Simpulan pasti salah."
+    },
+    {
+      "id_soal": "pu-03",
+      "nomor": 3,
+      "stimulus": null,
+      "pertanyaan": "Tuberkulosis adalah penyakit menular akibat infeksi bakteri, penyakit ini umumnya menyerang paru-paru, tetapi juga dapat menyerang organ tubuh lain, seperti ginjal, tulang belakang, dan otak. Menurut WHO, sebanyak 1,5 juta orang meninggal akibat penyakit TBC di tahun 2020. Penyakit ini merupakan penyakit dengan urutan ke-13 yang paling banyak menyebabkan kematian, dan menjadi penyakit menular nomor dua yang paling mematikan setelah COVID-19.\nBerdasarkan bacaan tersebut, manakah pernyataan yang PASTI SALAH?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Lebih dari satu juta orang meninggal akibat tuberkulosis pada tahun 2020.",
+        "B": "Tuberkulosis adalah penyakit menular yang paling mematikan.",
+        "C": "Infeksi bakteri menyebabkan seseorang dapat terserang tuberkulosis pada paru-paru.",
+        "D": "Tuberkulosis penyakit berbahaya yang dapat menyerang organ ginjal dan otak.",
+        "E": "COVID-19 adalah penyakit menular yang paling mematikan."
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. Tuberkulosis adalah penyakit menular yang paling mematikan.\nBacaan menyebut TBC adalah penyakit menular nomor dua yang paling mematikan setelah COVID-19, sehingga pernyataan bahwa TBC adalah yang paling mematikan pasti salah. Pernyataan A (1,5 juta > 1 juta), C, D, dan E sesuai dengan bacaan."
+    },
+    {
+      "id_soal": "pu-04",
+      "nomor": 4,
+      "stimulus": null,
+      "pertanyaan": "Kegiatan ekstrakurikuler dilakukan di luar ruangan ketika diadakan pada hari Minggu. Jika kegiatan ekstrakurikuler dilakukan di luar ruangan, siswa mengenakan pakaian olahraga.\nSimpulan yang tepat adalah ...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Jika kegiatan tidak diadakan pada hari Minggu, siswa tidak mengenakan pakaian olahraga.",
+        "B": "Jika siswa tidak mengenakan pakaian olahraga, kegiatan ekstrakurikuler tidak diadakan pada hari Minggu.",
+        "C": "Jika kegiatan ekstrakurikuler tidak dilakukan di luar ruangan, siswa tidak mengenakan pakaian olahraga.",
+        "D": "Jika siswa mengenakan pakaian olahraga, kegiatan ekstrakurikuler diadakan pada hari Minggu.",
+        "E": "Jika kegiatan ekstrakurikuler dilakukan di luar ruangan, kegiatan tersebut tidak diadakan pada hari Minggu."
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. Jika siswa tidak mengenakan pakaian olahraga, kegiatan ekstrakurikuler tidak diadakan pada hari Minggu.\nPremis: Minggu → luar ruangan → pakaian olahraga, sehingga Minggu → pakaian olahraga. Kontraposisinya: tidak pakaian olahraga → bukan hari Minggu."
+    },
+    {
+      "id_soal": "pu-05",
+      "nomor": 5,
+      "stimulus": null,
+      "pertanyaan": "Perut buncit timbul oleh karena asupan makanan yang melebihi energi yang diperlukan untuk aktivitas fisik. Apabila Anda makan terlalu banyak, khususnya makanan yang tinggi gula dan kurang berolahraga, Anda akan mengalami penumpukan lemak pada tubuh, termasuk lemak di perut yang menimbulkan buncit.\nPerut buncit yang dibiarkan nantinya akan berdampak pada peningkatan produksi kolesterol buruk dalam darah. Tingginya kolesterol buruk tersebut kemudian akan menyebabkan penyempitan arteri yang nantinya akan meningkatkan risiko terjadinya serangan jantung.\nBerdasarkan bacaan tersebut, manakah pernyataan yang PASTI SALAH?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Kurang olahraga adalah salah satu penyebab serangan jantung.",
+        "B": "Semakin banyak konsumsi makanan tinggi gula, potensi serangan jantung semakin tinggi.",
+        "C": "Kadar kolesterol di dalam tubuh tidak mempengaruhi penyempitan arteri.",
+        "D": "Perut akan semakin buncit ketika lemak di dalam tubuh semakin banyak.",
+        "E": "Kolesterol buruk dalam tubuh dapat menyebabkan serangan jantung."
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. Kadar kolesterol di dalam tubuh tidak mempengaruhi penyempitan arteri.\nBacaan menyatakan tingginya kolesterol buruk menyebabkan penyempitan arteri, sehingga pernyataan bahwa kolesterol tidak mempengaruhi penyempitan arteri pasti salah. Pernyataan lainnya sejalan dengan rangkaian sebab-akibat dalam bacaan."
+    },
+    {
+      "id_soal": "pu-06",
+      "nomor": 6,
+      "stimulus": {
+        "instruksi": "Perhatikan teks berikut untuk menjawab soal nomor 6 – 8.",
+        "paragraf": [
+          "Pak Adi akan memberikan nilai kepada empat siswa yang mengikuti remedial mata pelajaran matematika. Berikut adalah informasi penilaiannya:",
+          "1) A mendapat nilai dua pertiga dari yang didapat C.",
+          "2) B mendapat nilai setengah dari yang didapat D.",
+          "3) C mendapat sepuluh poin lebih tinggi dari D.",
+          "4) D mendapatkan nilai sebesar 80 poin."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Berdasarkan bacaan tersebut, manakah informasi yang dibutuhkan untuk mengetahui nilai yang didapat C?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "4 saja.",
+        "B": "3 dan 4.",
+        "C": "1, 3, dan 4.",
+        "D": "2, 3, dan 4.",
+        "E": "1, 2, 3, dan 4."
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. 3 dan 4.\nC = D + 10 sehingga hanya butuh informasi 3 dan 4. C = 80 + 10 = 90."
+    },
+    {
+      "id_soal": "pu-07",
+      "nomor": 7,
+      "stimulus": {
+        "instruksi": "Perhatikan teks berikut untuk menjawab soal nomor 6 – 8.",
+        "paragraf": [
+          "Pak Adi akan memberikan nilai kepada empat siswa yang mengikuti remedial mata pelajaran matematika. Berikut adalah informasi penilaiannya:",
+          "1) A mendapat nilai dua pertiga dari yang didapat C.",
+          "2) B mendapat nilai setengah dari yang didapat D.",
+          "3) C mendapat sepuluh poin lebih tinggi dari D.",
+          "4) D mendapatkan nilai sebesar 80 poin."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Berdasarkan bacaan tersebut, manakah informasi yang dibutuhkan untuk mengetahui nilai yang didapat A?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "4 saja.",
+        "B": "3 dan 4.",
+        "C": "1, 3, dan 4.",
+        "D": "2, 3, dan 4.",
+        "E": "1, 2, 3, dan 4."
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. 1, 3, dan 4.\nA = 2/3 × C (info 1), C = D + 10 (info 3), D = 80 (info 4). Jadi butuh 1, 3, dan 4. A = 2/3 × 90 = 60."
+    },
+    {
+      "id_soal": "pu-08",
+      "nomor": 8,
+      "stimulus": {
+        "instruksi": "Perhatikan teks berikut untuk menjawab soal nomor 6 – 8.",
+        "paragraf": [
+          "Pak Adi akan memberikan nilai kepada empat siswa yang mengikuti remedial mata pelajaran matematika. Berikut adalah informasi penilaiannya:",
+          "1) A mendapat nilai dua pertiga dari yang didapat C.",
+          "2) B mendapat nilai setengah dari yang didapat D.",
+          "3) C mendapat sepuluh poin lebih tinggi dari D.",
+          "4) D mendapatkan nilai sebesar 80 poin."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Berdasarkan bacaan tersebut, urutan siswa yang mendapat nilai terendah hingga tertinggi yaitu?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "B, C, D, A",
+        "B": "B, A, C, D",
+        "C": "B, A, D, C",
+        "D": "A, B, D, C",
+        "E": "A, B, C, D"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. B, A, D, C\nD = 80, C = 90, A = 60, B = 40. Urutan terendah ke tertinggi: B (40), A (60), D (80), C (90)."
+    },
+    {
+      "id_soal": "pu-09",
+      "nomor": 9,
+      "stimulus": null,
+      "pertanyaan": "1210, 1215, 1230, 1275, …\nManakah yang tepat untuk mengisi pola barisan tersebut?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "1350",
+        "B": "1410",
+        "C": "1525",
+        "D": "1615",
+        "E": "1760"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. 1410\nSelisih: 5, 15, 45, dst. dikali 3. Selisih berikutnya 135, sehingga 1275 + 135 = 1410."
+    },
+    {
+      "id_soal": "pu-10",
+      "nomor": 10,
+      "stimulus": null,
+      "pertanyaan": "1, 3, 6, 7, 9, …, 19, 21, 42, 43.\nManakah nilai yang tepat untuk mengisi barisan tersebut?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "14",
+        "B": "15",
+        "C": "16",
+        "D": "17",
+        "E": "18"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "E",
+      "pembahasan": "Jawaban: E. 18\nPola: +2, ×2, +1, berulang. 1 → 3 (+2) → 6 (×2) → 7 (+1) → 9 (+2) → 18 (×2) → 19 (+1) → 21 (+2) → 42 (×2) → 43 (+1)."
+    },
+    {
+      "id_soal": "pu-11",
+      "nomor": 11,
+      "stimulus": null,
+      "pertanyaan": "15, 23, 19, 25, 23, 27, 27, …, …\nManakah nilai yang tepat untuk mengisi barisan tersebut?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "29 dan 30",
+        "B": "29 dan 31",
+        "C": "30 dan 31",
+        "D": "30 dan 32",
+        "E": "31 dan 32"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. 29 dan 31\nDua pola berselang-seling. Suku ganjil: 15, 19, 23, 27 (+4) dan suku genap: 23, 25, 27 (+2). Dua suku berikutnya: 27 + 2 = 29 dan 27 + 4 = 31."
+    },
+    {
+      "id_soal": "pu-12",
+      "nomor": 12,
+      "stimulus": null,
+      "pertanyaan": "3, 17, 35, 65, 99, 145, ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "168",
+        "B": "170",
+        "C": "195",
+        "D": "196",
+        "E": "197"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. 195\nSelisih: 14, 18, 30, 34, 46, … Selisih dari selisih: 4, 12, 4, 12, 4, … sehingga selisih berikutnya 46 + 4 = 50. Suku berikutnya = 145 + 50 = 195."
+    },
+    {
+      "id_soal": "pu-13",
+      "nomor": 13,
+      "stimulus": null,
+      "pertanyaan": "Jumlah panti asuhan di Kota A yang menerima donasi pada empat tahun pertama berturut-turut adalah 2, 5, 3, dan 6 panti. Pada tahun ke-6, jumlahnya menjadi 7 panti. Adapun jumlah panti asuhan di Kota B yang menerima donasi pada empat tahun pertama berturut-turut adalah 2, 1, 5, dan 4 panti. Pada tahun ke-6, jumlahnya menjadi 7 panti. Jika tren jumlah panti asuhan yang menerima donasi tersebut konsisten, berapakah jumlah panti asuhan di kota masing-masing yang menerima donasi pada tahun ke-5?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "3 dan 3",
+        "B": "3 dan 5",
+        "C": "3 dan 8",
+        "D": "4 dan 5",
+        "E": "4 dan 8"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "E",
+      "pembahasan": "Jawaban: E. 4 dan 8\nKota A: suku genap 5, 6, 7 (+1); suku ganjil 2, 3, … (+1) sehingga tahun ke-5 = 4. Kota B: suku genap 1, 4, 7 (+3); suku ganjil 2, 5, … (+3) sehingga tahun ke-5 = 8."
+    },
+    {
+      "id_soal": "pu-14",
+      "nomor": 14,
+      "stimulus": null,
+      "pertanyaan": "Nilai 20% dari 15% dari 200 adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "6",
+        "B": "7",
+        "C": "35",
+        "D": "60",
+        "E": "70"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "A",
+      "pembahasan": "Jawaban: A. 6\n0,2 × 0,15 × 200 = 6."
+    },
+    {
+      "id_soal": "pu-15",
+      "nomor": 15,
+      "stimulus": null,
+      "pertanyaan": "Nilai 12,5% dari 512 adalah .....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "2⁴",
+        "B": "2⁵",
+        "C": "2⁶",
+        "D": "2⁹",
+        "E": "2¹²"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. 2⁶\n12,5% = 1/8, sehingga 512 / 8 = 64 = 2⁶."
+    },
+    {
+      "id_soal": "pu-16",
+      "nomor": 16,
+      "stimulus": null,
+      "pertanyaan": "Perhatikan gambar berikut.\nDiketahui bahwa jumlah bilangan pada setiap baris, setiap kolom, dan setiap diagonal bernilai sama. Jika semua kotak terisi dengan angka 1 sampai 9, maka bilangan yang tepat untuk menggantikan y adalah …",
+      "tabel_soal": [
+        [
+          "2",
+          "7",
+          "6"
+        ],
+        [
+          "",
+          "x",
+          ""
+        ],
+        [
+          "",
+          "3",
+          "y"
+        ]
+      ],
+      "gambar_soal": null,
+      "opsi": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8",
+        "E": "9"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. 8\nKotak 3×3 dengan angka 1–9 memiliki jumlah tiap baris/kolom/diagonal = 15. Kolom tengah: 7 + x + 3 = 15 sehingga x = 5. Diagonal: 2 + 5 + y = 15 sehingga y = 8."
+    },
+    {
+      "id_soal": "pu-17",
+      "nomor": 17,
+      "stimulus": null,
+      "pertanyaan": "Hasil dari 35,01% dari 1230 adalah …",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "430,323",
+        "B": "430,423",
+        "C": "430,523",
+        "D": "430,623",
+        "E": "430,723"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. 430,623\n0,3501 × 1230 = 430,623."
+    },
+    {
+      "id_soal": "pu-18",
+      "nomor": 18,
+      "stimulus": null,
+      "pertanyaan": "Pada suatu perlombaan, sejumlah 0,6 dari 1/5 total peserta adalah 36 orang. Jumlah peserta 40% dari total peserta lomba adalah ...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "100",
+        "B": "110",
+        "C": "120",
+        "D": "130",
+        "E": "140"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. 120\n0,6 × 1/5 × T = 36 sehingga T = 36 × 5 / 0,6 = 300. 40% × 300 = 120."
+    },
+    {
+      "id_soal": "pu-19",
+      "nomor": 19,
+      "stimulus": null,
+      "pertanyaan": "Pak Ali adalah seorang pegawai dengan gaji bersih Rp4.050.000,00. Jika gaji tersebut dipotong PPh sebesar 10%, maka tentukan besar gaji Pak Ali sebenarnya!",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Rp3.000.000,00",
+        "B": "Rp3.500.000,00",
+        "C": "Rp4.250.000,00",
+        "D": "Rp4.500.000,00",
+        "E": "Rp4.700.000,00"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. Rp4.500.000,00\nGaji bersih = 90% × gaji sebenarnya. Gaji sebenarnya = 4.050.000 / 0,9 = Rp4.500.000."
+    },
+    {
+      "id_soal": "pu-20",
+      "nomor": 20,
+      "stimulus": null,
+      "pertanyaan": "Manakah pilihan di bawah ini yang paling baik bagi konsumen?\n(1) Diskon 20% lalu diskon 30% dari harga terakhir, lalu kena pajak 10%\n(2) Diskon 60% lalu kena pajak 50%\n(3) Kena pajak 10% lalu mendapat diskon 20% lalu diskon lagi 30% dari harga terakhir\n(4) Kena pajak 10% lalu dapat diskon 50%",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "(1) dan (3)",
+        "B": "(2)",
+        "C": "(2) dan (4)",
+        "D": "(4)",
+        "E": "(1) dan (4)"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. (4)\nFaktor harga akhir: (1) 0,8 × 0,7 × 1,1 = 0,616; (2) 0,4 × 1,5 = 0,6; (3) 1,1 × 0,8 × 0,7 = 0,616; (4) 1,1 × 0,5 = 0,55. Paling murah (paling baik bagi konsumen) adalah (4)."
+    },
+    {
+      "id_soal": "pu-21",
+      "nomor": 21,
+      "stimulus": null,
+      "pertanyaan": "Sebuah toko pecah belah memberikan diskon 30% untuk semua jenis perabot. Jika harga selusin piring setelah diskon adalah Rp105.000,00, berapakah harga selusin piring tersebut sebelum mendapatkan diskon?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Rp96.000,00",
+        "B": "Rp150.000,00",
+        "C": "Rp350.000,00",
+        "D": "Rp600.000,00",
+        "E": "Rp720.000,00"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. Rp150.000,00\n105.000 = 70% × harga normal, sehingga harga normal = 105.000 / 0,7 = Rp150.000."
+    },
+    {
+      "id_soal": "pu-22",
+      "nomor": 22,
+      "stimulus": null,
+      "pertanyaan": "Jumlah usia kakak dan adik saat ini adalah 20 tahun. Empat tahun yang lalu, usia kakak adalah dua kali usia adik. Berapakah usia adik satu tahun yang lalu?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "4 tahun",
+        "B": "5 tahun",
+        "C": "6 tahun",
+        "D": "7 tahun",
+        "E": "8 tahun"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. 7 tahun\nK + A = 20 dan K − 4 = 2(A − 4). Substitusi K = 20 − A: 16 − A = 2A − 8 sehingga A = 8. Usia adik satu tahun lalu = 7 tahun."
+    },
+    {
+      "id_soal": "pu-23",
+      "nomor": 23,
+      "stimulus": null,
+      "pertanyaan": "Komposisi untuk membuat bakso adalah 8 bagian tepung tapioka, 3 bagian bumbu-bumbu, dan 9 bagian daging sapi. Jika pembuatan bakso menggunakan 2 kilogram tepung tapioka, maka bumbu-bumbu yang dibutuhkan ... g?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "75",
+        "B": "150",
+        "C": "750",
+        "D": "1.500",
+        "E": "2.250"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. 750\nTapioka : bumbu = 8 : 3. 2 kg / bumbu = 8/3 sehingga bumbu = 0,75 kg = 750 gram."
+    },
+    {
+      "id_soal": "pu-24",
+      "nomor": 24,
+      "stimulus": null,
+      "pertanyaan": "Campuran kopi, gula, dan susu digunakan dalam pembuatan minuman kafelate dengan perbandingan 3 : 5 : 4. Jika berat kopi dalam campuran tersebut adalah 45 gram, berapa berat minuman kafelate yang dihasilkan?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "120 gram",
+        "B": "150 gram",
+        "C": "180 gram",
+        "D": "200 gram",
+        "E": "210 gram"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. 180 gram\nTotal perbandingan = 3 + 5 + 4 = 12. Berat total = (45 / 3) × 12 = 180 gram."
+    },
+    {
+      "id_soal": "pu-25",
+      "nomor": 25,
+      "stimulus": null,
+      "pertanyaan": "Pompa P menyelesaikan pengurasan kolam tiap 18 menit sekali dan pompa Q tiap 24 menit sekali. Kedua pompa mulai bekerja pukul 10.00. Pada pukul berapa keduanya menyelesaikan pengurasan kolam pada waktu yang sama untuk pertama kalinya sejak mulai bekerja?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "10.48",
+        "B": "10.54",
+        "C": "11.00",
+        "D": "11.12",
+        "E": "11.18"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. 11.12\nKPK(18, 24) = 72 menit = 1 jam 12 menit. 10.00 + 1 jam 12 menit = 11.12."
+    },
+    {
+      "id_soal": "pu-26",
+      "nomor": 26,
+      "stimulus": null,
+      "pertanyaan": "Seorang pekerja A dapat memotong rumput di suatu lahan dengan luas x m² dalam waktu ±6 jam. Sementara itu, pekerja B dapat menyelesaikan pekerjaan yang sama dalam waktu ±4 jam. Jika kedua pekerja tersebut bekerja bersama-sama memotong rumput di lahan dengan luas x m², maka waktu yang diperlukan untuk memotong rumput di lahan tersebut adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "2 jam",
+        "B": "2,4 jam",
+        "C": "3 jam",
+        "D": "3,6 jam",
+        "E": "4 jam"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. 2,4 jam\nLaju gabungan = 1/6 + 1/4 = 5/12 pekerjaan per jam. Waktu = 12/5 = 2,4 jam."
+    },
+    {
+      "id_soal": "pu-27",
+      "nomor": 27,
+      "stimulus": null,
+      "pertanyaan": "Taman bermain X melakukan penjualan tiket penuh dan tiket terpisah. Keuntungan tiket penuh 1/4 dari tiket terpisah. Berikut penjualan kedua tiket pada lima hari berturut-turut.\nPada hari apakah taman bermain X mendapatkan keuntungan TERTINGGI?",
+      "tabel_soal": [
+        [
+          "Hari",
+          "Tiket Penuh",
+          "Tiket Terpisah"
+        ],
+        [
+          "Senin",
+          "56",
+          "40"
+        ],
+        [
+          "Selasa",
+          "32",
+          "50"
+        ],
+        [
+          "Rabu",
+          "36",
+          "50"
+        ],
+        [
+          "Kamis",
+          "52",
+          "45"
+        ],
+        [
+          "Jumat",
+          "60",
+          "35"
+        ]
+      ],
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Senin",
+        "B": "Selasa",
+        "C": "Rabu",
+        "D": "Kamis",
+        "E": "Jumat"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. Rabu\nMisalkan keuntungan tiket penuh = 1 satuan, tiket terpisah = 4 satuan. Senin: 56 + 40×4 = 216; Selasa: 32 + 50×4 = 232; Rabu: 36 + 50×4 = 236; Kamis: 52 + 45×4 = 232; Jumat: 60 + 35×4 = 200. Tertinggi pada hari Rabu."
+    },
+    {
+      "id_soal": "pu-28",
+      "nomor": 28,
+      "stimulus": null,
+      "pertanyaan": "Nilai Proyek sains terdiri dari desain dan demo. Setiap komponen memiliki bobot maksimum berbeda dan nilai total ditentukan dari akumulasi langsung kedua komponen. Berdasarkan skala maksimumnya (Desain 200, Demo 80), siswa manakah yang memperoleh nilai proyek sains TERENDAH?",
+      "tabel_soal": [
+        [
+          "Siswa",
+          "Desain (200)",
+          "Demo (80)"
+        ],
+        [
+          "F",
+          "85%",
+          "40%"
+        ],
+        [
+          "G",
+          "80%",
+          "72%"
+        ],
+        [
+          "H",
+          "90%",
+          "55%"
+        ],
+        [
+          "I",
+          "70%",
+          "60%"
+        ],
+        [
+          "J",
+          "75%",
+          "75%"
+        ]
+      ],
+      "gambar_soal": null,
+      "opsi": {
+        "A": "F",
+        "B": "G",
+        "C": "H",
+        "D": "I",
+        "E": "J"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. I\nNilai = % desain × 200 + % demo × 80. F = 170 + 32 = 202; G = 160 + 57,6 = 217,6; H = 180 + 44 = 224; I = 140 + 48 = 188; J = 150 + 60 = 210. Terendah adalah I."
+    },
+    {
+      "id_soal": "pu-29",
+      "nomor": 29,
+      "stimulus": null,
+      "pertanyaan": "Dalam pemilihan duta sekolah, nilai akhir peserta ditentukan dengan menjumlahkan nilai wawasan dan nilai sikap. Bobot nilai wawasan adalah 55%, sedangkan nilai sikap adalah 45%. Berikut adalah nilai lima peserta dalam pemilihan tersebut.\nDi antara kelima peserta tersebut, siapakah yang mendapatkan nilai akhir PALING TINGGI?",
+      "tabel_soal": [
+        [
+          "Nama Peserta",
+          "Nilai Wawasan",
+          "Nilai Sikap"
+        ],
+        [
+          "P",
+          "60",
+          "90"
+        ],
+        [
+          "Q",
+          "70",
+          "90"
+        ],
+        [
+          "R",
+          "80",
+          "90"
+        ],
+        [
+          "S",
+          "90",
+          "80"
+        ],
+        [
+          "T",
+          "90",
+          "70"
+        ]
+      ],
+      "gambar_soal": null,
+      "opsi": {
+        "A": "P",
+        "B": "Q",
+        "C": "R",
+        "D": "S",
+        "E": "T"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. S\nNilai akhir = 0,55 × wawasan + 0,45 × sikap. P = 81; Q = 79; R = 84,5; S = 85,5; T = 81. Tertinggi adalah S."
+    },
+    {
+      "id_soal": "pu-30",
+      "nomor": 30,
+      "stimulus": null,
+      "pertanyaan": "Berikut adalah data jumlah pengguna tiga merek ponsel (A, B, C) di Desa Sukamiksu selama lima tahun terakhir.\nBerdasarkan data tersebut, berapa persentase peningkatan jumlah pengguna ponsel A pada tahun ke-3 dibanding tahun sebelumnya?",
+      "tabel_soal": [
+        [
+          "Merek",
+          "Ke-1",
+          "Ke-2",
+          "Ke-3",
+          "Ke-4",
+          "Ke-5"
+        ],
+        [
+          "A",
+          "250",
+          "150",
+          "180",
+          "220",
+          "280"
+        ],
+        [
+          "B",
+          "275",
+          "250",
+          "270",
+          "275",
+          "310"
+        ],
+        [
+          "C",
+          "200",
+          "280",
+          "320",
+          "380",
+          "420"
+        ]
+      ],
+      "gambar_soal": null,
+      "opsi": {
+        "A": "10%",
+        "B": "15%",
+        "C": "20%",
+        "D": "25%",
+        "E": "30%"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. 20%\nPonsel A: tahun ke-2 = 150 dan tahun ke-3 = 180. Peningkatan = (180 − 150) / 150 × 100% = 20%."
+    }
+  ]
+}

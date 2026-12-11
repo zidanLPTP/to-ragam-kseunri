@@ -1,0 +1,464 @@
+{
+  "urutan": 2,
+  "kode": "PPU",
+  "nama": "Pengetahuan dan Pemahaman Umum",
+  "jumlah_soal": 20,
+  "durasi_menit": 20,
+  "petunjuk": "Petunjuk: Pilihlah satu jawaban yang paling tepat. Nomor dalam tanda kurung pada bacaan menunjukkan nomor kalimat.",
+  "daftar_soal": [
+    {
+      "id_soal": "ppu-01",
+      "nomor": 1,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 1 – 3",
+        "paragraf": [
+          "(1) Manisan Cianjur lahir pada tahun 1950-an. (2) Bukan berasal dari orang-orang pribumi, ide untuk membuat manisan buah khas Cianjur justru muncul dari orang-orang keturunan Tionghoa yang hidup di Indonesia. (3) Nyonya Tan-lah yang menjadi pelopornya.",
+          "(4) Dulunya Cianjur ditanami banyak pohon kapas. (5) Namun, seiring berjalannya waktu, orang-orang Tionghoa yang datang mulai menanami lahan-lahan kosong dengan pohon mangga dan murbei. (6) Produksi buah yang melimpah menjadikan buah mangga dan murbei banyak berjatuhan dan berakhir busuk di atas tanah. (7) Melihat hal tersebut, mereka kemudian mencoba untuk [...] buah-buahan yang sudah [...] dengan menggunakan campuran air, gula, dan garam, lalu dijadikan manisan. (8) Setelah sekian lama, barulah muncul inovasi manisan dari berbagai buah, mulai dari buah pala, salak, dan sebagainya. (9) Buah yang sudah dijadikan manisan dapat disimpan di suhu ruangan hingga seminggu lamanya."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Kalimat yang mengandung makna lain dari yang tertulis adalah ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "kalimat (1)",
+        "B": "kalimat (3)",
+        "C": "kalimat (4)",
+        "D": "kalimat (8)",
+        "E": "kalimat (9)"
+      }
+    },
+    {
+      "id_soal": "ppu-02",
+      "nomor": 2,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 1 – 3",
+        "paragraf": [
+          "(1) Manisan Cianjur lahir pada tahun 1950-an. (2) Bukan berasal dari orang-orang pribumi, ide untuk membuat manisan buah khas Cianjur justru muncul dari orang-orang keturunan Tionghoa yang hidup di Indonesia. (3) Nyonya Tan-lah yang menjadi pelopornya.",
+          "(4) Dulunya Cianjur ditanami banyak pohon kapas. (5) Namun, seiring berjalannya waktu, orang-orang Tionghoa yang datang mulai menanami lahan-lahan kosong dengan pohon mangga dan murbei. (6) Produksi buah yang melimpah menjadikan buah mangga dan murbei banyak berjatuhan dan berakhir busuk di atas tanah. (7) Melihat hal tersebut, mereka kemudian mencoba untuk [...] buah-buahan yang sudah [...] dengan menggunakan campuran air, gula, dan garam, lalu dijadikan manisan. (8) Setelah sekian lama, barulah muncul inovasi manisan dari berbagai buah, mulai dari buah pala, salak, dan sebagainya. (9) Buah yang sudah dijadikan manisan dapat disimpan di suhu ruangan hingga seminggu lamanya."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Kalimat (7) dalam bacaan tersebut akan menjadi bermakna bila dilengkapi dengan kata-kata ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "menyimpan; matang",
+        "B": "mengemas; ranum",
+        "C": "mengawetkan; masak",
+        "D": "membersihkan; mengkal",
+        "E": "memotong; tua"
+      }
+    },
+    {
+      "id_soal": "ppu-03",
+      "nomor": 3,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 1 – 3",
+        "paragraf": [
+          "(1) Manisan Cianjur lahir pada tahun 1950-an. (2) Bukan berasal dari orang-orang pribumi, ide untuk membuat manisan buah khas Cianjur justru muncul dari orang-orang keturunan Tionghoa yang hidup di Indonesia. (3) Nyonya Tan-lah yang menjadi pelopornya.",
+          "(4) Dulunya Cianjur ditanami banyak pohon kapas. (5) Namun, seiring berjalannya waktu, orang-orang Tionghoa yang datang mulai menanami lahan-lahan kosong dengan pohon mangga dan murbei. (6) Produksi buah yang melimpah menjadikan buah mangga dan murbei banyak berjatuhan dan berakhir busuk di atas tanah. (7) Melihat hal tersebut, mereka kemudian mencoba untuk [...] buah-buahan yang sudah [...] dengan menggunakan campuran air, gula, dan garam, lalu dijadikan manisan. (8) Setelah sekian lama, barulah muncul inovasi manisan dari berbagai buah, mulai dari buah pala, salak, dan sebagainya. (9) Buah yang sudah dijadikan manisan dapat disimpan di suhu ruangan hingga seminggu lamanya."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Kalimat Pegawai tersebut tertidur tadi pagi selama dua jam memiliki pola kalimat yang sama dengan kalimat ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "(2)",
+        "B": "(5)",
+        "C": "(6)",
+        "D": "(8)",
+        "E": "(9)"
+      }
+    },
+    {
+      "id_soal": "ppu-04",
+      "nomor": 4,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 4 – 6",
+        "paragraf": [
+          "(1) Teknologi informasi dan komunikasi (TIK) dalam dunia pendidikan saat ini memiliki peran yang sangat penting. (2) Sebagai infrastruktur pembelajaran, teknologi membantu mengubah materi pembelajaran konvensional menjadi format digital. (3) Hal ini membuat proses pembelajaran dapat dilakukan di mana saja, kapan saja, dan memungkinkan siswa untuk belajar mandiri. (4) Saat senggang dan berada di tempat umum, mereka masih bisa belajar melalui ponsel pintar maupun gawai lainnya. (5) Mereka dapat dengan mudah mengakses sumber belajarnya.",
+          "(6) Selain itu, TIK memungkinkan pengembangan pembelajaran yang interaktif, menarik, dan efektif. (7) Peserta didik dapat mengakses aplikasi, simulasi, dan permainan edukatif untuk memahami konsep dengan cara yang lebih praktis dan menyenangkan. (8) Adanya platform e-learning memungkinkan peserta didik untuk mengikuti berbagai kursus daring, mengakses materi pembelajaran dan sumber belajar lain, dan konsultasi dengan guru dapat dilakukan tanpa dibatasi ruang dan waktu."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Hubungan kata pembelajaran dan kata teknologi sama dengan hubungan kata penerangan dan kata ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "cahaya",
+        "B": "jalan",
+        "C": "mobil",
+        "D": "sinar",
+        "E": "lampu"
+      }
+    },
+    {
+      "id_soal": "ppu-05",
+      "nomor": 5,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 4 – 6",
+        "paragraf": [
+          "(1) Teknologi informasi dan komunikasi (TIK) dalam dunia pendidikan saat ini memiliki peran yang sangat penting. (2) Sebagai infrastruktur pembelajaran, teknologi membantu mengubah materi pembelajaran konvensional menjadi format digital. (3) Hal ini membuat proses pembelajaran dapat dilakukan di mana saja, kapan saja, dan memungkinkan siswa untuk belajar mandiri. (4) Saat senggang dan berada di tempat umum, mereka masih bisa belajar melalui ponsel pintar maupun gawai lainnya. (5) Mereka dapat dengan mudah mengakses sumber belajarnya.",
+          "(6) Selain itu, TIK memungkinkan pengembangan pembelajaran yang interaktif, menarik, dan efektif. (7) Peserta didik dapat mengakses aplikasi, simulasi, dan permainan edukatif untuk memahami konsep dengan cara yang lebih praktis dan menyenangkan. (8) Adanya platform e-learning memungkinkan peserta didik untuk mengikuti berbagai kursus daring, mengakses materi pembelajaran dan sumber belajar lain, dan konsultasi dengan guru dapat dilakukan tanpa dibatasi ruang dan waktu."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Kata yang memiliki makna lebih sempit dari kata teknologi dalam kalimat (2) adalah ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "komputer",
+        "B": "modern",
+        "C": "ilmu",
+        "D": "teknis",
+        "E": "prosedur"
+      }
+    },
+    {
+      "id_soal": "ppu-06",
+      "nomor": 6,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 4 – 6",
+        "paragraf": [
+          "(1) Teknologi informasi dan komunikasi (TIK) dalam dunia pendidikan saat ini memiliki peran yang sangat penting. (2) Sebagai infrastruktur pembelajaran, teknologi membantu mengubah materi pembelajaran konvensional menjadi format digital. (3) Hal ini membuat proses pembelajaran dapat dilakukan di mana saja, kapan saja, dan memungkinkan siswa untuk belajar mandiri. (4) Saat senggang dan berada di tempat umum, mereka masih bisa belajar melalui ponsel pintar maupun gawai lainnya. (5) Mereka dapat dengan mudah mengakses sumber belajarnya.",
+          "(6) Selain itu, TIK memungkinkan pengembangan pembelajaran yang interaktif, menarik, dan efektif. (7) Peserta didik dapat mengakses aplikasi, simulasi, dan permainan edukatif untuk memahami konsep dengan cara yang lebih praktis dan menyenangkan. (8) Adanya platform e-learning memungkinkan peserta didik untuk mengikuti berbagai kursus daring, mengakses materi pembelajaran dan sumber belajar lain, dan konsultasi dengan guru dapat dilakukan tanpa dibatasi ruang dan waktu."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Frasa mengikuti berbagai kursus daring, mengakses materi pembelajaran dan sumber belajar lain, dan konsultasi dengan guru dapat dilakukan pada kalimat (8) dapat diperbaiki menjadi ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "mengikuti berbagai kursus daring, materi pembelajaran dan sumber belajar lain dapat diakses, dan konsultasi dengan guru dapat dilakukan",
+        "B": "berbagai kursus daring dapat diikuti, mengakses materi pembelajaran dan sumber belajar lain, dan konsultasi dengan guru dapat dilakukan",
+        "C": "mengikuti berbagai kursus daring, materi pembelajaran dan sumber belajar lain dapat diakses, dan melakukan konsultasi dengan guru",
+        "D": "berbagai kursus daring dapat diikuti, materi pembelajaran dan sumber belajar lain dapat diakses, dan melakukan konsultasi dengan guru",
+        "E": "mengikuti berbagai kursus daring, mengakses materi pembelajaran dan sumber belajar lain, dan melakukan konsultasi dengan guru"
+      }
+    },
+    {
+      "id_soal": "ppu-07",
+      "nomor": 7,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 7",
+        "paragraf": [
+          "(1) Sekolah-sekolah di Jepang kesulitan menemukan guru yang fasih berbahasa Inggris. (2) Mereka juga kekurangan dana untuk menyewa pengajar bahasa yang terlatih. (3) Oleh karena itu, beberapa sekolah dasar dan menengah di Jepang beralih ke teknologi untuk meningkatkan kemampuan bahasa Inggris murid-murid mereka. (4) Salah satunya bagi yang memperkenalkan robot pintar di kelas.",
+          "(5) Robot yang mampu berbicara bahasa Inggris akan ditempatkan di dalam 500 kelas di Jepang untuk meningkatkan kemampuan bahasa Inggris siswa dan guru. (6) Kementerian Pendidikan Jepang telah merencanakan proyek percontohan dengan dana sekitar Rp32 miliar. (7) Robot dengan kecerdasan buatan sudah tersedia di pasaran dengan bermacam-macam fungsi.",
+          "(8) Sebagai contoh, mereka dapat mengecek pelafalan bahasa Inggris setiap murid. (9) Langkah tersebut dilakukan menjelang perubahan kurikulum nasional Jepang yang mengharuskan anak-anak berusia sepuluh tahun untuk belajar bahasa Inggris. (10) Saat ini kelas bahasa Inggris hanya wajib untuk siswa berusia 12 – 15 tahun."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Kalimat yang tidak logis dalam bacaan tersebut adalah kalimat ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "(4)",
+        "B": "(5)",
+        "C": "(8)",
+        "D": "(9)",
+        "E": "(10)"
+      }
+    },
+    {
+      "id_soal": "ppu-08",
+      "nomor": 8,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 8 – 10",
+        "paragraf": [
+          "(1) Aliran sungai di Desa Jalo dijadikan sebagai lubuk larangan untuk melindungi ikan lampam (Osteochilus harrisoni). (2) Keberadaan ikan lampam di sungai tersebut merupakan ciri khas Desa Jalo. (3) Ikan lampam termasuk ikan perairan umum yang mempunyai nilai ekonomi tinggi dan layak dibudidayakan. (4) Selain untuk konsumsi, masyarakat juga memanfaatkan ikan lampam sebagai ikan hias. (5) Hasil penelitian menunjukkan bahwa ikan lampam merupakan salah satu ikan yang mempunyai nilai ekonomis. (6) Lubuk larangan merupakan kawasan terlarang karena merupakan tempat berkumpulnya ikan. (7) Lubuk larangan didirikan atas kesepakatan bersama untuk membentuk kearifan lingkungan. (8) Pada dasarnya, alam telah menyediakan material yang dapat digunakan manusia untuk melanjutkan kehidupannya dari generasi ke generasi. (9) Memang, pengelolaan lingkungan hidup harus dilakukan secara sistematis untuk mencegah kerusakan lingkungan."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Apabila gagasan pada bacaan tersebut dipisahkan menjadi dua paragraf yang padu dan utuh, pengelompokan kalimatnya adalah ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "(1-2) dan (3-4-5-6-7-8-9)",
+        "B": "(1-2-3) dan (4-5-6-7-8-9)",
+        "C": "(1-2-3-4) dan (5-6-7-8-9)",
+        "D": "(1-2-3-4-5) dan (6-7-8-9)",
+        "E": "(1-2-3-4-5-6) dan (7-8-9)"
+      }
+    },
+    {
+      "id_soal": "ppu-09",
+      "nomor": 9,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 8 – 10",
+        "paragraf": [
+          "(1) Aliran sungai di Desa Jalo dijadikan sebagai lubuk larangan untuk melindungi ikan lampam (Osteochilus harrisoni). (2) Keberadaan ikan lampam di sungai tersebut merupakan ciri khas Desa Jalo. (3) Ikan lampam termasuk ikan perairan umum yang mempunyai nilai ekonomi tinggi dan layak dibudidayakan. (4) Selain untuk konsumsi, masyarakat juga memanfaatkan ikan lampam sebagai ikan hias. (5) Hasil penelitian menunjukkan bahwa ikan lampam merupakan salah satu ikan yang mempunyai nilai ekonomis. (6) Lubuk larangan merupakan kawasan terlarang karena merupakan tempat berkumpulnya ikan. (7) Lubuk larangan didirikan atas kesepakatan bersama untuk membentuk kearifan lingkungan. (8) Pada dasarnya, alam telah menyediakan material yang dapat digunakan manusia untuk melanjutkan kehidupannya dari generasi ke generasi. (9) Memang, pengelolaan lingkungan hidup harus dilakukan secara sistematis untuk mencegah kerusakan lingkungan."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Bentuk ke-an pada kata kerusakan dalam kalimat (9) mempunyai makna yang sama dengan bentuk ke-an pada kalimat ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Beberapa kali dia menggosok-gosokkan tangannya karena kedinginan.",
+        "B": "Ketika bersama ibunya, sifat kekanak-kanakannya sering ditunjukkannya.",
+        "C": "Pagi ini dia tetap sehat sekalipun tadi malam sempat kehujanan.",
+        "D": "Banyak celananya menjadi kebesaran sehingga harus divermak.",
+        "E": "Standar kesejahteraan seseorang sering berbeda dengan orang lain."
+      }
+    },
+    {
+      "id_soal": "ppu-10",
+      "nomor": 10,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 8 – 10",
+        "paragraf": [
+          "(1) Aliran sungai di Desa Jalo dijadikan sebagai lubuk larangan untuk melindungi ikan lampam (Osteochilus harrisoni). (2) Keberadaan ikan lampam di sungai tersebut merupakan ciri khas Desa Jalo. (3) Ikan lampam termasuk ikan perairan umum yang mempunyai nilai ekonomi tinggi dan layak dibudidayakan. (4) Selain untuk konsumsi, masyarakat juga memanfaatkan ikan lampam sebagai ikan hias. (5) Hasil penelitian menunjukkan bahwa ikan lampam merupakan salah satu ikan yang mempunyai nilai ekonomis. (6) Lubuk larangan merupakan kawasan terlarang karena merupakan tempat berkumpulnya ikan. (7) Lubuk larangan didirikan atas kesepakatan bersama untuk membentuk kearifan lingkungan. (8) Pada dasarnya, alam telah menyediakan material yang dapat digunakan manusia untuk melanjutkan kehidupannya dari generasi ke generasi. (9) Memang, pengelolaan lingkungan hidup harus dilakukan secara sistematis untuk mencegah kerusakan lingkungan."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Kata lubuk dalam kalimat (1) paling dekat maknanya dengan kata ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "kolam",
+        "B": "relung",
+        "C": "kawasan",
+        "D": "balai",
+        "E": "parit"
+      }
+    },
+    {
+      "id_soal": "ppu-11",
+      "nomor": 11,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 11 – 13",
+        "paragraf": [
+          "(1) Makan sambil berbicara atau makan terburu-buru dapat menyebabkan seseorang tersedak. (2) Kondisi tersedak bisa membuat sulit bernapas karena kekurangan oksigen. (3) Jika tidak segera ditangani, tersedak dapat membahayakan nyawa orang yang mengalaminya. (4) Sebagai upaya penanganan darurat untuk kondisi tersedak, manuver Heimlich dapat dilakukan secara mandiri dalam beberapa langkah. (5) Pertama, tangan dikepalkan dan diletakkan di atas pusar. (6) Kemudian, kepalan tangan didorong ke dalam perut dan digerakkan ke atas sebanyak 10 kali atau hingga benda yang tersangkut keluar dari tenggorokan. (7) Selain kepalan tangan, punggung kursi juga dapat digunakan untuk menekan perut. (8) Manuver Heimlich dapat membuat cadangan udara di paru-paru dapat didorong ke atas sehingga benda asing yang menjadi pemicu tersedak dapat dikeluarkan dan membuka kembali napasnya. (9) Dengan demikian, nyawa dapat terselamatkan."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Kelompok kata yang berpasangan tetap dalam bacaan tersebut adalah ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "sambil berbicara (kalimat 1)",
+        "B": "membahayakan nyawa (kalimat 3)",
+        "C": "kondisi tersedak (kalimat 4)",
+        "D": "kepalan tangan (kalimat 7)",
+        "E": "benda asing (kalimat 8)"
+      }
+    },
+    {
+      "id_soal": "ppu-12",
+      "nomor": 12,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 11 – 13",
+        "paragraf": [
+          "(1) Makan sambil berbicara atau makan terburu-buru dapat menyebabkan seseorang tersedak. (2) Kondisi tersedak bisa membuat sulit bernapas karena kekurangan oksigen. (3) Jika tidak segera ditangani, tersedak dapat membahayakan nyawa orang yang mengalaminya. (4) Sebagai upaya penanganan darurat untuk kondisi tersedak, manuver Heimlich dapat dilakukan secara mandiri dalam beberapa langkah. (5) Pertama, tangan dikepalkan dan diletakkan di atas pusar. (6) Kemudian, kepalan tangan didorong ke dalam perut dan digerakkan ke atas sebanyak 10 kali atau hingga benda yang tersangkut keluar dari tenggorokan. (7) Selain kepalan tangan, punggung kursi juga dapat digunakan untuk menekan perut. (8) Manuver Heimlich dapat membuat cadangan udara di paru-paru dapat didorong ke atas sehingga benda asing yang menjadi pemicu tersedak dapat dikeluarkan dan membuka kembali napasnya. (9) Dengan demikian, nyawa dapat terselamatkan."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Gagasan dalam kalimat (2) dapat diungkapkan kembali dengan kalimat ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Tersedak akan menyebabkan kesulitan bernapas karena minimnya oksigen.",
+        "B": "Tersedak selalu menyebabkan kesulitan bernapas karena berkurangnya oksigen.",
+        "C": "Tersedak dipastikan menyebabkan kesulitan bernapas karena terbatasnya oksigen.",
+        "D": "Tersedak berpotensi menyebabkan kesulitan bernapas karena kurangnya oksigen.",
+        "E": "Tersedak seharusnya menyebabkan kesulitan bernapas karena menurunnya oksigen."
+      }
+    },
+    {
+      "id_soal": "ppu-13",
+      "nomor": 13,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 11 – 13",
+        "paragraf": [
+          "(1) Makan sambil berbicara atau makan terburu-buru dapat menyebabkan seseorang tersedak. (2) Kondisi tersedak bisa membuat sulit bernapas karena kekurangan oksigen. (3) Jika tidak segera ditangani, tersedak dapat membahayakan nyawa orang yang mengalaminya. (4) Sebagai upaya penanganan darurat untuk kondisi tersedak, manuver Heimlich dapat dilakukan secara mandiri dalam beberapa langkah. (5) Pertama, tangan dikepalkan dan diletakkan di atas pusar. (6) Kemudian, kepalan tangan didorong ke dalam perut dan digerakkan ke atas sebanyak 10 kali atau hingga benda yang tersangkut keluar dari tenggorokan. (7) Selain kepalan tangan, punggung kursi juga dapat digunakan untuk menekan perut. (8) Manuver Heimlich dapat membuat cadangan udara di paru-paru dapat didorong ke atas sehingga benda asing yang menjadi pemicu tersedak dapat dikeluarkan dan membuka kembali napasnya. (9) Dengan demikian, nyawa dapat terselamatkan."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Fungsi kata hubung dengan demikian dalam kalimat (9) adalah ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "mengungkap alasan sebelumnya",
+        "B": "memperluas gagasan sebelumnya",
+        "C": "menambahkan informasi sebelumnya",
+        "D": "menyimpulkan akibat sebelumnya",
+        "E": "menjelaskan keterangan sebelumnya"
+      }
+    },
+    {
+      "id_soal": "ppu-14",
+      "nomor": 14,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 14 – 16",
+        "paragraf": [
+          "(1) Tempe adalah makanan fermentasi yang berasal dari Indonesia. (2) Sampai saat ini, tempe telah menjadi sumber protein pokok. (3) Selain terbuat dari kedelai, tempe juga dapat dibuat dari kacang-kacangan atau biji-bijian lainnya melalui proses fermentasi yang sama. (4) Tempe pertama kali didokumentasikan pada tahun 1600-an di Desa Tembayat, Klaten, Jawa Tengah. (5) Pulau Jawa adalah pulau tempat tempe paling banyak tersebar dan dikonsumsi.",
+          "(6) Tempe juga tercatat dalam Serat Centhini. (7) Serat Centhini merupakan kisahan falsafah Jawa yang ditulis dalam bentuk syair dan dipublikasikan pada tahun 1814. (8) Kisah ini memotret kekuasaan Sultan Mataram pada tahun 1600-an. (9) Tempe tercatat sebagai hidangan untuk menyambut tamu di dalam manuskrip Serat Centhini yang berusia lebih dari 300 tahun."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Kelompok kata dalam bacaan tersebut yang memiliki pola makna sama dengan gerobak dorong adalah ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "makanan fermentasi (kalimat 1)",
+        "B": "protein pokok (kalimat 2)",
+        "C": "tempat tempe (kalimat 5)",
+        "D": "falsafah Jawa (kalimat 7)",
+        "E": "dalam manuskrip (kalimat 9)"
+      }
+    },
+    {
+      "id_soal": "ppu-15",
+      "nomor": 15,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 14 – 16",
+        "paragraf": [
+          "(1) Tempe adalah makanan fermentasi yang berasal dari Indonesia. (2) Sampai saat ini, tempe telah menjadi sumber protein pokok. (3) Selain terbuat dari kedelai, tempe juga dapat dibuat dari kacang-kacangan atau biji-bijian lainnya melalui proses fermentasi yang sama. (4) Tempe pertama kali didokumentasikan pada tahun 1600-an di Desa Tembayat, Klaten, Jawa Tengah. (5) Pulau Jawa adalah pulau tempat tempe paling banyak tersebar dan dikonsumsi.",
+          "(6) Tempe juga tercatat dalam Serat Centhini. (7) Serat Centhini merupakan kisahan falsafah Jawa yang ditulis dalam bentuk syair dan dipublikasikan pada tahun 1814. (8) Kisah ini memotret kekuasaan Sultan Mataram pada tahun 1600-an. (9) Tempe tercatat sebagai hidangan untuk menyambut tamu di dalam manuskrip Serat Centhini yang berusia lebih dari 300 tahun."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Fungsi kata hubung selain dalam kalimat (3) adalah ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "menjelaskan hubungan sebab-akibat",
+        "B": "memerinci suatu alasan",
+        "C": "memberikan informasi tambahan",
+        "D": "menandai hubungan logis",
+        "E": "mengungkap ide sebelumnya"
+      }
+    },
+    {
+      "id_soal": "ppu-16",
+      "nomor": 16,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 14 – 16",
+        "paragraf": [
+          "(1) Tempe adalah makanan fermentasi yang berasal dari Indonesia. (2) Sampai saat ini, tempe telah menjadi sumber protein pokok. (3) Selain terbuat dari kedelai, tempe juga dapat dibuat dari kacang-kacangan atau biji-bijian lainnya melalui proses fermentasi yang sama. (4) Tempe pertama kali didokumentasikan pada tahun 1600-an di Desa Tembayat, Klaten, Jawa Tengah. (5) Pulau Jawa adalah pulau tempat tempe paling banyak tersebar dan dikonsumsi.",
+          "(6) Tempe juga tercatat dalam Serat Centhini. (7) Serat Centhini merupakan kisahan falsafah Jawa yang ditulis dalam bentuk syair dan dipublikasikan pada tahun 1814. (8) Kisah ini memotret kekuasaan Sultan Mataram pada tahun 1600-an. (9) Tempe tercatat sebagai hidangan untuk menyambut tamu di dalam manuskrip Serat Centhini yang berusia lebih dari 300 tahun."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Kelompok kata memotret kekuasaan dalam kalimat (8) memiliki makna paling dekat dengan kelompok kata ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "menggunakan kemampuan",
+        "B": "menggambarkan kejayaan",
+        "C": "memuat kehormatan",
+        "D": "merekam kemegahan",
+        "E": "mengungkap kebesaran"
+      }
+    },
+    {
+      "id_soal": "ppu-17",
+      "nomor": 17,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 17",
+        "paragraf": [
+          "(1) Seiring dengan perkembangan zaman, kompor induksi sudah mulai banyak diminati dan perlahan menggeser kompor gas. (2) Kompor ini memiliki cara kerja yang berbeda dibandingkan dengan kompor konvensional karena tidak membutuhkan tabung gas dan api untuk menyalurkan panas. (3) Kompor induksi atau kompor listrik bekerja ketika alat masak diletakkan di atas kompor lalu arus listrik bolak-balik mengitari badan kompor melalui gulungan kawat. (4) Arus listrik tersebut kemudian menghasilkan medan magnet yang bergerak bolak-balik dan menghasilkan pergerakan arus melalui resistensi alat masak. (5) Dengan kata lain, kompor jenis ini memanaskan peralatan yang didudukkan di atasnya melalui induksi magnetik secara langsung. (6) Panas dialirkan ke alat masak yang di dalamnya terdapat bahan makanan sehingga kompor tidak panas dan aman untuk disentuh."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Bentuk per-an pada kata pergerakan dalam kalimat (4) mempunyai makna yang sama dengan bentuk per-an pada kalimat ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Perolehan skor kedua pemain badminton itu cenderung berimbang.",
+        "B": "Banyak siswa di kelas ini mengajukan pertanyaan menarik.",
+        "C": "Para siswa diimbau untuk tenang saat pergantian jam pelajaran.",
+        "D": "Bulan lalu dua kapal asing itu ditangkap di perairan Semenanjung Malaka.",
+        "E": "Banyak persawahan yang dikelola secara swadaya."
+      }
+    },
+    {
+      "id_soal": "ppu-18",
+      "nomor": 18,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 18",
+        "paragraf": [
+          "(1) Kesenjangan gender dalam ilmu pengetahuan, khususnya dalam hal riset dan penulisan artikel ilmiah, masih menjadi tantangan serius. (2) Meskipun berpartisipasi dalam sains, teknologi, dan matematika meningkat, keterwakilan perempuan masih dianggap kurang.",
+          "(3) Dari 5,8 juta ilmuwan dunia yang dianalisis, partisipasi ilmuwan perempuan telah meningkat meskipun ilmuwan pria tetap mendominasi. (4) Menariknya, beberapa ilmuwan perempuan Indonesia mulai menunjukkan upaya berkelanjutan. (5) Beberapa perempuan berpartisipasi secara signifikan di tingkat dunia dalam waktu relatif singkat. (6) Hal itu yang menunjukkan upaya perempuan untuk terus berkembang dan berprestasi.",
+          "(7) Temuan dari penelitian itu juga menunjukkan ilmuwan perempuan di Indonesia cenderung terkonsentrasi di bidang tertentu. (8) Ilmuwan laki-laki tersebar di subbidang, seperti ilmu pangan, nanoteknologi, bisnis dan manajemen, serta farmakologi dan farmasi. (9) Sebaliknya, ilmuwan perempuan banyak berkiprah di bidang pendidikan, berkarya dalam ilmu kecerdasan buatan, dan dedikasinya dalam pemrosesan citra."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Ungkapan keterwakilan perempuan masih dianggap kurang pada kalimat (2) dapat disempurnakan menjadi ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "perempuan masih dianggap kurang terwakili",
+        "B": "keterwakilannya perempuan masih dianggap kurang",
+        "C": "anggapan keterwakilan perempuan masih kurang",
+        "D": "masih kurangnya keterwakilan perempuan hanyalah anggapan",
+        "E": "kekurangan keterwakilan perempuan masih berupa anggapan"
+      }
+    },
+    {
+      "id_soal": "ppu-19",
+      "nomor": 19,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 19",
+        "paragraf": [
+          "(1) Perubahan iklim menjadi tantangan terbesar dalam menciptakan lingkungan yang lestari. (2) Dampak perubahan iklim pada lingkungan adalah kenaikan permukaan air laut, peningkatan suhu global, dan kenaikan frekuensi bencana alam. (3) Untuk mengatasi tantangan ini, kita perlu mengurangi emisi gas rumah kaca dengan mempromosikan energi terbarukan, mengurangi penggunaan kendaraan bermotor, dan memilih produk yang ramah lingkungan.",
+          "(4) Selain itu, polusi merupakan tantangan besar dalam menciptakan lingkungan yang lestari. (5) Polusi udara dan air serta pencemaran tanah dapat menyebabkan berbagai masalah kesehatan dan lingkungan. (6) Pemerintah dapat mempromosikan regulasi yang lebih ketat dalam mengontrol polusi. (7) Korporasi juga dapat berkontribusi terhadap pelestarian lingkungan dengan mengurangi polusi dalam proses produksinya melalui pemanfaatan teknologi ramah lingkungan."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Tujuan penggunaan kata perlu pada kalimat (3) adalah ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "mensyaratkan",
+        "B": "memungkinkan",
+        "C": "menginginkan",
+        "D": "memastikan",
+        "E": "membolehkan"
+      }
+    },
+    {
+      "id_soal": "ppu-20",
+      "nomor": 20,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 20",
+        "paragraf": [
+          "(1) Seorang pemilik gedung ingin memperbanyak koleksi bunga di sebuah taman bunga. (2) Karena keterbatasan tenaga, pengelola harus memilih antara membeli bunga di toko tanaman atau menanam benih secara bertahap. (3) Jika membeli bunga di toko tanaman, ia menghemat tenaga untuk memisah tanaman. (4) Namun, jika menanam benih secara bertahap, ia memiliki tanaman yang sudah beradaptasi dengan lingkungan."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Berdasarkan bacaan di atas, manakah dari pernyataan berikut ini yang PALING TEPAT menggambarkan keputusan pemilik gedung tersebut?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Jika memilih salah satu pilihan, ia tidak menghemat tenaga untuk memisah tanaman dan tidak memiliki tanaman yang sudah beradaptasi dengan lingkungan.",
+        "B": "Jika memilih keduanya, ia dapat menghemat tenaga untuk memisah tanaman atau memiliki tanaman yang sudah beradaptasi dengan lingkungan.",
+        "C": "Jika memilih salah satu pilihan, ia dapat menghemat tenaga untuk memisah tanaman atau memiliki tanaman yang sudah beradaptasi dengan lingkungan.",
+        "D": "Jika membeli bunga di toko tanaman, ia menghemat tenaga untuk memisah tanaman maupun memiliki tanaman yang sudah beradaptasi dengan lingkungan.",
+        "E": "Jika menanam benih secara bertahap, ia tidak menghemat tenaga untuk memisah tanaman."
+      }
+    }
+  ]
+}

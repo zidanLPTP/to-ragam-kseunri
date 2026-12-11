@@ -1,0 +1,800 @@
+{
+  "urutan": 5,
+  "kode": "LBI",
+  "nama": "Literasi dalam Bahasa Indonesia",
+  "jumlah_soal": 30,
+  "durasi_menit": 43,
+  "petunjuk": "Petunjuk: Bacalah setiap teks dengan cermat. Pilih satu jawaban yang paling tepat (A, B, C, D, atau E) untuk setiap soal.",
+  "daftar_soal": [
+    {
+      "id_soal": "lbi-01",
+      "nomor": 1,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 1 – 3",
+        "paragraf": [
+          "Bank Sampah Sekolah",
+          "SMA Harapan meluncurkan program bank sampah pada awal semester. Setiap kelas memperoleh dua wadah untuk memilah sampah kertas dan plastik. Sampah yang telah terkumpul ditimbang setiap Jumat oleh pengurus OSIS, kemudian dicatat dalam aplikasi sederhana yang dapat diakses wali kelas.",
+          "Dalam tiga bulan pertama, jumlah sampah yang terkumpul meningkat dari 80 kilogram menjadi 125 kilogram per bulan. Pengurus OSIS mengaitkan kenaikan itu dengan kegiatan sosialisasi dan penambahan tempat pengumpulan. Namun, sekolah belum menyimpulkan bahwa program tersebut menurunkan seluruh sampah yang dihasilkan karena sampah organik belum tercatat.",
+          "Hasil penjualan sampah terpilah dipakai untuk membeli bibit tanaman. Kepala sekolah menyatakan program ini akan diperluas apabila pencatatan berjalan konsisten dan setiap kelas memiliki pengurus piket. Ke depan, sekolah berencana memasukkan sampah organik ke dalam sistem pencatatan."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Siapa yang menimbang sampah setiap Jumat?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Kepala sekolah",
+        "B": "Wali kelas",
+        "C": "Pengurus OSIS",
+        "D": "Petugas kebersihan",
+        "E": "Seluruh siswa"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. Pengurus OSIS\nParagraf pertama menyebut pengurus OSIS menimbang sampah setiap Jumat."
+    },
+    {
+      "id_soal": "lbi-02",
+      "nomor": 2,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 1 – 3",
+        "paragraf": [
+          "Bank Sampah Sekolah",
+          "SMA Harapan meluncurkan program bank sampah pada awal semester. Setiap kelas memperoleh dua wadah untuk memilah sampah kertas dan plastik. Sampah yang telah terkumpul ditimbang setiap Jumat oleh pengurus OSIS, kemudian dicatat dalam aplikasi sederhana yang dapat diakses wali kelas.",
+          "Dalam tiga bulan pertama, jumlah sampah yang terkumpul meningkat dari 80 kilogram menjadi 125 kilogram per bulan. Pengurus OSIS mengaitkan kenaikan itu dengan kegiatan sosialisasi dan penambahan tempat pengumpulan. Namun, sekolah belum menyimpulkan bahwa program tersebut menurunkan seluruh sampah yang dihasilkan karena sampah organik belum tercatat.",
+          "Hasil penjualan sampah terpilah dipakai untuk membeli bibit tanaman. Kepala sekolah menyatakan program ini akan diperluas apabila pencatatan berjalan konsisten dan setiap kelas memiliki pengurus piket. Ke depan, sekolah berencana memasukkan sampah organik ke dalam sistem pencatatan."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Pernyataan yang sesuai dengan teks adalah ...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Sampah organik sudah tercatat sejak program dimulai.",
+        "B": "Hasil penjualan digunakan membeli bibit tanaman.",
+        "C": "Program pasti mengurangi semua jenis sampah.",
+        "D": "Sampah hanya ditimbang sekali setiap semester",
+        "E": "Semua hasil penjualan dibagikan kepada siswa."
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. Hasil penjualan digunakan membeli bibit tanaman.\nParagraf ketiga secara langsung menjelaskan penggunaan hasil penjualan untuk membeli bibit tanaman."
+    },
+    {
+      "id_soal": "lbi-03",
+      "nomor": 3,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 1 – 3",
+        "paragraf": [
+          "Bank Sampah Sekolah",
+          "SMA Harapan meluncurkan program bank sampah pada awal semester. Setiap kelas memperoleh dua wadah untuk memilah sampah kertas dan plastik. Sampah yang telah terkumpul ditimbang setiap Jumat oleh pengurus OSIS, kemudian dicatat dalam aplikasi sederhana yang dapat diakses wali kelas.",
+          "Dalam tiga bulan pertama, jumlah sampah yang terkumpul meningkat dari 80 kilogram menjadi 125 kilogram per bulan. Pengurus OSIS mengaitkan kenaikan itu dengan kegiatan sosialisasi dan penambahan tempat pengumpulan. Namun, sekolah belum menyimpulkan bahwa program tersebut menurunkan seluruh sampah yang dihasilkan karena sampah organik belum tercatat.",
+          "Hasil penjualan sampah terpilah dipakai untuk membeli bibit tanaman. Kepala sekolah menyatakan program ini akan diperluas apabila pencatatan berjalan konsisten dan setiap kelas memiliki pengurus piket. Ke depan, sekolah berencana memasukkan sampah organik ke dalam sistem pencatatan."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Alasan sekolah belum menyimpulkan bahwa semua sampah berkurang ialah ...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Program baru berlangsung seminggu.",
+        "B": "Data sampah organik belum tersedia.",
+        "C": "Pengurus OSIS tidak melakukan pencatatan.",
+        "D": "Tidak ada tempat sampah tambahan.",
+        "E": "Seluruh siswa menolak program."
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. Data sampah organik belum tersedia.\nBukti pada paragraf kedua: sampah organik belum tercatat."
+    },
+    {
+      "id_soal": "lbi-04",
+      "nomor": 4,
+      "stimulus": {
+        "instruksi": "Bacalah teks berikut secara cermat untuk menjawab soal nomor 4 dan 5!",
+        "paragraf": [
+          "(1) Semua orang pasti mengenal pendidikan. (2) Pendidikan adalah proses internalisasi budaya ke dalam diri seseorang dan masyarakat sehingga membuat orang dan masyarakat beradab. (3) Pendidikan tidak hanya sarana transfer ilmu pengetahuan, tetapi lebih luas lagi, yaknt sebagai sarana pembudayaan dan penyaluran nilai (enkulturisasi dan sosialisasi). (4) Anak harus mendapat pendidikan yang menyentuh dimensi dasar kemanusiaan. (5) Dimensi kemanusiaan itu mencakup sekurang kurangnya tiga hal paling mendasar.",
+          "(6) Pendidikan karakter adalah budi pekerti plus, yaitu yang melibatkan aspek pengetahuan,perasaan, dan tindakan. (7) Menurut Lickona, tanpa ketiga aspek itu, pendidikan karakter tidak akan efektif. (8) Dengan pendidikan karakter yang diterapkan secara sistematis dan berkelanjutan, seorang anak akan menjadi cerdas emosinya. (9) Kecerdasan emosi ini adalah bekal penting dalam mempersiapkan anak menyongsong masa depan. (10) Terdapat sembilan pilar karakter yang berasal dari nilai-nilai luhur universal, yaitu karakter cinta Tuhan dan segenap ciptaan-Nya; kemandirian dan tanggung jawab; kejujuran/amanah dan diplomatis; hormat dan santun; dermawan, dan suka menolong dan gotong royong/kerja sama; percaya diri dan pekerja keras; kepemimpinan dan keadilan; baik dan rendah hati; serta toleran dan cinta damai."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Manakah gagasan utama paragraf ke-1?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Pendidikan dikenal setiap orang",
+        "B": "Pendidikan adalah internalisasi budaya",
+        "C": "Pendidikan bukan sarana transfer ilmu",
+        "D": "Pendidikan merupakan sarana pembudayaan",
+        "E": "Pendidikan harus berdimensi kemanusiaan"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. Pendidikan adalah internalisasi budaya\nGagasan utama adalah pokok persoalan yang menjadi inti pembicaraan sebuah paragraf/bacaan. Gagasan utama suatu paragraf biasanya ada di awal (paragraf deduktif tidak harus kalimat ke-1) yang ditandai dengan penjelasan di kalimat selanjutnya. Di akhir paragraf (paragraf induktif) biasanya ditandai dengan kata jadi, oleh karena itu, dengan demikian. Gagasan utama paragraf ke-1 adalah pendidikan adalah internalisasi budaya."
+    },
+    {
+      "id_soal": "lbi-05",
+      "nomor": 5,
+      "stimulus": {
+        "instruksi": "Bacalah teks berikut secara cermat untuk menjawab soal nomor 4 dan 5!",
+        "paragraf": [
+          "(1) Semua orang pasti mengenal pendidikan. (2) Pendidikan adalah proses internalisasi budaya ke dalam diri seseorang dan masyarakat sehingga membuat orang dan masyarakat beradab. (3) Pendidikan tidak hanya sarana transfer ilmu pengetahuan, tetapi lebih luas lagi, yaknt sebagai sarana pembudayaan dan penyaluran nilai (enkulturisasi dan sosialisasi). (4) Anak harus mendapat pendidikan yang menyentuh dimensi dasar kemanusiaan. (5) Dimensi kemanusiaan itu mencakup sekurang kurangnya tiga hal paling mendasar.",
+          "(6) Pendidikan karakter adalah budi pekerti plus, yaitu yang melibatkan aspek pengetahuan,perasaan, dan tindakan. (7) Menurut Lickona, tanpa ketiga aspek itu, pendidikan karakter tidak akan efektif. (8) Dengan pendidikan karakter yang diterapkan secara sistematis dan berkelanjutan, seorang anak akan menjadi cerdas emosinya. (9) Kecerdasan emosi ini adalah bekal penting dalam mempersiapkan anak menyongsong masa depan. (10) Terdapat sembilan pilar karakter yang berasal dari nilai-nilai luhur universal, yaitu karakter cinta Tuhan dan segenap ciptaan-Nya; kemandirian dan tanggung jawab; kejujuran/amanah dan diplomatis; hormat dan santun; dermawan, dan suka menolong dan gotong royong/kerja sama; percaya diri dan pekerja keras; kepemimpinan dan keadilan; baik dan rendah hati; serta toleran dan cinta damai."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Apa kelemahan isi paragraf ke-2?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Tidak ada hubungan antara penjelasan kecerdasan emosi (kalimat 9) dengan sembilan pilar karakter (kalimat 10)",
+        "B": "Plus pada pendidikan budi pekerti (kalimat 6) tidak dijelaskan secara rind padabagian berikutnya",
+        "C": "Penjelasan tentang pendidikan sebagai sarana transfer ilmu (kalimat 3) bertentangan dengan konsep pendidikan (kalimat 2)",
+        "D": "Tidak ada hubungan antara ketiga aspek yang dimaksud Lickona (kalimat 7) dengan nilai plus pada pendidikan budi pekerti",
+        "E": "Penjelasan tentang kecerdasan emosi (kalimat 8) tidak berkaitan dengan pen didikan karakter (kalimat 7)"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "A",
+      "pembahasan": "Jawaban: A. Tidak ada hubungan antara penjelasan kecerdasan emosi (kalimat 9) dengan sembilan pilar karakter (kalimat 10)\nKelemahan isi paragraf ke-2 adalah tidak ada hubungan antara penjelasan kecerdasan emosi (kalimat 9) dengan sembilan pilar karakter (kalimat 10). Kalimat ke-10 pada paragraf kedua termasuk kalimat yang tidak padu karena tidak berhubungan dengan kalimat sebelumnya (kalimat ke-9)."
+    },
+    {
+      "id_soal": "lbi-06",
+      "nomor": 6,
+      "stimulus": {
+        "instruksi": "Bacalah teks berikut secara cermat untuk menjawab soal nomor 6!",
+        "paragraf": [
+          "(1) Sejarah Kebun Raya Bogor menunjukkan kebun botani ini mewarisi nilai-nilai universal yang luar biasa. (2) Nilai kekayaan warisan Kebun Raya Bogor tidak hanya variasi jenis tanamannya saja melainkan juga bentang lahan, bangunan bersejarah, artefak, ilmu botani, alam dan lingkungan yang terjaga dari generasi ke generasi selama lebih dari 200 tahun. (3) Kebun Raya Bogor memiliki luas mencapai 87 hektar dengan 15.000 jenis koleksi pohon dan tumbuhan. (4) Sejarah Kebun Raya Bogor menjadi identitas bangsa serta memberikan kontribusi pembangunan ekonomi global. (5) Reputasi sejarahnya melahirkanbanyaklembaga penelitian dan menjadi pusat penelitian biologi tropis kelas dunia. (6) Penemuan-penemuan ilmiah bidang botani yang dihasilkan dari pusat penelitian botani tropis Kebun Raya Bogor berkontribusi pada kesejahteraan umat manusia, seperti penelitian tanaman domestik berbagai tanaman ekspor, (7) Inovasi dalam bidang ekonomi menghasilkan peningkatan kekayaan pemerintah Belanda kala itu melalui agroindustri spesies yang eksotis, yaitu kopi, teh, kina, tembakau, dan masih banyak lagi.",
+          "(8) Dalam catatan sejarah perkembangan Kebun Raya Bogoryang dikutipdari laman kebun raya, pada mulanya, kebun ini hanya digunakan sebagai kebun percobaan tanaman perkebunan yang akan diperkenalkan di Mindia Belanda. (9) Akan tetapi, ketika Kebun Raya Bogor didirikan, pada kenyatannya menjadi momentum bagi ilmuwan bidang botani di Indonesia untuk membuat suatu wadah penelitian. (10) Beberapa lembaga penelitian yang lahir seiring dengan berdirinya Kebun Raya Bogor, di antaranya Bibliotheca Bogoriensis (1842), Herbarium Bogoriense (1844), Kebun Raya Cibodas (1860), Laboratorium Treub (1884), Museum dan Laboratorium Zoologi. (11) Pun, tercatat ada 24 lembaga penelitian yang dihasilkan dari Kebun Raya Bogor termasuk di tahun 1967 Lembaga Ilmu Pengetahuan Indonesia (LIPI) berdiri. (12) Tepatnya pada tanggal 18 Mei 1817, Profesor Caspar Georg Karl Reinwardt, seorang ahli botani asal Jerman mendirikan kebun botani di sebelah rumah peristirahatan gubernur jenderal untuk tujuan penelitian. (13)Tanggal ini menjadi awal tapak sejarah Kebun Raya Bogor."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Ringkasan yang terdapat pada teks di atas adalah....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Sejarah Kebun Raya Bogor melahirkan nilai kekayaan warisan",
+        "B": "Sejarah dan perkembangan awal tapak sejarah Kebun Raya Bogor",
+        "C": "Sejarah lahirnya Kebun Raya Bogor dan perkembangannya",
+        "D": "Sejarah Kebun Raya Bogor mewarisi kekayaan dan melahirkan lembaga penelitian",
+        "E": "Kontribusi Kebun Raya Bogor terhadap beberapa lembaga penelitian di Indonesia"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. Sejarah Kebun Raya Bogor mewarisi kekayaan dan melahirkan lembaga penelitian\nRingkasan adalah memendekkan paragraf atau menggabungkan ide-ide yang terdapat pada masing-masing paragraf secara urut. Cara mencari ringkasan dengan mencari ide pokok tiap paragraf lalu menggabungkan ide pokok secara urut. Ringkasan yang terdapat pada teks di atas adalah Sejarah Kebun Raya Bogor mewarisi kekayaan dan melahirkan lembaga penelitian."
+    },
+    {
+      "id_soal": "lbi-07",
+      "nomor": 7,
+      "stimulus": {
+        "instruksi": "Bacalah teks berikut secara cermat untuk menjawab soal nomor 7!",
+        "paragraf": [
+          "Fungsi pendidikan adalah serangkaian tugas ataupun misi yang diemban dan dilaksanakan oleh pendidikan. Dari pengertian ini dapat dijelaskan bahwa sesungguhnya kegiatan atau praktik pendidikan di manapun bukanlah kegiatan tanpa makna dan tujuan yang jelas. Kegiatan pendidikan tersirat suatu tugas atau misi yang harus diwujudkan. Oleh karena itu, para pendidik, pengelola pendidikan, dan pihak-pihak yang terlibat dalam kegiatan pendidikan seharusnya selalu menyadari akan tugas atau misi kegiatan pendidikan yang dilaksanakan atau yang dikelolanya.",
+          "Dari segi kultural dan sosial, fungsi pendidikan adalah menumbuhkan nilai-nilai insaniah; serta menyiapkan tenaga kerja produktif. Sementara itu, Bock mengatakan bahwa peran pendidikan adalah memasyarakatkan ideologi dan nilai-nilai sosio-kultural bangsa; mempersiapkan tenaga kerja untuk mendorong perubahan sosial; serta memeratakan kesempatan dan pendapatan. Dari sumber tersebut jelas bahwa kegiatan atau praktik pendidikan memiliki misi atau tugas bukan hanya menjadikan peserta didik tumbuh dan berkembang potensi atau kemampuannya, melainkan juga (1) menjaga dan melestarikan nilai-nilai yang dianggap baik dan benar oleh masyarakat dan bangsa serta (2) menyiapkan peserta didik menjadi tenaga kerja produktif. Di pihak lain, fungsi pendidikan nasional menurut Undang-Undang Nomor 20 Tahun 2003 adalah mengembangkan kemampuan dan membentuk watak serta peradaban bangsa yang bermartabat dalam rangka mencerdaskan bangsa."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Simpulan teks tersebut yang paling tepat adalah....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Tujuan pendidikan nasional di Indonesia telah mencakup segi kultural dan sosial dan menjangkau semua lapisan masyarakat dalam hal mencerdaskan bangsa serta menyiapkan tenaga kerja produktif",
+        "B": "Pendidikan bertugas menjadikan peserta didik tumbuh dan berkembang potensinya, melestarikan nilai-nilai yang baik dan benar, serta menyiapkan tenaga produktif",
+        "C": "Fungsi pendidikan nasional menurut Undang-Undang Nomor 20 Tahun 2003 selaras dengan pendapat Bock yang mengatakan bahwa peran pendidikan adalah memasyarakatkan ideologi",
+        "D": "Kegiatan pendidikan memiliki misi bukan hanya menjadikan peserta didik tumbuh dan berkembang potensinya, melainkan juga menjaga dan melestarikan nilai-nilai yang dianggap baik dan benar",
+        "E": "Pendidikan nasional menurut Undang-Undang Nomor 20 Tahun 2003 berfungsi mengembangkan kemampuan membentuk watak serta peradaban bangsa yang bermartabat dalam rangka mencerdaskan bangsa"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. Pendidikan bertugas menjadikan peserta didik tumbuh dan berkembang potensinya, melestarikan nilai-nilai yang baik dan benar, serta menyiapkan tenaga produktif\nSimpulan teks tersebut adalah pendidikan bertugas menjadikan peserta didik tumbuh dan berkembang potensinya, melestarikan nilai-nilai yang baik dan benar, serta menyiapkan tenaga produktif."
+    },
+    {
+      "id_soal": "lbi-08",
+      "nomor": 8,
+      "stimulus": {
+        "instruksi": "Teks untuk soal nomor 8–11",
+        "paragraf": [
+          "Sejumlah sekolah mengembangkan kebun kecil sebagai sarana pembelajaran. Siswa menanam sayuran, mencatat kondisi tanah, dan mengamati kebutuhan air setiap tanaman. Guru IPA memanfaatkan kegiatan ini untuk menjelaskan pertumbuhan tumbuhan, sedangkan guru matematika mengajak siswa menyajikan data tinggi tanaman dalam grafik.",
+          "Setelah dua bulan, catatan kelompok menunjukkan bahwa beberapa tanaman tumbuh lebih cepat di area yang mendapat sinar matahari cukup. Akan tetapi, sebagian kelompok juga menggunakan jenis pupuk berbeda. Guru mengingatkan bahwa data yang tersedia belum cukup untuk menyimpulkan bahwa cahaya matahari merupakan satu-satunya faktor penentu pertumbuhan.",
+          "Sekolah kemudian berencana menambah papan informasi yang menjelaskan cara merawat tanaman. Harapannya, kebun dapat digunakan oleh lebih banyak kelas. Program ini juga mendorong siswa membagi jadwal penyiraman agar setiap tanaman mendapatkan perawatan yang teratur."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Hubungan kegiatan kebun dengan pembelajaran matematika ialah ...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Kebun hanya digunakan untuk menghitung biaya.",
+        "B": "Data tanaman dapat disajikan dalam grafik.",
+        "C": "Grafik menggantikan seluruh kegiatan observasi.",
+        "D": "Matematika menentukan jenis pupuk terbaik.",
+        "E": "Sekolah meniadakan pelajaran matematika."
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. Data tanaman dapat disajikan dalam grafik.\nParagraf pertama menghubungkan data tinggi tanaman dengan pembuatan grafik."
+    },
+    {
+      "id_soal": "lbi-09",
+      "nomor": 9,
+      "stimulus": {
+        "instruksi": "Teks untuk soal nomor 8–11",
+        "paragraf": [
+          "Sejumlah sekolah mengembangkan kebun kecil sebagai sarana pembelajaran. Siswa menanam sayuran, mencatat kondisi tanah, dan mengamati kebutuhan air setiap tanaman. Guru IPA memanfaatkan kegiatan ini untuk menjelaskan pertumbuhan tumbuhan, sedangkan guru matematika mengajak siswa menyajikan data tinggi tanaman dalam grafik.",
+          "Setelah dua bulan, catatan kelompok menunjukkan bahwa beberapa tanaman tumbuh lebih cepat di area yang mendapat sinar matahari cukup. Akan tetapi, sebagian kelompok juga menggunakan jenis pupuk berbeda. Guru mengingatkan bahwa data yang tersedia belum cukup untuk menyimpulkan bahwa cahaya matahari merupakan satu-satunya faktor penentu pertumbuhan.",
+          "Sekolah kemudian berencana menambah papan informasi yang menjelaskan cara merawat tanaman. Harapannya, kebun dapat digunakan oleh lebih banyak kelas. Program ini juga mendorong siswa membagi jadwal penyiraman agar setiap tanaman mendapatkan perawatan yang teratur."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Alasan guru belum menyimpulkan cahaya sebagai satu-satunya faktor adalah ...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Tidak ada tanaman yang tumbuh.",
+        "B": "Semua kelompok memberi pupuk yang sama.",
+        "C": "Terdapat perbedaan pupuk antarkelompok yang dapat memengaruhi hasil.",
+        "D": "Sekolah tidak mencatat data tanaman.",
+        "E": "Siswa tidak melakukan penyiraman."
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. Terdapat perbedaan pupuk antarkelompok yang dapat memengaruhi hasil.\nJenis pupuk berbeda menjadi faktor lain sehingga sebab tunggal belum dapat dibuktikan."
+    },
+    {
+      "id_soal": "lbi-10",
+      "nomor": 10,
+      "stimulus": {
+        "instruksi": "Teks untuk soal nomor 8–11",
+        "paragraf": [
+          "Sejumlah sekolah mengembangkan kebun kecil sebagai sarana pembelajaran. Siswa menanam sayuran, mencatat kondisi tanah, dan mengamati kebutuhan air setiap tanaman. Guru IPA memanfaatkan kegiatan ini untuk menjelaskan pertumbuhan tumbuhan, sedangkan guru matematika mengajak siswa menyajikan data tinggi tanaman dalam grafik.",
+          "Setelah dua bulan, catatan kelompok menunjukkan bahwa beberapa tanaman tumbuh lebih cepat di area yang mendapat sinar matahari cukup. Akan tetapi, sebagian kelompok juga menggunakan jenis pupuk berbeda. Guru mengingatkan bahwa data yang tersedia belum cukup untuk menyimpulkan bahwa cahaya matahari merupakan satu-satunya faktor penentu pertumbuhan.",
+          "Sekolah kemudian berencana menambah papan informasi yang menjelaskan cara merawat tanaman. Harapannya, kebun dapat digunakan oleh lebih banyak kelas. Program ini juga mendorong siswa membagi jadwal penyiraman agar setiap tanaman mendapatkan perawatan yang teratur."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Makna rencana penambahan papan informasi dalam konteks teks adalah ...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Membatasi kebun untuk guru IPA.",
+        "B": "Membantu lebih banyak kelas memahami perawatan kebun.",
+        "C": "Mengganti tanaman dengan papan.",
+        "D": "Menghapus seluruh jadwal penyiraman.",
+        "E": "Membuktikan hasil eksperimen sepenuhnya valid."
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. Membantu lebih banyak kelas memahami perawatan kebun.\nPapan informasi dimaksudkan membantu penggunaan kebun oleh lebih banyak kelas."
+    },
+    {
+      "id_soal": "lbi-11",
+      "nomor": 11,
+      "stimulus": {
+        "instruksi": "Teks untuk soal nomor 8–11",
+        "paragraf": [
+          "Sejumlah sekolah mengembangkan kebun kecil sebagai sarana pembelajaran. Siswa menanam sayuran, mencatat kondisi tanah, dan mengamati kebutuhan air setiap tanaman. Guru IPA memanfaatkan kegiatan ini untuk menjelaskan pertumbuhan tumbuhan, sedangkan guru matematika mengajak siswa menyajikan data tinggi tanaman dalam grafik.",
+          "Setelah dua bulan, catatan kelompok menunjukkan bahwa beberapa tanaman tumbuh lebih cepat di area yang mendapat sinar matahari cukup. Akan tetapi, sebagian kelompok juga menggunakan jenis pupuk berbeda. Guru mengingatkan bahwa data yang tersedia belum cukup untuk menyimpulkan bahwa cahaya matahari merupakan satu-satunya faktor penentu pertumbuhan.",
+          "Sekolah kemudian berencana menambah papan informasi yang menjelaskan cara merawat tanaman. Harapannya, kebun dapat digunakan oleh lebih banyak kelas. Program ini juga mendorong siswa membagi jadwal penyiraman agar setiap tanaman mendapatkan perawatan yang teratur."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Pernyataan yang paling kuat didukung dua paragraf awal ialah ...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Program kebun menghubungkan pembelajaran lintas mata pelajaran sekaligus melatih observasi.",
+        "B": "Cahaya adalah satu-satunya penentu pertumbuhan.",
+        "C": "Semua jenis pupuk memiliki hasil sama.",
+        "D": "Tidak satu pun siswa memahami data.",
+        "E": "Setiap tanaman tumbuh dengan laju identik."
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "A",
+      "pembahasan": "Jawaban: A. Program kebun menghubungkan pembelajaran lintas mata pelajaran sekaligus melatih observasi.\nPengamatan tanaman dipadukan dengan IPA dan matematika dalam kegiatan yang sama."
+    },
+    {
+      "id_soal": "lbi-12",
+      "nomor": 12,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 12 – 14",
+        "paragraf": [
+          "Teks 1 Ekonomi Digital",
+          "Pemanfaatan sistem pembayaran digital mempercepat transaksi di banyak usaha kecil. Akan tetapi, adopsinya belum merata karena beberapa pelaku usaha menghadapi hambatan akses internet dan literasi digital. Pendampingan yang konsisten dibutuhkan agar penggunaan teknologi tidak berhenti hanya pada tahap pengenalan. Program yang berhasil bukan sekadar memasang aplikasi, melainkan membangun kebiasaan yang aman dan berkelanjutan."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Kata “adopsi” pada teks paling dekat dengan ...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "pembelian perangkat",
+        "B": "penerimaan dan penggunaan",
+        "C": "penolakan kebijakan",
+        "D": "penghapusan transaksi",
+        "E": "pengawasan pemerintah"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. penerimaan dan penggunaan\nAdopsi mengacu pada penerimaan serta penggunaan sistem pembayaran digital."
+    },
+    {
+      "id_soal": "lbi-13",
+      "nomor": 13,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 12 – 14",
+        "paragraf": [
+          "Teks 1 Ekonomi Digital",
+          "Pemanfaatan sistem pembayaran digital mempercepat transaksi di banyak usaha kecil. Akan tetapi, adopsinya belum merata karena beberapa pelaku usaha menghadapi hambatan akses internet dan literasi digital. Pendampingan yang konsisten dibutuhkan agar penggunaan teknologi tidak berhenti hanya pada tahap pengenalan. Program yang berhasil bukan sekadar memasang aplikasi, melainkan membangun kebiasaan yang aman dan berkelanjutan."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Makna “belum merata” adalah ...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "belum digunakan oleh seluruh kelompok secara seimbang",
+        "B": "belum cukup cepat untuk semua transaksi",
+        "C": "tidak dapat digunakan sama sekali",
+        "D": "hanya digunakan pada malam hari",
+        "E": "belum memperoleh keuntungan"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "A",
+      "pembahasan": "Jawaban: A. belum digunakan oleh seluruh kelompok secara seimbang\nKonteksnya menunjukkan perbedaan tingkat penggunaan antarpelaku usaha."
+    },
+    {
+      "id_soal": "lbi-14",
+      "nomor": 14,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 12 – 14",
+        "paragraf": [
+          "Teks 1 Ekonomi Digital",
+          "Pemanfaatan sistem pembayaran digital mempercepat transaksi di banyak usaha kecil. Akan tetapi, adopsinya belum merata karena beberapa pelaku usaha menghadapi hambatan akses internet dan literasi digital. Pendampingan yang konsisten dibutuhkan agar penggunaan teknologi tidak berhenti hanya pada tahap pengenalan. Program yang berhasil bukan sekadar memasang aplikasi, melainkan membangun kebiasaan yang aman dan berkelanjutan."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Kata “pendampingan” mengacu pada ...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "penambahan biaya admin",
+        "B": "bantuan dan bimbingan selama proses",
+        "C": "pergantian pemilik toko",
+        "D": "pengurangan pelanggan",
+        "E": "penggantian seluruh perangkat"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. bantuan dan bimbingan selama proses\nPendampingan diperlukan agar penggunaan tidak berhenti di tahap pengenalan."
+    },
+    {
+      "id_soal": "lbi-15",
+      "nomor": 15,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 15 – 17",
+        "paragraf": [
+          "Teks A Mangrove",
+          "Di Desa Pesisir, abrasi meningkat setelah sebagian vegetasi mangrove ditebang untuk perluasan kawasan. Akar mangrove sebelumnya membantu menahan sedimen dan meredam energi gelombang. Pemerintah desa kemudian memulai penanaman kembali mangrove. Namun, pemulihan fungsi pelindung pantai memerlukan waktu karena bibit harus tumbuh cukup besar."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Mengapa berkurangnya mangrove berkaitan dengan abrasi?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Karena mangrove selalu menaikkan permukaan laut.",
+        "B": "Karena berkurang fungsi akar yang menahan sedimen dan meredam gelombang.",
+        "C": "Karena gelombang laut berhenti terbentuk.",
+        "D": "Karena sedimen menjadi lebih berat.",
+        "E": "Karena penanaman mangrove meningkatkan kecepatan gelombang."
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. Karena berkurang fungsi akar yang menahan sedimen dan meredam gelombang.\nTeks menghubungkan akar mangrove dengan penahanan sedimen dan pelemahan gelombang."
+    },
+    {
+      "id_soal": "lbi-16",
+      "nomor": 16,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 15 – 17",
+        "paragraf": [
+          "Teks A Mangrove",
+          "Di Desa Pesisir, abrasi meningkat setelah sebagian vegetasi mangrove ditebang untuk perluasan kawasan. Akar mangrove sebelumnya membantu menahan sedimen dan meredam energi gelombang. Pemerintah desa kemudian memulai penanaman kembali mangrove. Namun, pemulihan fungsi pelindung pantai memerlukan waktu karena bibit harus tumbuh cukup besar."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Pernyataan yang sesuai mengenai penanaman kembali mangrove adalah ...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Manfaat perlindungan pantai langsung pulih seluruhnya.",
+        "B": "Bibit tak perlu waktu tumbuh.",
+        "C": "Penanaman ditujukan untuk memperbaiki fungsi pelindung pantai secara bertahap.",
+        "D": "Abrasi hanya terjadi di wilayah tanpa penduduk.",
+        "E": "Penanaman menyebabkan gelombang bertambah besar."
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. Penanaman ditujukan untuk memperbaiki fungsi pelindung pantai secara bertahap.\nPemulihan memerlukan waktu sampai bibit tumbuh."
+    },
+    {
+      "id_soal": "lbi-17",
+      "nomor": 17,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 15 – 17",
+        "paragraf": [
+          "Teks A Mangrove",
+          "Di Desa Pesisir, abrasi meningkat setelah sebagian vegetasi mangrove ditebang untuk perluasan kawasan. Akar mangrove sebelumnya membantu menahan sedimen dan meredam energi gelombang. Pemerintah desa kemudian memulai penanaman kembali mangrove. Namun, pemulihan fungsi pelindung pantai memerlukan waktu karena bibit harus tumbuh cukup besar."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Rangkaian hubungan yang tepat ialah ...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Penebangan → fungsi penahan sedimen menurun → abrasi meningkat.",
+        "B": "Abrasi meningkat → mangrove ditebang → gelombang berhenti.",
+        "C": "Mangrove tumbuh → semua sedimen hilang → abrasi meningkat.",
+        "D": "Bibit tumbuh → penebangan berlangsung → abrasi selesai.",
+        "E": "Penebangan → akar makin kuat → abrasi menurun."
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "A",
+      "pembahasan": "Jawaban: A. Penebangan → fungsi penahan sedimen menurun → abrasi meningkat.\nIni rantai sebab-akibat yang paling dekat dengan paparan teks."
+    },
+    {
+      "id_soal": "lbi-18",
+      "nomor": 18,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 18",
+        "paragraf": [
+          "Teks B Pemurnian Air",
+          "Air sungai terlebih dahulu dialirkan ke bak pengendapan agar partikel besar turun ke dasar. Air bagian atas kemudian melewati saringan pasir untuk menahan partikel yang lebih kecil. Setelah itu, dilakukan disinfeksi guna menurunkan risiko mikroorganisme penyebab penyakit sebelum air dialirkan kepada pengguna."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Tahap yang dilakukan tepat setelah pengendapan ialah ...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Disinfeksi.",
+        "B": "Distribusi ke rumah.",
+        "C": "Penyaringan pasir.",
+        "D": "Penambahan sampah.",
+        "E": "Penguapan seluruh air."
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. Penyaringan pasir.\nTeks menyebut penyaringan setelah bak pengendapan."
+    },
+    {
+      "id_soal": "lbi-19",
+      "nomor": 19,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 19 – 22",
+        "paragraf": [
+          "Perpustakaan keliling",
+          "Sebuah perpustakaan keliling mendatangi tiga desa setiap pekan. Pada awal program, banyak anak meminjam buku cerita, tetapi hanya sedikit yang memilih buku pengetahuan. Relawan lalu mengadakan sesi membaca nyaring dan percakapan sederhana tentang isi buku pengetahuan. Dua bulan kemudian, peminjaman buku pengetahuan meningkat. Meski demikian, sebagian siswa masih kesulitan memahami istilah baru, sehingga relawan mulai menyediakan daftar kosakata singkat."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Simpulan terbaik bacaan adalah ...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Relawan hanya boleh menyediakan buku cerita.",
+        "B": "Layanan perpustakaan dan pendampingan membaca dapat meningkatkan minat pada bacaan pengetahuan, walau dukungan kosakata tetap dibutuhkan.",
+        "C": "Anak-anak semua telah menguasai istilah ilmiah.",
+        "D": "Peminjaman buku pengetahuan tidak mengalami perubahan.",
+        "E": "Perpustakaan menghentikan kunjungan ke desa."
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. Layanan perpustakaan dan pendampingan membaca dapat meningkatkan minat pada bacaan pengetahuan, walau dukungan kosakata tetap dibutuhkan.\nMemadukan hasil dan kebutuhan lanjutan. Jawaban ini tetap berada dalam batas informasi teks; opsi lain terlalu sempit, terlalu luas, bertentangan, atau membutuhkan asumsi tambahan."
+    },
+    {
+      "id_soal": "lbi-20",
+      "nomor": 20,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 19 – 22",
+        "paragraf": [
+          "Perpustakaan keliling",
+          "Sebuah perpustakaan keliling mendatangi tiga desa setiap pekan. Pada awal program, banyak anak meminjam buku cerita, tetapi hanya sedikit yang memilih buku pengetahuan. Relawan lalu mengadakan sesi membaca nyaring dan percakapan sederhana tentang isi buku pengetahuan. Dua bulan kemudian, peminjaman buku pengetahuan meningkat. Meski demikian, sebagian siswa masih kesulitan memahami istilah baru, sehingga relawan mulai menyediakan daftar kosakata singkat."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Tindakan menyiapkan daftar kosakata menyiratkan bahwa ...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Pemahaman istilah menjadi hambatan bagi sebagian siswa.",
+        "B": "Semua anak tidak suka membaca.",
+        "C": "Relawan tidak memiliki buku pengetahuan.",
+        "D": "Sesi membaca nyaring ditiadakan.",
+        "E": "Daftar kosakata selalu cukup untuk semua anak."
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "A",
+      "pembahasan": "Jawaban: A. Pemahaman istilah menjadi hambatan bagi sebagian siswa.\nDukungan langsung dari kalimat terakhir. Jawaban ini tetap berada dalam batas informasi teks; opsi lain terlalu sempit, terlalu luas, bertentangan, atau membutuhkan asumsi tambahan."
+    },
+    {
+      "id_soal": "lbi-21",
+      "nomor": 21,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 19 – 22",
+        "paragraf": [
+          "Perpustakaan keliling",
+          "Sebuah perpustakaan keliling mendatangi tiga desa setiap pekan. Pada awal program, banyak anak meminjam buku cerita, tetapi hanya sedikit yang memilih buku pengetahuan. Relawan lalu mengadakan sesi membaca nyaring dan percakapan sederhana tentang isi buku pengetahuan. Dua bulan kemudian, peminjaman buku pengetahuan meningkat. Meski demikian, sebagian siswa masih kesulitan memahami istilah baru, sehingga relawan mulai menyediakan daftar kosakata singkat."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Ringkasan tepat bacaan adalah ...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Program perpustakaan keliling disertai sesi pendampingan meningkatkan peminjaman buku pengetahuan dan dilengkapi dukungan kosakata bagi siswa yang masih kesulitan.",
+        "B": "Relawan datang ke desa hanya untuk membuat daftar istilah.",
+        "C": "Buku cerita dilarang dipinjam.",
+        "D": "Seluruh anak membaca buku pengetahuan tanpa bantuan.",
+        "E": "Program berhenti setelah dua bulan."
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "A",
+      "pembahasan": "Jawaban: A. Program perpustakaan keliling disertai sesi pendampingan meningkatkan peminjaman buku pengetahuan dan dilengkapi dukungan kosakata bagi siswa yang masih kesulitan.\nCakupan program, hasil, tantangan. Jawaban ini tetap berada dalam batas informasi teks; opsi lain terlalu sempit, terlalu luas, bertentangan, atau membutuhkan asumsi tambahan."
+    },
+    {
+      "id_soal": "lbi-22",
+      "nomor": 22,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 19 – 22",
+        "paragraf": [
+          "Perpustakaan keliling",
+          "Sebuah perpustakaan keliling mendatangi tiga desa setiap pekan. Pada awal program, banyak anak meminjam buku cerita, tetapi hanya sedikit yang memilih buku pengetahuan. Relawan lalu mengadakan sesi membaca nyaring dan percakapan sederhana tentang isi buku pengetahuan. Dua bulan kemudian, peminjaman buku pengetahuan meningkat. Meski demikian, sebagian siswa masih kesulitan memahami istilah baru, sehingga relawan mulai menyediakan daftar kosakata singkat."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Yang tidak didukung bacaan adalah ...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Program berlangsung di tiga desa.",
+        "B": "Relawan menambah kegiatan baca nyaring.",
+        "C": "Peminjaman buku pengetahuan meningkat.",
+        "D": "Sebagian siswa kesulitan istilah.",
+        "E": "Semua desa mempunyai perpustakaan permanen."
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "E",
+      "pembahasan": "Jawaban: E. Semua desa mempunyai perpustakaan permanen.\nTidak dibahas. Jawaban ini tetap berada dalam batas informasi teks; opsi lain terlalu sempit, terlalu luas, bertentangan, atau membutuhkan asumsi tambahan."
+    },
+    {
+      "id_soal": "lbi-23",
+      "nomor": 23,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 23 – 26",
+        "paragraf": [
+          "TEKS A JENDELA KELAS",
+          "(1) Seusai hujan, Rani mendapati jendela kelas masih terbuka dan beberapa buku di rak dekat jendela basah. (2) Ia segera memindahkan buku ke meja kering. (3) Ketika teman-temannya datang, Rani tidak mencari siapa yang lupa menutup jendela, tetapi mengajak mereka memilah buku yang masih dapat diselamatkan. (4) Setelah selesai, ia mengusulkan jadwal pemeriksaan jendela sebelum kelas ditinggalkan."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Tindakan Rani paling kuat menunjukkan sifat ...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "mudah menyalahkan",
+        "B": "peduli dan berinisiatif",
+        "C": "tidak suka bekerja sama",
+        "D": "menghindari tanggung jawab",
+        "E": "sering melupakan buku"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. peduli dan berinisiatif\nRani memindahkan buku, mengajak teman, dan memberi usul pencegahan. Pilihan lain tidak tepat karena bertentangan dengan rincian teks, terlalu mutlak, atau menambahkan informasi yang tidak disampaikan."
+    },
+    {
+      "id_soal": "lbi-24",
+      "nomor": 24,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 23 – 26",
+        "paragraf": [
+          "TEKS A JENDELA KELAS",
+          "(1) Seusai hujan, Rani mendapati jendela kelas masih terbuka dan beberapa buku di rak dekat jendela basah. (2) Ia segera memindahkan buku ke meja kering. (3) Ketika teman-temannya datang, Rani tidak mencari siapa yang lupa menutup jendela, tetapi mengajak mereka memilah buku yang masih dapat diselamatkan. (4) Setelah selesai, ia mengusulkan jadwal pemeriksaan jendela sebelum kelas ditinggalkan."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Konflik utama yang dihadapi tokoh adalah ...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "jendela kelas yang baru dipasang",
+        "B": "buku-buku yang basah akibat jendela terbuka",
+        "C": "ketiadaan guru saat hujan",
+        "D": "perselisihan lomba kelas",
+        "E": "rak buku yang sudah dijual"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. buku-buku yang basah akibat jendela terbuka\nMasalah muncul karena buku terkena air. Pilihan lain tidak tepat karena bertentangan dengan rincian teks, terlalu mutlak, atau menambahkan informasi yang tidak disampaikan."
+    },
+    {
+      "id_soal": "lbi-25",
+      "nomor": 25,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 23 – 26",
+        "paragraf": [
+          "TEKS A JENDELA KELAS",
+          "(1) Seusai hujan, Rani mendapati jendela kelas masih terbuka dan beberapa buku di rak dekat jendela basah. (2) Ia segera memindahkan buku ke meja kering. (3) Ketika teman-temannya datang, Rani tidak mencari siapa yang lupa menutup jendela, tetapi mengajak mereka memilah buku yang masih dapat diselamatkan. (4) Setelah selesai, ia mengusulkan jadwal pemeriksaan jendela sebelum kelas ditinggalkan."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Amanat yang paling sesuai ialah ...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "mencari kesalahan orang selalu lebih penting",
+        "B": "semua buku basah harus dibuang",
+        "C": "menangani persoalan bersama dan mencegah pengulangannya",
+        "D": "jadwal piket tidak pernah diperlukan",
+        "E": "hujan selalu merusak semua kelas"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. menangani persoalan bersama dan mencegah pengulangannya\nTokoh memilih solusi bersama dan pencegahan. Pilihan lain tidak tepat karena bertentangan dengan rincian teks, terlalu mutlak, atau menambahkan informasi yang tidak disampaikan."
+    },
+    {
+      "id_soal": "lbi-26",
+      "nomor": 26,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 23 – 26",
+        "paragraf": [
+          "TEKS A JENDELA KELAS",
+          "(1) Seusai hujan, Rani mendapati jendela kelas masih terbuka dan beberapa buku di rak dekat jendela basah. (2) Ia segera memindahkan buku ke meja kering. (3) Ketika teman-temannya datang, Rani tidak mencari siapa yang lupa menutup jendela, tetapi mengajak mereka memilah buku yang masih dapat diselamatkan. (4) Setelah selesai, ia mengusulkan jadwal pemeriksaan jendela sebelum kelas ditinggalkan."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Fungsi kalimat (4) dalam cerita adalah ...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "menciptakan konflik baru tanpa kaitan",
+        "B": "menegaskan tindak lanjut untuk mencegah masalah terulang",
+        "C": "menjelaskan lokasi sekolah",
+        "D": "menunjukkan tokoh pergi ke rumah",
+        "E": "membandingkan dua jenis buku"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. menegaskan tindak lanjut untuk mencegah masalah terulang\nUsulan jadwal menjadi solusi lanjutan. Pilihan lain tidak tepat karena bertentangan dengan rincian teks, terlalu mutlak, atau menambahkan informasi yang tidak disampaikan."
+    },
+    {
+      "id_soal": "lbi-27",
+      "nomor": 27,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 27 – 30",
+        "paragraf": [
+          "Bacaan 1 Program Sarapan Sekolah",
+          "(1) Selama tiga minggu, satu sekolah mengadakan program sarapan gratis bagi 90 siswa yang mendaftar. (2) Di akhir program, 70 siswa mengaku lebih mudah berkonsentrasi pada jam pertama. (3) Sekolah belum membandingkan peserta dengan siswa lain yang memiliki kebiasaan tidur dan jadwal belajar serupa. (4) Panitia mengusulkan program dilanjutkan sambil memperbaiki pencatatan menu, kehadiran, dan hasil belajar. (5) Seorang pengamat mengingatkan bahwa laporan perasaan siswa bukan satu-satunya ukuran peningkatan prestasi akademik."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Pernyataan yang paling tepat mengenai data pada kalimat (2) adalah ...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "70 siswa terbukti memperoleh nilai sempurna",
+        "B": "70 dari 90 siswa melaporkan konsentrasi lebih baik, tetapi hal itu bukan bukti langsung peningkatan nilai",
+        "C": "semua peserta memiliki kebiasaan tidur sama",
+        "D": "hanya 20 siswa ikut program",
+        "E": "laporan subjektif selalu tidak berguna"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. 70 dari 90 siswa melaporkan konsentrasi lebih baik, tetapi hal itu bukan bukti langsung peningkatan nilai\nLaporan konsentrasi berbeda dari ukuran hasil belajar. Pilihan lain tidak paling tepat karena terlalu mutlak, tidak relevan, tidak dinyatakan, atau menambah klaim yang belum dibuktikan teks."
+    },
+    {
+      "id_soal": "lbi-28",
+      "nomor": 28,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 27 – 30",
+        "paragraf": [
+          "Bacaan 1 Program Sarapan Sekolah",
+          "(1) Selama tiga minggu, satu sekolah mengadakan program sarapan gratis bagi 90 siswa yang mendaftar. (2) Di akhir program, 70 siswa mengaku lebih mudah berkonsentrasi pada jam pertama. (3) Sekolah belum membandingkan peserta dengan siswa lain yang memiliki kebiasaan tidur dan jadwal belajar serupa. (4) Panitia mengusulkan program dilanjutkan sambil memperbaiki pencatatan menu, kehadiran, dan hasil belajar. (5) Seorang pengamat mengingatkan bahwa laporan perasaan siswa bukan satu-satunya ukuran peningkatan prestasi akademik."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Kelemahan utama jika program dinyatakan pasti meningkatkan nilai seluruh siswa adalah ...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "program berlangsung di sekolah",
+        "B": "jumlah menu tidak disebut",
+        "C": "tidak ada pembanding yang mempertimbangkan faktor lain",
+        "D": "program menyediakan sarapan",
+        "E": "program hanya berlangsung di pagi hari"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. tidak ada pembanding yang mempertimbangkan faktor lain\nTidak ada kelompok pembanding untuk memisahkan pengaruh program. Pilihan lain tidak paling tepat karena terlalu mutlak, tidak relevan, tidak dinyatakan, atau menambah klaim yang belum dibuktikan teks."
+    },
+    {
+      "id_soal": "lbi-29",
+      "nomor": 29,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 27 – 30",
+        "paragraf": [
+          "Bacaan 1 Program Sarapan Sekolah",
+          "(1) Selama tiga minggu, satu sekolah mengadakan program sarapan gratis bagi 90 siswa yang mendaftar. (2) Di akhir program, 70 siswa mengaku lebih mudah berkonsentrasi pada jam pertama. (3) Sekolah belum membandingkan peserta dengan siswa lain yang memiliki kebiasaan tidur dan jadwal belajar serupa. (4) Panitia mengusulkan program dilanjutkan sambil memperbaiki pencatatan menu, kehadiran, dan hasil belajar. (5) Seorang pengamat mengingatkan bahwa laporan perasaan siswa bukan satu-satunya ukuran peningkatan prestasi akademik."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Sikap panitia pada kalimat (4) paling tepat disebut ...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "menolak evaluasi",
+        "B": "ingin melanjutkan sambil meningkatkan kualitas data",
+        "C": "menyatakan penelitian selesai",
+        "D": "mengabaikan peserta",
+        "E": "memastikan semua sekolah wajib meniru"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. ingin melanjutkan sambil meningkatkan kualitas data\nPerpanjangan dan perbaikan pencatatan menandakan evaluasi berlanjut. Pilihan lain tidak paling tepat karena terlalu mutlak, tidak relevan, tidak dinyatakan, atau menambah klaim yang belum dibuktikan teks."
+    },
+    {
+      "id_soal": "lbi-30",
+      "nomor": 30,
+      "stimulus": {
+        "instruksi": "Bacaan untuk soal nomor 27 – 30",
+        "paragraf": [
+          "Bacaan 1 Program Sarapan Sekolah",
+          "(1) Selama tiga minggu, satu sekolah mengadakan program sarapan gratis bagi 90 siswa yang mendaftar. (2) Di akhir program, 70 siswa mengaku lebih mudah berkonsentrasi pada jam pertama. (3) Sekolah belum membandingkan peserta dengan siswa lain yang memiliki kebiasaan tidur dan jadwal belajar serupa. (4) Panitia mengusulkan program dilanjutkan sambil memperbaiki pencatatan menu, kehadiran, dan hasil belajar. (5) Seorang pengamat mengingatkan bahwa laporan perasaan siswa bukan satu-satunya ukuran peningkatan prestasi akademik."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Langkah paling sesuai bagi sekolah lain adalah ...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "menjamin sarapan langsung menaikkan semua nilai",
+        "B": "mengadopsi tanpa memeriksa kebutuhan",
+        "C": "menguji kebutuhan dan dampak dengan ukuran yang jelas",
+        "D": "melarang sarapan di rumah",
+        "E": "menghentikan seluruh kegiatan jam pertama"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. menguji kebutuhan dan dampak dengan ukuran yang jelas\nPenerapan perlu konteks, ukuran, dan pengujian. Pilihan lain tidak paling tepat karena terlalu mutlak, tidak relevan, tidak dinyatakan, atau menambah klaim yang belum dibuktikan teks."
+    }
+  ]
+}

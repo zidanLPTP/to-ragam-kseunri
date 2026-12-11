@@ -1,0 +1,310 @@
+{
+  "urutan": 7,
+  "kode": "PM",
+  "nama": "Penalaran Matematika",
+  "jumlah_soal": 20,
+  "durasi_menit": 43,
+  "petunjuk": "Petunjuk: Bacalah setiap soal dengan cermat, pilih informasi yang relevan, susun model matematikanya, lalu pilih satu jawaban yang paling tepat.",
+  "daftar_soal": [
+    {
+      "id_soal": "pm-01",
+      "nomor": 1,
+      "stimulus": null,
+      "pertanyaan": "Dua layanan pengingat mengirim notifikasi setiap 17 menit dan 23 menit. Jika keduanya berbunyi bersama pada pukul 08.00, berapa menit lagi keduanya akan berbunyi bersama?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "469",
+        "B": "313",
+        "C": "430",
+        "D": "352",
+        "E": "391"
+      }
+    },
+    {
+      "id_soal": "pm-02",
+      "nomor": 2,
+      "stimulus": null,
+      "pertanyaan": "Sebuah panitia membeli 5 paket perlengkapan dengan harga Rp18.000 per paket. Toko memberi potongan 15%. Berapa total yang harus dibayar panitia?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "76.500",
+        "B": "68.850",
+        "C": "91.800",
+        "D": "84.150",
+        "E": "61.200"
+      }
+    },
+    {
+      "id_soal": "pm-03",
+      "nomor": 3,
+      "stimulus": null,
+      "pertanyaan": "Koperasi menjual air mineral dengan harga tetap Rp7.500 per dus. Sekolah membeli 36 dus untuk kegiatan pertama. Jika kegiatan berikutnya memerlukan 48 dus, berapa biaya pembeliannya?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "396.000",
+        "B": "324.000",
+        "C": "432.000",
+        "D": "360.000",
+        "E": "288.000"
+      }
+    },
+    {
+      "id_soal": "pm-04",
+      "nomor": 4,
+      "stimulus": null,
+      "pertanyaan": "Sebuah kendaraan menghabiskan 4 liter bahan bakar untuk setiap 20 km. Jika kendaraan menempuh 220 km dengan kondisi sama, berapa liter bahan bakar yang diperlukan?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "46 liter",
+        "B": "43 liter",
+        "C": "44 liter",
+        "D": "45 liter",
+        "E": "42 liter"
+      }
+    },
+    {
+      "id_soal": "pm-05",
+      "nomor": 5,
+      "stimulus": null,
+      "pertanyaan": "6 mesin identik menghasilkan 1650 unit dalam 11 jam. Jika jumlah mesin tetap dan produksi berlangsung 14 jam, berapa unit yang dihasilkan oleh setiap mesin?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "398 unit",
+        "B": "350 unit",
+        "C": "375 unit",
+        "D": "352 unit",
+        "E": "327 unit"
+      }
+    },
+    {
+      "id_soal": "pm-06",
+      "nomor": 6,
+      "stimulus": null,
+      "pertanyaan": "Sebanyak 14 pekerja dapat menyelesaikan renovasi dalam 32 hari. Jika jumlah pekerja menjadi 28 orang dan produktivitas tiap pekerja sama, berapa hari yang diperlukan?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "18 hari",
+        "B": "17 hari",
+        "C": "16 hari",
+        "D": "14 hari",
+        "E": "15 hari"
+      }
+    },
+    {
+      "id_soal": "pm-07",
+      "nomor": 7,
+      "stimulus": null,
+      "pertanyaan": "Luas taman persegi panjang dinyatakan oleh (x + 4)(x + 4). Jika x = 11, berapa luas taman dalam satuan luas?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "225 satuan luas",
+        "B": "227 satuan luas",
+        "C": "224 satuan luas",
+        "D": "223 satuan luas",
+        "E": "226 satuan luas"
+      }
+    },
+    {
+      "id_soal": "pm-08",
+      "nomor": 8,
+      "stimulus": null,
+      "pertanyaan": "Koperasi memberi bunga tunggal 8% per tahun untuk simpanan Rp1.400.000 selama 10 bulan. Berapa bunga yang diperoleh?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "84.000",
+        "B": "93.333",
+        "C": "111.999",
+        "D": "74.667",
+        "E": "102.666"
+      }
+    },
+    {
+      "id_soal": "pm-09",
+      "nomor": 9,
+      "stimulus": null,
+      "pertanyaan": "Pedagang membeli sebuah alat seharga Rp170.000 lalu menjualnya Rp210.000. Berapa persentase keuntungan terhadap harga beli?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "22,53%",
+        "B": "24,53%",
+        "C": "25,53%",
+        "D": "21,53%",
+        "E": "23,53%"
+      }
+    },
+    {
+      "id_soal": "pm-10",
+      "nomor": 10,
+      "stimulus": null,
+      "pertanyaan": "Jumlah usia kakak dan adik adalah 33 tahun. Kakak 5 tahun lebih tua daripada adik. Berapa usia adik?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "15 tahun",
+        "B": "17 tahun",
+        "C": "13 tahun",
+        "D": "14 tahun",
+        "E": "16 tahun"
+      }
+    },
+    {
+      "id_soal": "pm-11",
+      "nomor": 11,
+      "stimulus": null,
+      "pertanyaan": "Biaya paket kegiatan memenuhi persamaan 4(x − 2) = 44. Berapa nilai x yang memenuhi?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "14",
+        "B": "15",
+        "C": "16",
+        "D": "12",
+        "E": "13"
+      }
+    },
+    {
+      "id_soal": "pm-12",
+      "nomor": 12,
+      "stimulus": null,
+      "pertanyaan": "Dua jenis tiket memiliki harga 3 dan 5 ribu rupiah. Terjual 11 tiket dengan total penerimaan 39 ribu rupiah. Berapa banyak tiket jenis pertama?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "9 tiket",
+        "B": "8 tiket",
+        "C": "10 tiket",
+        "D": "11 tiket",
+        "E": "7 tiket"
+      }
+    },
+    {
+      "id_soal": "pm-13",
+      "nomor": 13,
+      "stimulus": null,
+      "pertanyaan": "Jumlah dua bilangan adalah 16. Tiga kali bilangan pertama ditambah dua kali bilangan kedua adalah 43. Berapa bilangan pertama?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "14",
+        "B": "12",
+        "C": "10",
+        "D": "13",
+        "E": "11"
+      }
+    },
+    {
+      "id_soal": "pm-14",
+      "nomor": 14,
+      "stimulus": null,
+      "pertanyaan": "Panitia memiliki anggaran Rp100.000 untuk membeli paket perlengkapan seharga Rp7.000 per paket. Berapa jumlah maksimum paket utuh yang dapat dibeli?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "17 paket",
+        "B": "14 paket",
+        "C": "13 paket",
+        "D": "16 paket",
+        "E": "12 paket"
+      }
+    },
+    {
+      "id_soal": "pm-15",
+      "nomor": 15,
+      "stimulus": null,
+      "pertanyaan": "Skor akhir peserta memenuhi 4x + 2 > 41. Berapa nilai x terkecil jika x bilangan bulat?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "13",
+        "B": "9",
+        "C": "8",
+        "D": "12",
+        "E": "10"
+      }
+    },
+    {
+      "id_soal": "pm-16",
+      "nomor": 16,
+      "stimulus": null,
+      "pertanyaan": "Usaha memproduksi produk X (x unit) dan Y (y unit). Kendala bahan dan waktu adalah x + y ≤ 42, 2x + y ≤ 54, x, y ≥ 0. Keuntungan (ribu rupiah) adalah 3x + 2y. Berapa keuntungan maksimum?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "96 ribu rupiah",
+        "B": "94 ribu rupiah",
+        "C": "100 ribu rupiah",
+        "D": "98 ribu rupiah",
+        "E": "92 ribu rupiah"
+      }
+    },
+    {
+      "id_soal": "pm-17",
+      "nomor": 17,
+      "stimulus": null,
+      "pertanyaan": "Usaha memproduksi produk X (x unit) dan Y (y unit). Kendala bahan dan waktu adalah x + y ≤ 40, 2x + y ≤ 52, x, y ≥ 0. Keuntungan (ribu rupiah) adalah 3x + 2y. Berapa keuntungan maksimum?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "96 ribu rupiah",
+        "B": "90 ribu rupiah",
+        "C": "94 ribu rupiah",
+        "D": "88 ribu rupiah",
+        "E": "92 ribu rupiah"
+      }
+    },
+    {
+      "id_soal": "pm-18",
+      "nomor": 18,
+      "stimulus": null,
+      "pertanyaan": "Sudut pusat sebuah wahana adalah 105°. Berapa besar sudut tersebut dalam radian dalam bentuk paling sederhana?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "7/12 π rad",
+        "B": "1/2 π rad",
+        "C": "2/3 π rad",
+        "D": "5/12 π rad",
+        "E": "3/4 π rad"
+      }
+    },
+    {
+      "id_soal": "pm-19",
+      "nomor": 19,
+      "stimulus": null,
+      "pertanyaan": "Panitia olimpiade sains sekolah menyelenggarakan tes seleksi yang diikuti 40 peserta. Rata-rata nilai seluruh peserta adalah 62. Rata-rata nilai 24 peserta putri adalah 64, sedangkan sisanya adalah peserta putra. Selisih rata-rata nilai peserta putri dan rata-rata nilai peserta putra adalah ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6",
+        "E": "7"
+      }
+    },
+    {
+      "id_soal": "pm-20",
+      "nomor": 20,
+      "stimulus": null,
+      "pertanyaan": "Sebuah kolam berbentuk persegi panjang berukuran 8 m × 5 m. Dasar kolam akan dipasangi ubin. Jika satu ubin menutup luas 0,25 m², berapa ubin minimum yang dibutuhkan?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "40",
+        "B": "80",
+        "C": "100",
+        "D": "160",
+        "E": "200"
+      }
+    }
+  ]
+}

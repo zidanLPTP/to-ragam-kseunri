@@ -1,0 +1,387 @@
+{
+  "urutan": 4,
+  "kode": "PK",
+  "nama": "Pengetahuan Kuantitatif",
+  "jumlah_soal": 20,
+  "durasi_menit": 20,
+  "petunjuk": "Petunjuk: Pilihlah satu jawaban yang paling tepat pada setiap soal.",
+  "daftar_soal": [
+    {
+      "id_soal": "pk-01",
+      "nomor": 1,
+      "stimulus": null,
+      "pertanyaan": "Suatu bilangan bulat positif jika dibagi 5 bersisa 2 dan jika dibagi 7 bersisa 3. Bilangan terkecil yang memenuhi kedua kondisi tersebut adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "12",
+        "B": "17",
+        "C": "22",
+        "D": "27",
+        "E": "32"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. 17\nMateri: Bilangan\nDiketahui:\nBilangan N bersisa 2 jika dibagi 5.\nBilangan N bersisa 3 jika dibagi 7.\nDitanya:\nBilangan bulat positif N terkecil yang memenuhi kedua syarat.\nPenyelesaian:\nLangkah 1. Tulis bentuk umum syarat pertama.\nN = 5k + 2, sehingga N = 2, 7, 12, 17, 22, 27, 32, …\nLangkah 2. Uji tiap bilangan tersebut terhadap syarat kedua (sisa 3 jika dibagi 7).\n2 ÷ 7 → sisa 2 (tidak memenuhi)\n7 ÷ 7 → sisa 0 (tidak memenuhi)\n12 ÷ 7 → sisa 5 (tidak memenuhi)\n17 ÷ 7 → sisa 3 (memenuhi)\nLangkah 3. Pengecekan.\n17 = 3 × 5 + 2 dan 17 = 2 × 7 + 3. Kedua syarat terpenuhi.\nJadi, bilangan terkecil yang memenuhi adalah 17. Jawaban: B"
+    },
+    {
+      "id_soal": "pk-02",
+      "nomor": 2,
+      "stimulus": null,
+      "pertanyaan": "Dalam suatu kelas terdapat 40 siswa. Sebanyak 23 siswa menyukai Matematika, 19 siswa menyukai Bahasa Inggris, dan 8 siswa menyukai keduanya. Banyak siswa yang hanya menyukai salah satu dari kedua mata pelajaran tersebut adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "24",
+        "B": "25",
+        "C": "26",
+        "D": "27",
+        "E": "28"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. 26\nMateri: Himpunan\nDiketahui:\nn(S) = 40, n(M) = 23, n(E) = 19, n(M ∩ E) = 8.\nDitanya:\nBanyak siswa yang hanya menyukai salah satu mata pelajaran.\nPenyelesaian:\nLangkah 1. Hitung siswa yang hanya menyukai Matematika.\nn(M saja) = n(M) − n(M ∩ E) = 23 − 8 = 15\nLangkah 2. Hitung siswa yang hanya menyukai Bahasa Inggris.\nn(E saja) = n(E) − n(M ∩ E) = 19 − 8 = 11\nLangkah 3. Jumlahkan kedua hasil.\n15 + 11 = 26\nLangkah 4. Pengecekan.\nn(M ∪ E) = 23 + 19 − 8 = 34, sehingga yang hanya salah satu = 34 − 8 = 26.\n(Sisanya 40 − 34 = 6 siswa tidak menyukai keduanya.)\nJadi, banyak siswa yang hanya menyukai salah satu pelajaran adalah 26 siswa. Jawaban: C"
+    },
+    {
+      "id_soal": "pk-03",
+      "nomor": 3,
+      "stimulus": null,
+      "pertanyaan": "Jika x1 dan x2 merupakan akar-akar persamaan kuadrat x2 − 7x + 12 = 0, maka nilai x12 + x22 adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "13",
+        "B": "17",
+        "C": "21",
+        "D": "25",
+        "E": "29"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. 25\nMateri: Persamaan Kuadrat\nDiketahui:\nPersamaan x2 − 7x + 12 = 0 dengan a = 1, b = −7, c = 12.\nDitanya:\nNilai x12 + x22.\nPenyelesaian:\nLangkah 1. Tentukan jumlah dan hasil kali akar.\nx1 + x2 = −b/a = 7\nx1 · x2 = c/a = 12\nLangkah 2. Gunakan identitas aljabar.\nx12 + x22 = (x1 + x2)2 − 2x1x2\nLangkah 3. Substitusikan nilainya.\n= 72 − 2(12) = 49 − 24 = 25\nLangkah 4. Pengecekan.\n(x − 3)(x − 4) = 0, sehingga akarnya 3 dan 4. Maka 32 + 42 = 9 + 16 = 25.\nJadi, nilai x12 + x22 = 25. Jawaban: D"
+    },
+    {
+      "id_soal": "pk-04",
+      "nomor": 4,
+      "stimulus": null,
+      "pertanyaan": "Himpunan penyelesaian pertidaksamaan x2 − 5x + 6 ≤ 0 adalah interval bilangan real yang memenuhi ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "x < 2 atau x > 3",
+        "B": "2 < x < 3",
+        "C": "x ≤ 2 atau x ≥ 3",
+        "D": "2 ≤ x ≤ 3",
+        "E": "x ≥ 3"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. 2 ≤ x ≤ 3\nMateri: Pertidaksamaan Kuadrat\nDiketahui:\nPertidaksamaan x2 − 5x + 6 ≤ 0.\nDitanya:\nHimpunan penyelesaian pertidaksamaan.\nPenyelesaian:\nLangkah 1. Faktorkan bentuk kuadratnya.\nx2 − 5x + 6 = (x − 2)(x − 3)\nLangkah 2. Tentukan pembuat nol.\n(x − 2)(x − 3) = 0, sehingga x = 2 atau x = 3\nLangkah 3. Uji tanda pada garis bilangan.\nx < 2, misal x = 0: (−2)(−3) = 6 (positif)\n2 < x < 3, misal x = 2,5: (0,5)(−0,5) = −0,25 (negatif)\nx > 3, misal x = 4: (2)(1) = 2 (positif)\nLangkah 4. Ambil daerah yang memenuhi.\nTanda pertidaksamaan ≤ 0, maka dipilih daerah negatif beserta kedua titik ujungnya (nilai 0).\nJadi, himpunan penyelesaiannya adalah 2 ≤ x ≤ 3. Jawaban: D"
+    },
+    {
+      "id_soal": "pk-05",
+      "nomor": 5,
+      "stimulus": null,
+      "pertanyaan": "Diketahui fungsi f(x) = 2x + 3 dan (f ∘ g)(x) = 4x2 − 2x + 7. Nilai g(2) adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "4",
+        "B": "6",
+        "C": "8",
+        "D": "10",
+        "E": "12"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. 8\nMateri: Fungsi Komposisi\nDiketahui:\nf(x) = 2x + 3\n(f ∘ g)(x) = 4x2 − 2x + 7\nDitanya:\nNilai g(2).\nPenyelesaian:\nLangkah 1. Tulis definisi fungsi komposisi.\n(f ∘ g)(x) = f(g(x)) = 2·g(x) + 3\nLangkah 2. Samakan dengan bentuk yang diketahui.\n2·g(x) + 3 = 4x2 − 2x + 7\n2·g(x) = 4x2 − 2x + 4\ng(x) = 2x2 − x + 2\nLangkah 3. Hitung g(2).\ng(2) = 2(2)2 − 2 + 2 = 8 − 2 + 2 = 8\nLangkah 4. Pengecekan.\n(f ∘ g)(2) = 4(2)2 − 2(2) + 7 = 16 − 4 + 7 = 19\nf(g(2)) = f(8) = 2(8) + 3 = 19 (cocok)\nCara cepat: 2·g(2) + 3 = 19, maka g(2) = (19 − 3) ÷ 2 = 8.\nJadi, nilai g(2) = 8. Jawaban: C"
+    },
+    {
+      "id_soal": "pk-06",
+      "nomor": 6,
+      "stimulus": null,
+      "pertanyaan": "Diketahui fungsi f(x) = √(2x − 4). Domain atau daerah asal fungsi tersebut adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "x ≤ 2",
+        "B": "x < 2",
+        "C": "x ≥ 2",
+        "D": "x > 2",
+        "E": "Semua bilangan real"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. x ≥ 2\nMateri: Fungsi, Domain\nDiketahui:\nf(x) = √(2x − 4).\nDitanya:\nDomain (daerah asal) fungsi f.\nPenyelesaian:\nLangkah 1. Tentukan syarat fungsi akar.\nBilangan di bawah tanda akar harus tidak negatif, yaitu 2x − 4 ≥ 0.\nLangkah 2. Selesaikan pertidaksamaan.\n2x ≥ 4\nx ≥ 2\nLangkah 3. Pengecekan.\nx = 2 → f(2) = √0 = 0 (terdefinisi).\nx = 1 → f(1) = √(−2) (bukan bilangan real).\nJadi, domain fungsi adalah x ≥ 2. Jawaban: C"
+    },
+    {
+      "id_soal": "pk-07",
+      "nomor": 7,
+      "stimulus": null,
+      "pertanyaan": "Enam orang pekerja dapat menyelesaikan suatu pekerjaan dalam waktu 12 hari. Jika kemampuan setiap pekerja sama dan pekerjaan tersebut harus diselesaikan dalam 9 hari, banyak pekerja tambahan yang diperlukan adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "1 orang",
+        "B": "2 orang",
+        "C": "3 orang",
+        "D": "4 orang",
+        "E": "5 orang"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. 2 orang\nMateri: Perbandingan Berbalik Nilai\nDiketahui:\n6 pekerja menyelesaikan pekerjaan dalam 12 hari.\nTarget baru: selesai dalam 9 hari.\nDitanya:\nBanyak pekerja tambahan.\nPenyelesaian:\nLangkah 1. Tentukan jenis perbandingan.\nMakin banyak pekerja, makin sedikit hari yang dibutuhkan (berbanding terbalik).\nLangkah 2. Hitung beban kerja total.\n6 × 12 = 72 (satuan orang-hari)\nLangkah 3. Hitung pekerja yang dibutuhkan untuk 9 hari.\n72 ÷ 9 = 8 orang\nLangkah 4. Hitung pekerja tambahan.\n8 − 6 = 2 orang\nJadi, banyak pekerja tambahan yang diperlukan adalah 2 orang. Jawaban: B"
+    },
+    {
+      "id_soal": "pk-08",
+      "nomor": 8,
+      "stimulus": null,
+      "pertanyaan": "Diketahui 2x+1 = 8x−1. Nilai x yang memenuhi persamaan tersebut adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. 2\nMateri: Eksponen\nDiketahui:\n2x+1 = 8x−1.\nDitanya:\nNilai x.\nPenyelesaian:\nLangkah 1. Samakan bilangan pokok.\nKarena 8 = 23, maka 8x−1 = (23)x−1 = 23(x−1).\nLangkah 2. Tulis ulang persamaan.\n2x+1 = 23(x−1)\nLangkah 3. Samakan eksponen (karena bilangan pokok sama).\nx + 1 = 3x − 3\n1 + 3 = 3x − x\n4 = 2x, sehingga x = 2\nLangkah 4. Pengecekan.\nRuas kiri: 23 = 8. Ruas kanan: 81 = 8. Keduanya sama.\nJadi, nilai x yang memenuhi adalah 2. Jawaban: B"
+    },
+    {
+      "id_soal": "pk-09",
+      "nomor": 9,
+      "stimulus": null,
+      "pertanyaan": "Perhatikan barisan bilangan berikut: 2, 6, 12, 20, 30, … Bilangan berikutnya dalam barisan tersebut adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "36",
+        "B": "38",
+        "C": "40",
+        "D": "42",
+        "E": "44"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. 42\nMateri: Pola Bilangan\nDiketahui:\nBarisan 2, 6, 12, 20, 30, …\nDitanya:\nSuku berikutnya (suku ke-6).\nPenyelesaian:\nLangkah 1. Cari selisih antarsuku.\n6 − 2 = 4; 12 − 6 = 6; 20 − 12 = 8; 30 − 20 = 10\nSelisihnya 4, 6, 8, 10 (bertambah 2 setiap kali).\nLangkah 2. Tentukan selisih berikutnya.\nSelisih berikutnya adalah 12, sehingga suku ke-6 = 30 + 12 = 42.\nLangkah 3. Pengecekan dengan rumus suku ke-n.\nSuku-sukunya 1×2, 2×3, 3×4, 4×5, 5×6, sehingga Un = n(n + 1).\nU6 = 6 × 7 = 42.\nJadi, bilangan berikutnya adalah 42. Jawaban: D"
+    },
+    {
+      "id_soal": "pk-10",
+      "nomor": 10,
+      "stimulus": null,
+      "pertanyaan": "Diketahui x + y = 10 dan xy = 21. Nilai dari x2 + y2 adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "42",
+        "B": "48",
+        "C": "52",
+        "D": "56",
+        "E": "58"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "E",
+      "pembahasan": "Jawaban: E. 58\nMateri: Aljabar\nDiketahui:\nx + y = 10 dan xy = 21.\nDitanya:\nNilai x2 + y2.\nPenyelesaian:\nLangkah 1. Kuadratkan jumlah kedua bilangan.\n(x + y)2 = x2 + 2xy + y2\nLangkah 2. Ubah menjadi bentuk yang dicari.\nx2 + y2 = (x + y)2 − 2xy\nLangkah 3. Substitusikan nilainya.\n= 102 − 2(21) = 100 − 42 = 58\nLangkah 4. Pengecekan.\nBilangan yang jumlahnya 10 dan hasil kalinya 21 adalah 3 dan 7. Maka 32 + 72 = 9 + 49 = 58.\nJadi, nilai x2 + y2 = 58. Jawaban: E"
+    },
+    {
+      "id_soal": "pk-11",
+      "nomor": 11,
+      "stimulus": null,
+      "pertanyaan": "Rata-rata dari lima bilangan 4, 6, 7, x, dan 10 adalah 7. Nilai x adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "6",
+        "B": "7",
+        "C": "8",
+        "D": "9",
+        "E": "10"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. 8\nMateri: Statistika (Rata-rata)\nDiketahui:\nData: 4, 6, 7, x, 10 (banyak data = 5).\nRata-rata = 7.\nDitanya:\nNilai x.\nPenyelesaian:\nLangkah 1. Tentukan jumlah seluruh data.\nJumlah data = rata-rata × banyak data = 7 × 5 = 35\nLangkah 2. Susun persamaan.\n4 + 6 + 7 + x + 10 = 35\n27 + x = 35\nLangkah 3. Selesaikan.\nx = 35 − 27 = 8\nJadi, nilai x adalah 8. Jawaban: C"
+    },
+    {
+      "id_soal": "pk-12",
+      "nomor": 12,
+      "stimulus": null,
+      "pertanyaan": "Sebuah kotak berisi 3 bola merah, 2 bola biru, dan 5 bola hijau. Dua bola diambil secara acak berturut-turut tanpa pengembalian. Peluang terambilnya dua bola dengan warna yang sama adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "2/5",
+        "B": "1/2",
+        "C": "3/5",
+        "D": "7/10",
+        "E": "4/5"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "A",
+      "pembahasan": "Jawaban: A. 2/5\nMateri: Peluang\nDiketahui:\n3 bola merah dan 2 bola biru (total 5 bola).\nDiambil 2 bola tanpa pengembalian.\nDitanya:\nPeluang kedua bola berwarna sama.\nPenyelesaian:\nLangkah 1. Hitung banyak seluruh kemungkinan.\nn(S) = C(5, 2) = (5 × 4) ÷ 2 = 10\nLangkah 2. Hitung kejadian dua bola sewarna.\nDua merah: C(3, 2) = 3\nDua biru: C(2, 2) = 1\nLangkah 3. Jumlahkan kejadian yang diinginkan.\nn(A) = 3 + 1 = 4\nLangkah 4. Hitung peluang.\nP(A) = n(A) ÷ n(S)\nP(A) = 4 ÷ 10\nP(A) = 2/5\nLangkah 5. Pengecekan dengan cara berurutan.\n(3/5 × 2/4) + (2/5 × 1/4)\n= 6/20 + 2/20\n= 8/20\n= 2/5\nJadi, peluang terambilnya dua bola sewarna adalah 2/5. Jawaban: A"
+    },
+    {
+      "id_soal": "pk-13",
+      "nomor": 13,
+      "stimulus": null,
+      "pertanyaan": "Sebuah persegi panjang memiliki keliling 34 cm. Jika panjangnya 3 cm lebih besar daripada lebarnya, luas persegi panjang tersebut adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "60 cm²",
+        "B": "64 cm²",
+        "C": "66 cm²",
+        "D": "70 cm²",
+        "E": "72 cm²"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. 70 cm²\nMateri: Geometri (Persegi Panjang)\nDiketahui:\nKeliling = 34 cm.\nPanjang = lebar + 3, atau p = l + 3.\nDitanya:\nLuas persegi panjang.\nPenyelesaian:\nLangkah 1. Gunakan rumus keliling.\n2(p + l) = 34, sehingga p + l = 17\nLangkah 2. Substitusikan p = l + 3.\n(l + 3) + l = 17\n2l = 14, sehingga l = 7 cm dan p = 10 cm\nLangkah 3. Hitung luas.\nL = p × l = 10 × 7 = 70 cm²\nJadi, luas persegi panjang tersebut adalah 70 cm². Jawaban: D"
+    },
+    {
+      "id_soal": "pk-14",
+      "nomor": 14,
+      "stimulus": null,
+      "pertanyaan": "Sebuah segitiga siku-siku memiliki panjang kedua sisi tegaknya masing-masing 6 cm dan 8 cm. Luas segitiga tersebut adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "18 cm²",
+        "B": "20 cm²",
+        "C": "22 cm²",
+        "D": "24 cm²",
+        "E": "26 cm²"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. 24 cm²\nMateri: Geometri (Segitiga)\nDiketahui:\nSegitiga siku-siku dengan sisi tegak 6 cm dan 8 cm.\nDitanya:\nLuas segitiga.\nPenyelesaian:\nLangkah 1. Tentukan alas dan tinggi.\nPada segitiga siku-siku, kedua sisi tegak saling tegak lurus sehingga dapat dijadikan alas dan tinggi.\nAlas = 8 cm dan tinggi = 6 cm.\nLangkah 2. Hitung luas.\nL = ½ × alas × tinggi = ½ × 8 × 6 = 24 cm²\nCatatan.\nPanjang sisi miring (10 cm) tidak diperlukan untuk menghitung luas.\nJadi, luas segitiga tersebut adalah 24 cm². Jawaban: D"
+    },
+    {
+      "id_soal": "pk-15",
+      "nomor": 15,
+      "stimulus": null,
+      "pertanyaan": "Sebuah tabung memiliki jari-jari alas 7 cm dan tinggi 10 cm. Jika π = 22/7, volume tabung tersebut adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "1.320 cm³",
+        "B": "1.430 cm³",
+        "C": "1.540 cm³",
+        "D": "1.650 cm³",
+        "E": "1.760 cm³"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. 1.540 cm³\nMateri: Bangun Ruang (Tabung)\nDiketahui:\nr = 7 cm, t = 10 cm, π = 22/7.\nDitanya:\nVolume tabung.\nPenyelesaian:\nLangkah 1. Tulis rumus volume tabung.\nV = π r2 t\nLangkah 2. Substitusikan nilainya.\nV = 22/7 × 7 × 7 × 10\nLangkah 3. Sederhanakan (coret satu angka 7 dengan penyebut).\nV = 22 × 7 × 10 = 154 × 10 = 1.540 cm³\nJadi, volume tabung tersebut adalah 1.540 cm³. Jawaban: C"
+    },
+    {
+      "id_soal": "pk-16",
+      "nomor": 16,
+      "stimulus": null,
+      "pertanyaan": "Pada suatu barisan aritmetika, suku ke-2 adalah 7 dan suku ke-5 adalah 16. Suku ke-10 barisan tersebut adalah ........",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "28",
+        "B": "31",
+        "C": "34",
+        "D": "37",
+        "E": "40"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. 31\nMateri: Barisan dan Deret Aritmetika\nDiketahui:\nBarisan aritmetika dengan U₂= 7 dan U₅ = 16.\nDitanya:\nSuku ke-10 (U₁₀).\nPenyelesaian:\nLangkah 1. Tulis rumus suku ke-n barisan aritmetika.\nUn = a + (n − 1)b\nU₂ = a + b = 7 …(1)\nU₅ = a + 4 b = 16 …(2)\nLangkah 2. Eliminasi a: kurangkan persamaan (2) dengan (1).\n3b = 9, sehingga b = 3\nLangkah 3. Cari suku pertama.\nDari (1): a + 3 = 7, sehingga a = 4\nLangkah 4. Hitung jumlah 10 suku pertama.\nU₁₀ = a + 9b U₁₀ = 4 + 9(3) U₁₀ = 4 + 27 U₁₀ = 31\nLangkah 5. Pengecekan.\nBarisannya 4, 7, 10, 13, 16, 19, 22, 25, 28, 31. U₂ = 7, U₅ = 16, dan U₁₀ = 31 (cocok).\nJadi, suku ke-10 barisan tersebut adalah 31. Jawaban: B"
+    },
+    {
+      "id_soal": "pk-17",
+      "nomor": 17,
+      "stimulus": null,
+      "pertanyaan": "Nilai dari 2log 16 + 3log 27 adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6",
+        "E": "7"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "E",
+      "pembahasan": "Jawaban: E. 7\nMateri: Logaritma\nDiketahui:\nBentuk logaritma 2log 16 + 3log 27.\nDitanya:\nNilai dari bentuk tersebut.\nPenyelesaian:\nLangkah 1. Ingat sifat logaritma.\nalog an = n\nLangkah 2. Hitung suku pertama.\n2log 16 = 2log 24 = 4\nLangkah 3. Hitung suku kedua.\n3log 27 = 3log 33 = 3\nLangkah 4. Jumlahkan.\n4 + 3 = 7\nLangkah 5. Pengecekan.\n24 = 16 dan 33 = 27, sehingga kedua nilai logaritma di atas benar.\nJadi, nilai 2log 16 + 3log 27 = 7. Jawaban: E"
+    },
+    {
+      "id_soal": "pk-18",
+      "nomor": 18,
+      "stimulus": null,
+      "pertanyaan": "Sebuah larutan sebanyak 20 liter mengandung gula sebesar 30%. Agar konsentrasi gula dalam larutan menjadi 20%, banyak air yang harus ditambahkan adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "5 liter",
+        "B": "8 liter",
+        "C": "10 liter",
+        "D": "12 liter",
+        "E": "15 liter"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. 10 liter\nMateri: Persentase dan Campuran\nDiketahui:\nLarutan 20 liter dengan kadar gula 30%.\nKadar gula akhir = 20%.\nDitanya:\nBanyak air yang harus ditambahkan.\nPenyelesaian:\nLangkah 1. Hitung banyak gula.\nGula = 30% × 20 = 6 liter\nMenambah air tidak mengubah banyak gula, tetap 6 liter.\nLangkah 2. Misalkan air yang ditambahkan = a liter.\nVolume larutan baru = (20 + a) liter.\nLangkah 3. Susun persamaan kadar 20% = 1/5.\n6 / (20 + a) = 1/5\n20 + a = 30\na = 10\nLangkah 4. Pengecekan.\n6 ÷ 30 = 0,2 = 20%.\nJadi, air yang harus ditambahkan adalah 10 liter. Jawaban: C"
+    },
+    {
+      "id_soal": "pk-19",
+      "nomor": 19,
+      "stimulus": null,
+      "pertanyaan": "Sebuah toko mencatat pendapatan selama tiga bulan berturut-turut sebagai berikut.\nPersentase kenaikan pendapatan dari Januari hingga Maret adalah ....",
+      "tabel_soal": [
+        [
+          "Bulan",
+          "Pendapatan"
+        ],
+        [
+          "Januari",
+          "Rp80 juta"
+        ],
+        [
+          "Februari",
+          "Rp100 juta"
+        ],
+        [
+          "Maret",
+          "Rp120 juta"
+        ]
+      ],
+      "gambar_soal": null,
+      "opsi": {
+        "A": "25%",
+        "B": "40%",
+        "C": "45%",
+        "D": "50%",
+        "E": "60%"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. 50%\nMateri: Interpretasi Data\nDiketahui:\nPendapatan Januari = Rp80 juta.\nPendapatan Maret = Rp120 juta.\nDitanya:\nPersentase kenaikan pendapatan dari Januari ke Maret.\nPenyelesaian:\nLangkah 1. Hitung besar kenaikan.\n120 − 80 = Rp40 juta\nLangkah 2. Hitung persentase terhadap nilai awal (Januari).\n(40 ÷ 80) × 100% = 50%\nCatatan.\nPersentase kenaikan selalu dibandingkan dengan nilai awal. Jika dibagi nilai akhir (40 ÷ 120) hasilnya 33,3%, itu keliru.\nJadi, persentase kenaikan pendapatan adalah 50%. Jawaban: D"
+    },
+    {
+      "id_soal": "pk-20",
+      "nomor": 20,
+      "stimulus": null,
+      "pertanyaan": "Diketahui x + y = 8 dan x − y = 2. Nilai xy adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "12",
+        "B": "15",
+        "C": "16",
+        "D": "18",
+        "E": "20"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. 15\nMateri: Aljabar, Sistem Persamaan\nDiketahui:\nx + y = 8 …(1)\nx − y = 2 …(2)\nDitanya:\nNilai xy.\nPenyelesaian:\nLangkah 1. Jumlahkan persamaan (1) dan (2) untuk menghilangkan y.\n(x + y) + (x − y) = 8 + 2\n2x = 10, sehingga x = 5\nLangkah 2. Substitusikan x = 5 ke persamaan (1).\n5 + y = 8, sehingga y = 3\nLangkah 3. Hitung xy.\nxy = 5 × 3 = 15\nLangkah 4. Pengecekan ke persamaan (2).\nx − y = 5 − 3 = 2 (cocok)\nJadi, nilai xy = 15. Jawaban: B"
+    }
+  ]
+}

@@ -1,0 +1,709 @@
+{
+  "urutan": 3,
+  "kode": "PBM",
+  "nama": "Pemahaman Bacaan dan Menulis",
+  "jumlah_soal": 30,
+  "durasi_menit": 25,
+  "petunjuk": "Petunjuk: Bacalah setiap teks dengan cermat, lalu pilih satu jawaban yang paling tepat. Nomor dalam tanda kurung pada bacaan menunjukkan nomor kalimat.",
+  "daftar_soal": [
+    {
+      "id_soal": "pbm-01",
+      "nomor": 1,
+      "stimulus": {
+        "instruksi": "Teks untuk soal nomor 1 sampai dengan 6.",
+        "paragraf": [
+          "(1) Bank Indonesia (BI) menyebut pertumbuhan ekonomi keseluruhan tahun 2019 tetap baik yakni 5,02 persen, meskipun lebih rendah dibandingkan capaian tahun 2018 sebesar 5,17 persen. (2) Pertumbuhan ekonomi ditopang oleh permintaan domestik yang tetap terjaga, sedangkan kinerja ekspor. (3) Permintaan domestik dipengaruhi stabilnya konsumsi rumah tangga yang tumbuh 5,04 persen pada 2019. (4) Konsumsi rumah tangga yang terjaga didorong inflasi yang terkendali dan tingkat keyakinan konsumen yang tetap baik. (5) Konsumsi Lembaga nonprofit Rumah Tangga (LNPRT) meningkat dari 9,10 persen pada tahun 2018 menjadi 10,62 persen, didorong dampak positif penyelenggaraan pemilu 2019.",
+          "(6) Permintaan domestik juga didukung oleh investasi yang tetap tinggi, terutama investasi bangunan yang tumbuh 5,37 persen, tidak jauh berbeda dari kinerja 2018 [...] 5,41 persen. (7) Dari sisi lapangan usaha (LU), pertumbuhan ekonomi tahun 2019 terutama didorong kinerja jasa-jasa [...] sektor tersier, terutama sektor komunikasi dan informasi, sektor jasa keuangan dan asuransi dan sektor jasa lainnya. (8) Kedepannya, BI memperkirakan pertumbuhan ekonomi Indonesia akan tetap baik ditopang prospek [...] ekspor dan konsumsi rumah tangga. (9) Investasi diperkirakan juga meningkat. (10) Pencapaian ini didorong pembangunan infrastruktur serta kenaikan keyakinan pelaku usaha sebagai dampak peningkatan ekspor dan kemudahan iklim berusaha.",
+          "(11) Bank Indonesia akan terus memperkuat koordinasi dengan Pemerintah dan otoritas terkait untuk menjaga stabilitas ekonomi, mendorong permintaan domestik, meningkatkan ekspor, pariwisata, aliran masuk modal asing, termasuk Penanaman Modal Asing (PMA)."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Kata depan yang tepat untuk melengkapi [...] pada kalimat (7) ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "serta",
+        "B": "terhadap",
+        "C": "pada",
+        "D": "yaitu",
+        "E": "di"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. pada\nKalimat (7) berbunyi didorong kinerja jasa-jasa [...] sektor tersier. Kata depan yang menghubungkan jasa-jasa dengan bidangnya (sektor tersier) adalah pada. Serta dan yaitu adalah konjungsi, terhadap menyatakan sasaran, dan di lazimnya dipakai untuk tempat."
+    },
+    {
+      "id_soal": "pbm-02",
+      "nomor": 2,
+      "stimulus": {
+        "instruksi": "Teks untuk soal nomor 1 sampai dengan 6.",
+        "paragraf": [
+          "(1) Bank Indonesia (BI) menyebut pertumbuhan ekonomi keseluruhan tahun 2019 tetap baik yakni 5,02 persen, meskipun lebih rendah dibandingkan capaian tahun 2018 sebesar 5,17 persen. (2) Pertumbuhan ekonomi ditopang oleh permintaan domestik yang tetap terjaga, sedangkan kinerja ekspor. (3) Permintaan domestik dipengaruhi stabilnya konsumsi rumah tangga yang tumbuh 5,04 persen pada 2019. (4) Konsumsi rumah tangga yang terjaga didorong inflasi yang terkendali dan tingkat keyakinan konsumen yang tetap baik. (5) Konsumsi Lembaga nonprofit Rumah Tangga (LNPRT) meningkat dari 9,10 persen pada tahun 2018 menjadi 10,62 persen, didorong dampak positif penyelenggaraan pemilu 2019.",
+          "(6) Permintaan domestik juga didukung oleh investasi yang tetap tinggi, terutama investasi bangunan yang tumbuh 5,37 persen, tidak jauh berbeda dari kinerja 2018 [...] 5,41 persen. (7) Dari sisi lapangan usaha (LU), pertumbuhan ekonomi tahun 2019 terutama didorong kinerja jasa-jasa [...] sektor tersier, terutama sektor komunikasi dan informasi, sektor jasa keuangan dan asuransi dan sektor jasa lainnya. (8) Kedepannya, BI memperkirakan pertumbuhan ekonomi Indonesia akan tetap baik ditopang prospek [...] ekspor dan konsumsi rumah tangga. (9) Investasi diperkirakan juga meningkat. (10) Pencapaian ini didorong pembangunan infrastruktur serta kenaikan keyakinan pelaku usaha sebagai dampak peningkatan ekspor dan kemudahan iklim berusaha.",
+          "(11) Bank Indonesia akan terus memperkuat koordinasi dengan Pemerintah dan otoritas terkait untuk menjaga stabilitas ekonomi, mendorong permintaan domestik, meningkatkan ekspor, pariwisata, aliran masuk modal asing, termasuk Penanaman Modal Asing (PMA)."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Agar menjadi logis, kalimat (11) dapat diperbaiki dengan cara...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Membuat kalimat menjadi dua kalimat yang berbeda",
+        "B": "Menghapus konjungsi \"dengan\" sebelum pemerintah",
+        "C": "Kata Bank Indonesia dibuat menjadi BI",
+        "D": "Memberikan konjungsi \"dan\" diakhir pemerincian",
+        "E": "Mengganti kata \"untuk\" menjadi \"agar\" sebelum menjaga stabilitas ekonomi"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. Memberikan konjungsi \"dan\" diakhir pemerincian\nKalimat (11) memuat perincian: menjaga stabilitas ekonomi, mendorong permintaan domestik, meningkatkan ekspor, pariwisata, aliran masuk modal asing. Perincian yang terdiri atas beberapa unsur harus diberi kata dan sebelum unsur terakhir, sehingga kalimat menjadi logis dan tertata."
+    },
+    {
+      "id_soal": "pbm-03",
+      "nomor": 3,
+      "stimulus": {
+        "instruksi": "Teks untuk soal nomor 1 sampai dengan 6.",
+        "paragraf": [
+          "(1) Bank Indonesia (BI) menyebut pertumbuhan ekonomi keseluruhan tahun 2019 tetap baik yakni 5,02 persen, meskipun lebih rendah dibandingkan capaian tahun 2018 sebesar 5,17 persen. (2) Pertumbuhan ekonomi ditopang oleh permintaan domestik yang tetap terjaga, sedangkan kinerja ekspor. (3) Permintaan domestik dipengaruhi stabilnya konsumsi rumah tangga yang tumbuh 5,04 persen pada 2019. (4) Konsumsi rumah tangga yang terjaga didorong inflasi yang terkendali dan tingkat keyakinan konsumen yang tetap baik. (5) Konsumsi Lembaga nonprofit Rumah Tangga (LNPRT) meningkat dari 9,10 persen pada tahun 2018 menjadi 10,62 persen, didorong dampak positif penyelenggaraan pemilu 2019.",
+          "(6) Permintaan domestik juga didukung oleh investasi yang tetap tinggi, terutama investasi bangunan yang tumbuh 5,37 persen, tidak jauh berbeda dari kinerja 2018 [...] 5,41 persen. (7) Dari sisi lapangan usaha (LU), pertumbuhan ekonomi tahun 2019 terutama didorong kinerja jasa-jasa [...] sektor tersier, terutama sektor komunikasi dan informasi, sektor jasa keuangan dan asuransi dan sektor jasa lainnya. (8) Kedepannya, BI memperkirakan pertumbuhan ekonomi Indonesia akan tetap baik ditopang prospek [...] ekspor dan konsumsi rumah tangga. (9) Investasi diperkirakan juga meningkat. (10) Pencapaian ini didorong pembangunan infrastruktur serta kenaikan keyakinan pelaku usaha sebagai dampak peningkatan ekspor dan kemudahan iklim berusaha.",
+          "(11) Bank Indonesia akan terus memperkuat koordinasi dengan Pemerintah dan otoritas terkait untuk menjaga stabilitas ekonomi, mendorong permintaan domestik, meningkatkan ekspor, pariwisata, aliran masuk modal asing, termasuk Penanaman Modal Asing (PMA)."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Kata yang paling tepat untuk melengkapi [...] pada kalimat (8)",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "pertimbangan",
+        "B": "pertumbuhan",
+        "C": "percepatan",
+        "D": "peningkatan",
+        "E": "perlambatan"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. peningkatan\nKalimat (8) menyatakan pertumbuhan ekonomi akan tetap baik ditopang prospek [...] ekspor dan konsumsi rumah tangga. Kalimat (11) menyebut upaya meningkatkan ekspor, sehingga kata yang paling tepat adalah peningkatan. Kata perlambatan bertentangan dengan frasa tetap baik."
+    },
+    {
+      "id_soal": "pbm-04",
+      "nomor": 4,
+      "stimulus": {
+        "instruksi": "Teks untuk soal nomor 1 sampai dengan 6.",
+        "paragraf": [
+          "(1) Bank Indonesia (BI) menyebut pertumbuhan ekonomi keseluruhan tahun 2019 tetap baik yakni 5,02 persen, meskipun lebih rendah dibandingkan capaian tahun 2018 sebesar 5,17 persen. (2) Pertumbuhan ekonomi ditopang oleh permintaan domestik yang tetap terjaga, sedangkan kinerja ekspor. (3) Permintaan domestik dipengaruhi stabilnya konsumsi rumah tangga yang tumbuh 5,04 persen pada 2019. (4) Konsumsi rumah tangga yang terjaga didorong inflasi yang terkendali dan tingkat keyakinan konsumen yang tetap baik. (5) Konsumsi Lembaga nonprofit Rumah Tangga (LNPRT) meningkat dari 9,10 persen pada tahun 2018 menjadi 10,62 persen, didorong dampak positif penyelenggaraan pemilu 2019.",
+          "(6) Permintaan domestik juga didukung oleh investasi yang tetap tinggi, terutama investasi bangunan yang tumbuh 5,37 persen, tidak jauh berbeda dari kinerja 2018 [...] 5,41 persen. (7) Dari sisi lapangan usaha (LU), pertumbuhan ekonomi tahun 2019 terutama didorong kinerja jasa-jasa [...] sektor tersier, terutama sektor komunikasi dan informasi, sektor jasa keuangan dan asuransi dan sektor jasa lainnya. (8) Kedepannya, BI memperkirakan pertumbuhan ekonomi Indonesia akan tetap baik ditopang prospek [...] ekspor dan konsumsi rumah tangga. (9) Investasi diperkirakan juga meningkat. (10) Pencapaian ini didorong pembangunan infrastruktur serta kenaikan keyakinan pelaku usaha sebagai dampak peningkatan ekspor dan kemudahan iklim berusaha.",
+          "(11) Bank Indonesia akan terus memperkuat koordinasi dengan Pemerintah dan otoritas terkait untuk menjaga stabilitas ekonomi, mendorong permintaan domestik, meningkatkan ekspor, pariwisata, aliran masuk modal asing, termasuk Penanaman Modal Asing (PMA)."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Pada kalimat (6) pemilihan kata yang tepat untuk mengisi bagian rumpang kalimat tersebut adalah....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "sebesar",
+        "B": "sejumlah",
+        "C": "tingkatan",
+        "D": "meningkat",
+        "E": "mencapai"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "A",
+      "pembahasan": "Jawaban: A. sebesar\nPada kalimat (6), bagian rumpang berada di depan angka persentase (5,41 persen). Kata yang tepat untuk mendahului nilai atau besaran adalah sebesar. Kata meningkat dan mencapai tidak sesuai dengan struktur kalimat, sedangkan sejumlah dipakai untuk hal yang dapat dihitung satu per satu."
+    },
+    {
+      "id_soal": "pbm-05",
+      "nomor": 5,
+      "stimulus": {
+        "instruksi": "Teks untuk soal nomor 1 sampai dengan 6.",
+        "paragraf": [
+          "(1) Bank Indonesia (BI) menyebut pertumbuhan ekonomi keseluruhan tahun 2019 tetap baik yakni 5,02 persen, meskipun lebih rendah dibandingkan capaian tahun 2018 sebesar 5,17 persen. (2) Pertumbuhan ekonomi ditopang oleh permintaan domestik yang tetap terjaga, sedangkan kinerja ekspor. (3) Permintaan domestik dipengaruhi stabilnya konsumsi rumah tangga yang tumbuh 5,04 persen pada 2019. (4) Konsumsi rumah tangga yang terjaga didorong inflasi yang terkendali dan tingkat keyakinan konsumen yang tetap baik. (5) Konsumsi Lembaga nonprofit Rumah Tangga (LNPRT) meningkat dari 9,10 persen pada tahun 2018 menjadi 10,62 persen, didorong dampak positif penyelenggaraan pemilu 2019.",
+          "(6) Permintaan domestik juga didukung oleh investasi yang tetap tinggi, terutama investasi bangunan yang tumbuh 5,37 persen, tidak jauh berbeda dari kinerja 2018 [...] 5,41 persen. (7) Dari sisi lapangan usaha (LU), pertumbuhan ekonomi tahun 2019 terutama didorong kinerja jasa-jasa [...] sektor tersier, terutama sektor komunikasi dan informasi, sektor jasa keuangan dan asuransi dan sektor jasa lainnya. (8) Kedepannya, BI memperkirakan pertumbuhan ekonomi Indonesia akan tetap baik ditopang prospek [...] ekspor dan konsumsi rumah tangga. (9) Investasi diperkirakan juga meningkat. (10) Pencapaian ini didorong pembangunan infrastruktur serta kenaikan keyakinan pelaku usaha sebagai dampak peningkatan ekspor dan kemudahan iklim berusaha.",
+          "(11) Bank Indonesia akan terus memperkuat koordinasi dengan Pemerintah dan otoritas terkait untuk menjaga stabilitas ekonomi, mendorong permintaan domestik, meningkatkan ekspor, pariwisata, aliran masuk modal asing, termasuk Penanaman Modal Asing (PMA)."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Pernyataan yang paling tepat sebagai kesimpulan bacaan tersebut...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Pertumbuhan ekonomi 2019 meningkat disebabkan kordinasi yang baik antara pemerintah dan Bank Indonesia",
+        "B": "Stabilitas ekonomi menopang faktor penyebab pertembuhan ekonomi",
+        "C": "Pertumbuhan ekonomi tahun 2019 terutama didorong oleh sektor jasa dan industri rumah tangga",
+        "D": "Investasi diperkirakan juga meningkat, bahkan tetap tinggi selama 2019",
+        "E": "Permintaan domestik yang meningkat signifikan mendorong"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. Stabilitas ekonomi menopang faktor penyebab pertembuhan ekonomi\nBacaan menjelaskan bahwa pertumbuhan ekonomi 2019 tetap baik karena ditopang permintaan domestik, dan BI berupaya menjaga stabilitas ekonomi (kalimat 11). Pilihan B merangkum hal itu. Pilihan A (koordinasi sebagai penyebab) dan C (industri rumah tangga) tidak disebut dalam bacaan, D hanya memuat sebagian isi, dan E tidak lengkap."
+    },
+    {
+      "id_soal": "pbm-06",
+      "nomor": 6,
+      "stimulus": {
+        "instruksi": "Teks untuk soal nomor 1 sampai dengan 6.",
+        "paragraf": [
+          "(1) Bank Indonesia (BI) menyebut pertumbuhan ekonomi keseluruhan tahun 2019 tetap baik yakni 5,02 persen, meskipun lebih rendah dibandingkan capaian tahun 2018 sebesar 5,17 persen. (2) Pertumbuhan ekonomi ditopang oleh permintaan domestik yang tetap terjaga, sedangkan kinerja ekspor. (3) Permintaan domestik dipengaruhi stabilnya konsumsi rumah tangga yang tumbuh 5,04 persen pada 2019. (4) Konsumsi rumah tangga yang terjaga didorong inflasi yang terkendali dan tingkat keyakinan konsumen yang tetap baik. (5) Konsumsi Lembaga nonprofit Rumah Tangga (LNPRT) meningkat dari 9,10 persen pada tahun 2018 menjadi 10,62 persen, didorong dampak positif penyelenggaraan pemilu 2019.",
+          "(6) Permintaan domestik juga didukung oleh investasi yang tetap tinggi, terutama investasi bangunan yang tumbuh 5,37 persen, tidak jauh berbeda dari kinerja 2018 [...] 5,41 persen. (7) Dari sisi lapangan usaha (LU), pertumbuhan ekonomi tahun 2019 terutama didorong kinerja jasa-jasa [...] sektor tersier, terutama sektor komunikasi dan informasi, sektor jasa keuangan dan asuransi dan sektor jasa lainnya. (8) Kedepannya, BI memperkirakan pertumbuhan ekonomi Indonesia akan tetap baik ditopang prospek [...] ekspor dan konsumsi rumah tangga. (9) Investasi diperkirakan juga meningkat. (10) Pencapaian ini didorong pembangunan infrastruktur serta kenaikan keyakinan pelaku usaha sebagai dampak peningkatan ekspor dan kemudahan iklim berusaha.",
+          "(11) Bank Indonesia akan terus memperkuat koordinasi dengan Pemerintah dan otoritas terkait untuk menjaga stabilitas ekonomi, mendorong permintaan domestik, meningkatkan ekspor, pariwisata, aliran masuk modal asing, termasuk Penanaman Modal Asing (PMA)."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Ilustrasi yang paling tepat menjelaskan bacaan tersebut...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Foto rapat pemerintah dan Bank Indonesia",
+        "B": "Gambar sektor jasa dan industri rumaan",
+        "C": "Bagan rencana pertumbuhan ekonomi",
+        "D": "Diagram persentase pertumbuhan ekonomi 2018 dan 2019 berdasarkan penerimaan negara",
+        "E": "Kurva peningkatan konsumsi domestik tahun 2018 dan 2019"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "E",
+      "pembahasan": "Jawaban: E. Kurva peningkatan konsumsi domestik tahun 2018 dan 2019\nBacaan banyak memuat angka perubahan antartahun (misalnya 2018 dan 2019) pada konsumsi dan investasi. Data perubahan seperti ini paling tepat divisualkan dengan kurva peningkatan konsumsi domestik tahun 2018 dan 2019. Foto rapat, gambar sektor jasa dan industri rumahan, atau diagram penerimaan negara tidak sesuai dengan isi bacaan."
+    },
+    {
+      "id_soal": "pbm-07",
+      "nomor": 7,
+      "stimulus": {
+        "instruksi": "Teks untuk soal nomor 7 sampai dengan 13.",
+        "paragraf": [
+          "(1) Di tengah jegalan pemerintah Amerika Serikat terhadap Huawei, ternyata tak menyusutkan langkah perusahaan teknologi itu untuk kembali meluncurkan produk flagship mereka, Huawei P40 dan P40 Pro, meski tanpa dukungan Google. (2) Serupa dengan pendahulunya, P30 dan P30 Pro, ponsel ini pun tak dilengkapi dengan Google Mobile Service (GMS). (3) Bagi kebanyakan pengguna tentu ini cukup menjadi kendala mereka untuk memilih membeli ponsel itu.",
+          "(4) Meskipun begitu, Tahun lalu Huawei sesumbar kalau penjualan P30 mereka yang tak dilengkapi dengan aplikasi Google terjual 10 juta unit dalam 85 hari. (5) Angka tersebut memecahkan rekor penjualan 3 bulan pertama Huawei dan lebih cepat dari penjualan seri P20. (6) Tanpa akses ke layanan GMS, artinya pengguna tak bisa mendapat akses ke Google Play Store dan berbagai aplikasi esensial besutan Google seperti Google Maps hingga Youtube.",
+          "(7) Percobaan mengunduh aplikasi-aplikasi itu lewat pihak ketiga pun tidak membantu. (8) Aplikasi-aplikasi itu tetap ogah dipasang ke perangkat Huawei. (9) Mereka melabeli ponsel ini sebagai 'perangkat tidak bersertifikasi dan tak berlisensi'. (10) Selain tak bisa mengakses berbagai aplikasi Google, pengguna juga kehilangan akses pada perpustakaan aplikasi yang ada di Google Play Store. (11) Akibatnya, banyak aplikasi yang lumrah digunakan sehari-hari jadi sulit ditemukan. (12) Huawei memang menyediakan toko aplikasi bawaan App Galery."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Apa judul yang paling tepat untuk bacaan di atas?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Aplikasi-aplikasi buatan Huawei",
+        "B": "Ponsel Huawei dianggap tak berlisensi",
+        "C": "Pemerintah Amerika Serikat menjegal Huawei",
+        "D": "Huawei P30 lebih memecahkan rekor",
+        "E": "Kendala ponsel Huawei tanpa android"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. Pemerintah Amerika Serikat menjegal Huawei\nJudul harus mencerminkan gagasan utama seluruh bacaan. Bacaan dibuka dengan jegalan pemerintah Amerika Serikat terhadap Huawei, yang berujung pada ketiadaan layanan Google pada ponsel Huawei, sehingga pilihan C paling mencakup inti bacaan. Pilihan lain hanya memuat sebagian detail, dan pilihan E keliru karena yang tidak ada adalah layanan Google (GMS), bukan Android."
+    },
+    {
+      "id_soal": "pbm-08",
+      "nomor": 8,
+      "stimulus": {
+        "instruksi": "Teks untuk soal nomor 7 sampai dengan 13.",
+        "paragraf": [
+          "(1) Di tengah jegalan pemerintah Amerika Serikat terhadap Huawei, ternyata tak menyusutkan langkah perusahaan teknologi itu untuk kembali meluncurkan produk flagship mereka, Huawei P40 dan P40 Pro, meski tanpa dukungan Google. (2) Serupa dengan pendahulunya, P30 dan P30 Pro, ponsel ini pun tak dilengkapi dengan Google Mobile Service (GMS). (3) Bagi kebanyakan pengguna tentu ini cukup menjadi kendala mereka untuk memilih membeli ponsel itu.",
+          "(4) Meskipun begitu, Tahun lalu Huawei sesumbar kalau penjualan P30 mereka yang tak dilengkapi dengan aplikasi Google terjual 10 juta unit dalam 85 hari. (5) Angka tersebut memecahkan rekor penjualan 3 bulan pertama Huawei dan lebih cepat dari penjualan seri P20. (6) Tanpa akses ke layanan GMS, artinya pengguna tak bisa mendapat akses ke Google Play Store dan berbagai aplikasi esensial besutan Google seperti Google Maps hingga Youtube.",
+          "(7) Percobaan mengunduh aplikasi-aplikasi itu lewat pihak ketiga pun tidak membantu. (8) Aplikasi-aplikasi itu tetap ogah dipasang ke perangkat Huawei. (9) Mereka melabeli ponsel ini sebagai 'perangkat tidak bersertifikasi dan tak berlisensi'. (10) Selain tak bisa mengakses berbagai aplikasi Google, pengguna juga kehilangan akses pada perpustakaan aplikasi yang ada di Google Play Store. (11) Akibatnya, banyak aplikasi yang lumrah digunakan sehari-hari jadi sulit ditemukan. (12) Huawei memang menyediakan toko aplikasi bawaan App Galery."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Kalimat manakah yang paling tepat untuk menjadi pembuka paragraf pertama...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Penjualan ponsel Huawei mendapatkan tantangan dari ponsel besutan Amerika Serikat",
+        "B": "Huawei tengah bertahan dalam kondisi kesulitan keuangan",
+        "C": "Huawei tetap melakukan banyak inovasi terhadap ponselnya",
+        "D": "Berbagai aplikasi android tidak bisa digunakan lagi di ponsel Huawei terbaru",
+        "E": "Peminat Huawei tetap tinggi meski tanpa android"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. Huawei tetap melakukan banyak inovasi terhadap ponselnya\nParagraf pertama menceritakan bahwa Huawei tetap meluncurkan produk flagship P40 dan P40 Pro meskipun dijegal pemerintah Amerika Serikat. Kalimat pembuka yang paling tepat adalah yang merangkum gagasan itu, yaitu Huawei tetap melakukan banyak inovasi terhadap ponselnya."
+    },
+    {
+      "id_soal": "pbm-09",
+      "nomor": 9,
+      "stimulus": {
+        "instruksi": "Teks untuk soal nomor 7 sampai dengan 13.",
+        "paragraf": [
+          "(1) Di tengah jegalan pemerintah Amerika Serikat terhadap Huawei, ternyata tak menyusutkan langkah perusahaan teknologi itu untuk kembali meluncurkan produk flagship mereka, Huawei P40 dan P40 Pro, meski tanpa dukungan Google. (2) Serupa dengan pendahulunya, P30 dan P30 Pro, ponsel ini pun tak dilengkapi dengan Google Mobile Service (GMS). (3) Bagi kebanyakan pengguna tentu ini cukup menjadi kendala mereka untuk memilih membeli ponsel itu.",
+          "(4) Meskipun begitu, Tahun lalu Huawei sesumbar kalau penjualan P30 mereka yang tak dilengkapi dengan aplikasi Google terjual 10 juta unit dalam 85 hari. (5) Angka tersebut memecahkan rekor penjualan 3 bulan pertama Huawei dan lebih cepat dari penjualan seri P20. (6) Tanpa akses ke layanan GMS, artinya pengguna tak bisa mendapat akses ke Google Play Store dan berbagai aplikasi esensial besutan Google seperti Google Maps hingga Youtube.",
+          "(7) Percobaan mengunduh aplikasi-aplikasi itu lewat pihak ketiga pun tidak membantu. (8) Aplikasi-aplikasi itu tetap ogah dipasang ke perangkat Huawei. (9) Mereka melabeli ponsel ini sebagai 'perangkat tidak bersertifikasi dan tak berlisensi'. (10) Selain tak bisa mengakses berbagai aplikasi Google, pengguna juga kehilangan akses pada perpustakaan aplikasi yang ada di Google Play Store. (11) Akibatnya, banyak aplikasi yang lumrah digunakan sehari-hari jadi sulit ditemukan. (12) Huawei memang menyediakan toko aplikasi bawaan App Galery."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Kata memecah pada kalimat (5) dapat diganti menjadi...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Mendulang",
+        "B": "Menciptakan",
+        "C": "Mencatatkan",
+        "D": "Menorehkan",
+        "E": "Mengunggulkan"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. Mencatatkan\nKalimat (5) berbunyi Angka tersebut memecahkan rekor penjualan. Kata yang bisa menggantikan memecahkan dalam konteks rekor adalah mencatatkan, yaitu mencatat suatu capaian baru."
+    },
+    {
+      "id_soal": "pbm-10",
+      "nomor": 10,
+      "stimulus": {
+        "instruksi": "Teks untuk soal nomor 7 sampai dengan 13.",
+        "paragraf": [
+          "(1) Di tengah jegalan pemerintah Amerika Serikat terhadap Huawei, ternyata tak menyusutkan langkah perusahaan teknologi itu untuk kembali meluncurkan produk flagship mereka, Huawei P40 dan P40 Pro, meski tanpa dukungan Google. (2) Serupa dengan pendahulunya, P30 dan P30 Pro, ponsel ini pun tak dilengkapi dengan Google Mobile Service (GMS). (3) Bagi kebanyakan pengguna tentu ini cukup menjadi kendala mereka untuk memilih membeli ponsel itu.",
+          "(4) Meskipun begitu, Tahun lalu Huawei sesumbar kalau penjualan P30 mereka yang tak dilengkapi dengan aplikasi Google terjual 10 juta unit dalam 85 hari. (5) Angka tersebut memecahkan rekor penjualan 3 bulan pertama Huawei dan lebih cepat dari penjualan seri P20. (6) Tanpa akses ke layanan GMS, artinya pengguna tak bisa mendapat akses ke Google Play Store dan berbagai aplikasi esensial besutan Google seperti Google Maps hingga Youtube.",
+          "(7) Percobaan mengunduh aplikasi-aplikasi itu lewat pihak ketiga pun tidak membantu. (8) Aplikasi-aplikasi itu tetap ogah dipasang ke perangkat Huawei. (9) Mereka melabeli ponsel ini sebagai 'perangkat tidak bersertifikasi dan tak berlisensi'. (10) Selain tak bisa mengakses berbagai aplikasi Google, pengguna juga kehilangan akses pada perpustakaan aplikasi yang ada di Google Play Store. (11) Akibatnya, banyak aplikasi yang lumrah digunakan sehari-hari jadi sulit ditemukan. (12) Huawei memang menyediakan toko aplikasi bawaan App Galery."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Kalimat yang tidak diperlukan pada bacaan di atas terdapat pada...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "(8)",
+        "B": "(9)",
+        "C": "(10)",
+        "D": "(11)",
+        "E": "(12)"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "E",
+      "pembahasan": "Jawaban: E. (12)\nKalimat (8) sampai (11) menjelaskan akibat ketiadaan layanan Google secara berurutan: aplikasi tidak bisa dipasang, ponsel dilabeli tidak bersertifikasi, akses ke perpustakaan aplikasi hilang, sehingga aplikasi sulit ditemukan. Kalimat (12) tidak melanjutkan rangkaian sebab-akibat itu dan terputus, sehingga kalimat tersebut tidak diperlukan."
+    },
+    {
+      "id_soal": "pbm-11",
+      "nomor": 11,
+      "stimulus": {
+        "instruksi": "Teks untuk soal nomor 7 sampai dengan 13.",
+        "paragraf": [
+          "(1) Di tengah jegalan pemerintah Amerika Serikat terhadap Huawei, ternyata tak menyusutkan langkah perusahaan teknologi itu untuk kembali meluncurkan produk flagship mereka, Huawei P40 dan P40 Pro, meski tanpa dukungan Google. (2) Serupa dengan pendahulunya, P30 dan P30 Pro, ponsel ini pun tak dilengkapi dengan Google Mobile Service (GMS). (3) Bagi kebanyakan pengguna tentu ini cukup menjadi kendala mereka untuk memilih membeli ponsel itu.",
+          "(4) Meskipun begitu, Tahun lalu Huawei sesumbar kalau penjualan P30 mereka yang tak dilengkapi dengan aplikasi Google terjual 10 juta unit dalam 85 hari. (5) Angka tersebut memecahkan rekor penjualan 3 bulan pertama Huawei dan lebih cepat dari penjualan seri P20. (6) Tanpa akses ke layanan GMS, artinya pengguna tak bisa mendapat akses ke Google Play Store dan berbagai aplikasi esensial besutan Google seperti Google Maps hingga Youtube.",
+          "(7) Percobaan mengunduh aplikasi-aplikasi itu lewat pihak ketiga pun tidak membantu. (8) Aplikasi-aplikasi itu tetap ogah dipasang ke perangkat Huawei. (9) Mereka melabeli ponsel ini sebagai 'perangkat tidak bersertifikasi dan tak berlisensi'. (10) Selain tak bisa mengakses berbagai aplikasi Google, pengguna juga kehilangan akses pada perpustakaan aplikasi yang ada di Google Play Store. (11) Akibatnya, banyak aplikasi yang lumrah digunakan sehari-hari jadi sulit ditemukan. (12) Huawei memang menyediakan toko aplikasi bawaan App Galery."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Pernyataan yang tepat untuk memperbaiki kalimat 4?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Tahun lalu Huawei sesumbar penjualan P30 mereka terjual 10 juta unit dalam 85 hari.",
+        "B": "Tahun lalu Huawei sesumbar kalau penjualan P30 mereka yang tak dilengkapi dengan aplikasi Google meskipun begitu, terjual 10 juta unit dalam 85 hari.",
+        "C": "Meskipun begitu, Tahun lalu Huawei sesumbar kalau penjualan P30 terjual 10 juta unit dalam 85 hari tanpa aplikasi Google",
+        "D": "Huawei sesumbar penjualan P30 pada tahun lalu yang tak dilengkapi dengan aplikasi Google terjual 10 juta unit dalam 85 hari.",
+        "E": "Tanpa aplikasi Google penjualan P30 terjual 10 juta unit dalam 85 hara pada tahun lalu"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "E",
+      "pembahasan": "Jawaban: E. Tanpa aplikasi Google penjualan P30 terjual 10 juta unit dalam 85 hara pada tahun lalu\nKalimat (4) tidak efektif karena bertele-tele dan memakai kata tidak baku (sesumbar kalau) serta konjungsi meskipun begitu yang berlebihan. Pilihan E paling ringkas dan padu karena subjek dan predikatnya jelas."
+    },
+    {
+      "id_soal": "pbm-12",
+      "nomor": 12,
+      "stimulus": {
+        "instruksi": "Teks untuk soal nomor 7 sampai dengan 13.",
+        "paragraf": [
+          "(1) Di tengah jegalan pemerintah Amerika Serikat terhadap Huawei, ternyata tak menyusutkan langkah perusahaan teknologi itu untuk kembali meluncurkan produk flagship mereka, Huawei P40 dan P40 Pro, meski tanpa dukungan Google. (2) Serupa dengan pendahulunya, P30 dan P30 Pro, ponsel ini pun tak dilengkapi dengan Google Mobile Service (GMS). (3) Bagi kebanyakan pengguna tentu ini cukup menjadi kendala mereka untuk memilih membeli ponsel itu.",
+          "(4) Meskipun begitu, Tahun lalu Huawei sesumbar kalau penjualan P30 mereka yang tak dilengkapi dengan aplikasi Google terjual 10 juta unit dalam 85 hari. (5) Angka tersebut memecahkan rekor penjualan 3 bulan pertama Huawei dan lebih cepat dari penjualan seri P20. (6) Tanpa akses ke layanan GMS, artinya pengguna tak bisa mendapat akses ke Google Play Store dan berbagai aplikasi esensial besutan Google seperti Google Maps hingga Youtube.",
+          "(7) Percobaan mengunduh aplikasi-aplikasi itu lewat pihak ketiga pun tidak membantu. (8) Aplikasi-aplikasi itu tetap ogah dipasang ke perangkat Huawei. (9) Mereka melabeli ponsel ini sebagai 'perangkat tidak bersertifikasi dan tak berlisensi'. (10) Selain tak bisa mengakses berbagai aplikasi Google, pengguna juga kehilangan akses pada perpustakaan aplikasi yang ada di Google Play Store. (11) Akibatnya, banyak aplikasi yang lumrah digunakan sehari-hari jadi sulit ditemukan. (12) Huawei memang menyediakan toko aplikasi bawaan App Galery."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Kalimat (8) dengan kalimat (9) dalam bacaan di atas mempunyai hubungan...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Memperinci argumen",
+        "B": "Pokok permalasahan yang berbeda",
+        "C": "Memperluas permasalahan",
+        "D": "Tidak berhubungan sama sekali",
+        "E": "Penyempitan masalah"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "A",
+      "pembahasan": "Jawaban: A. Memperinci argumen\nKalimat (8) menyatakan aplikasi-aplikasi itu tetap ogah dipasang, lalu kalimat (9) menjelaskan alasannya: ponsel dilabeli perangkat tidak bersertifikasi dan tak berlisensi. Jadi kalimat (9) memerinci argumen pada kalimat (8)."
+    },
+    {
+      "id_soal": "pbm-13",
+      "nomor": 13,
+      "stimulus": {
+        "instruksi": "Teks untuk soal nomor 7 sampai dengan 13.",
+        "paragraf": [
+          "(1) Di tengah jegalan pemerintah Amerika Serikat terhadap Huawei, ternyata tak menyusutkan langkah perusahaan teknologi itu untuk kembali meluncurkan produk flagship mereka, Huawei P40 dan P40 Pro, meski tanpa dukungan Google. (2) Serupa dengan pendahulunya, P30 dan P30 Pro, ponsel ini pun tak dilengkapi dengan Google Mobile Service (GMS). (3) Bagi kebanyakan pengguna tentu ini cukup menjadi kendala mereka untuk memilih membeli ponsel itu.",
+          "(4) Meskipun begitu, Tahun lalu Huawei sesumbar kalau penjualan P30 mereka yang tak dilengkapi dengan aplikasi Google terjual 10 juta unit dalam 85 hari. (5) Angka tersebut memecahkan rekor penjualan 3 bulan pertama Huawei dan lebih cepat dari penjualan seri P20. (6) Tanpa akses ke layanan GMS, artinya pengguna tak bisa mendapat akses ke Google Play Store dan berbagai aplikasi esensial besutan Google seperti Google Maps hingga Youtube.",
+          "(7) Percobaan mengunduh aplikasi-aplikasi itu lewat pihak ketiga pun tidak membantu. (8) Aplikasi-aplikasi itu tetap ogah dipasang ke perangkat Huawei. (9) Mereka melabeli ponsel ini sebagai 'perangkat tidak bersertifikasi dan tak berlisensi'. (10) Selain tak bisa mengakses berbagai aplikasi Google, pengguna juga kehilangan akses pada perpustakaan aplikasi yang ada di Google Play Store. (11) Akibatnya, banyak aplikasi yang lumrah digunakan sehari-hari jadi sulit ditemukan. (12) Huawei memang menyediakan toko aplikasi bawaan App Galery."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Kalimat yang dapat melemahkan argumen pada paragraf kedua...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Ponsel tanpa aplikasi Google tidak diminati masyarakat luas",
+        "B": "Penjualan Huawei hanya sebatas regional Cina",
+        "C": "Penjualan ponsel Huawei meningkat ketimbang seri sebelumnya",
+        "D": "Pemerintah Amerika Serikat mengembargo Huawei",
+        "E": "Aplikasi ponsel terbaik hanya tersedia di Google Play Store"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "A",
+      "pembahasan": "Jawaban: A. Ponsel tanpa aplikasi Google tidak diminati masyarakat luas\nArgumen paragraf kedua adalah penjualan P30 tetap tinggi (10 juta unit dalam 85 hari) walau tanpa aplikasi Google. Pernyataan yang melemahkannya adalah Ponsel tanpa aplikasi Google tidak diminati masyarakat luas, karena bertentangan dengan klaim penjualan tersebut."
+    },
+    {
+      "id_soal": "pbm-14",
+      "nomor": 14,
+      "stimulus": null,
+      "pertanyaan": "Penulisan gabungan kata yang tepat terdapat pada kalimat ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Mereka mengadakan halal bihalal di kantor.",
+        "B": "Ia menerima beasiswa dari pemerintah daerah.",
+        "C": "Bapak Ahmad adalah seorang purna wirawan.",
+        "D": "Kakak memakai kaca mata baru.",
+        "E": "Dia pergi sekali gus bekerja."
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. Ia menerima beasiswa dari pemerintah daerah.\nPenulisan gabungan kata yang tepat: beasiswa (serangkai). Pilihan lain seharusnya halalbihalal, purnawirawan, kacamata, dan sekaligus, semuanya ditulis serangkai."
+    },
+    {
+      "id_soal": "pbm-15",
+      "nomor": 15,
+      "stimulus": null,
+      "pertanyaan": "Penulisan singkatan yang tepat terdapat pada kalimat ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Rapat itu diselenggarakan oleh P.B.B.",
+        "B": "Dia membeli 2 kg. gula.",
+        "C": "Kantor itu berada di Jl. Merdeka No. 12, Pekanbaru.",
+        "D": "Prof Rina mengajar di UI.",
+        "E": "Ia bergelar S.E, M.M"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. Kantor itu berada di Jl. Merdeka No. 12, Pekanbaru.\nSingkatan yang tepat adalah Jl. Merdeka No. 12 (singkatan umum diakhiri titik). Pilihan A seharusnya PBB tanpa titik, B seharusnya 2 kg tanpa titik, D seharusnya Prof. dengan titik, dan E seharusnya S.E., M.M. dengan titik dan koma yang benar."
+    },
+    {
+      "id_soal": "pbm-16",
+      "nomor": 16,
+      "stimulus": null,
+      "pertanyaan": "Pasangan kata asing dan serapan hasil adaptasi adalah ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "try out → uji coba",
+        "B": "maximal → maksimal",
+        "C": "spare parts → suku cadang",
+        "D": "overlap → tumpang tindih",
+        "E": "effective → berhasil guna"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. maximal → maksimal\nKata serapan hasil adaptasi adalah kata asing yang ejaan atau lafalnya disesuaikan ke dalam bahasa Indonesia, yaitu maximal menjadi maksimal. Pilihan lain merupakan padanan atau terjemahan, bukan adaptasi ejaan."
+    },
+    {
+      "id_soal": "pbm-17",
+      "nomor": 17,
+      "stimulus": null,
+      "pertanyaan": "Penggunaan tanda titik dua yang tepat terdapat pada ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Kami mengunjungi: Bali, Lombok, dan Flores.",
+        "B": "Panitia terdiri atas: ketua, sekretaris, dan bendahara.",
+        "C": "Hari : Senin",
+        "D": "Dia membeli: buku, pena, dan tinta.",
+        "E": "Mereka adalah: guru-guru baru."
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. Hari : Senin\nTanda titik dua dipakai pada pemerian atau rangkaian bentuk seperti Hari : Senin. Titik dua tidak boleh dipakai di antara predikat dan pelengkap pada kalimat yang belum selesai, seperti pada pilihan A, B, D, dan E."
+    },
+    {
+      "id_soal": "pbm-18",
+      "nomor": 18,
+      "stimulus": null,
+      "pertanyaan": "Kalimat yang tanda bacanya tepat adalah ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Ia ingin pergi tetapi hujan turun deras.",
+        "B": "Ia ingin pergi, tetapi hujan turun deras.",
+        "C": "Ia ingin pergi tetapi, hujan turun deras.",
+        "D": "Ia ingin, pergi tetapi hujan turun deras.",
+        "E": "Ia ingin pergi; tetapi, hujan turun deras."
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. Ia ingin pergi, tetapi hujan turun deras.\nDalam kalimat majemuk setara yang menyatakan pertentangan, tanda koma dipakai sebelum kata hubung tetapi. Jadi yang tepat adalah Ia ingin pergi, tetapi hujan turun deras."
+    },
+    {
+      "id_soal": "pbm-19",
+      "nomor": 19,
+      "stimulus": null,
+      "pertanyaan": "Penggunaan tanda hubung yang tepat terdapat pada kalimat ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Ia bertemu dengan se-orang pemuda.",
+        "B": "Bola itu di-smash dengan keras oleh pemain depan.",
+        "C": "Mereka berangkat dari Pekanbaru-Dumai naik bus.",
+        "D": "Ia di-rumah saja hari ini.",
+        "E": "Kota itu sangat ber-sih."
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. Bola itu di-smash dengan keras oleh pemain depan.\nTanda hubung dipakai untuk merangkaikan awalan dengan kata asing, seperti di-smash. Seorang ditulis serangkai, di rumah ditulis terpisah karena di adalah kata depan, dan bersih tidak memerlukan tanda hubung."
+    },
+    {
+      "id_soal": "pbm-20",
+      "nomor": 20,
+      "stimulus": null,
+      "pertanyaan": "Alomorf meng- terdapat pada kata ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "menyapu",
+        "B": "mengirim",
+        "C": "membaca",
+        "D": "menulis",
+        "E": "melihat"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. mengirim\nPrefiks meN- memiliki alomorf mem-, men-, meng-, meny-, menge-, dan me-. Alomorf meng- muncul di depan kata berawal vokal, g, h, dan k, sehingga yang tepat adalah mengirim. Menyapu memakai meny-, membaca mem-, menulis men-, dan melihat me-."
+    },
+    {
+      "id_soal": "pbm-21",
+      "nomor": 21,
+      "stimulus": {
+        "instruksi": "Teks untuk soal nomor 21 sampai dengan 26.",
+        "paragraf": [
+          "(1) Nintento Jepang pada Kamis, 01 Februari lalu mengatakanmereka sedang menggarap sebuah anime yang menampilkan tokoh ikonis Super Mario. (2) Nintendo akan kolaborasi bersama studio Amerika Serikat (AS) yang memproduksi Despicable Me. (3) Shigeru Miyamoto pencipta Super Mario Bross dan Donkey Kong di raksasa video game yang berbasis di Kyoto itu, sudah lama bekerja sama dengan Chris Meledandri di Illumination Entertainment untuk memproduksi anime Mario. (4) Banyak orang mengatakan membuat permainan sama dengan membuat film. (5) Namun Miyamoto memiliki asumsi lain, bahwa keduanya sangat berbeda. (6) Dikatakan bahwa game merupakan pengalaman interaktif yang berbeda dengan film yang cenderung pasif."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Judul yang tepat untuk bacaan di atas adalah...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Nintendo menggarap Super Mario",
+        "B": "Shigeru Miyamoto Pencipta Super Mario Bross dan Donkey Kong",
+        "C": "Pembuatan Film Super Mario",
+        "D": "Perbedaan membuat permainan dan film",
+        "E": "Kolaborasi Nintendo Jepang dan Studio Amerika Serikat"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "A",
+      "pembahasan": "Jawaban: A. Nintendo menggarap Super Mario\nJudul harus mewakili gagasan utama. Kalimat (1) menyatakan Nintendo sedang menggarap anime Super Mario, sehingga judul yang tepat adalah Nintendo menggarap Super Mario. Pilihan lain hanya membahas sebagian detail."
+    },
+    {
+      "id_soal": "pbm-22",
+      "nomor": 22,
+      "stimulus": {
+        "instruksi": "Teks untuk soal nomor 21 sampai dengan 26.",
+        "paragraf": [
+          "(1) Nintento Jepang pada Kamis, 01 Februari lalu mengatakanmereka sedang menggarap sebuah anime yang menampilkan tokoh ikonis Super Mario. (2) Nintendo akan kolaborasi bersama studio Amerika Serikat (AS) yang memproduksi Despicable Me. (3) Shigeru Miyamoto pencipta Super Mario Bross dan Donkey Kong di raksasa video game yang berbasis di Kyoto itu, sudah lama bekerja sama dengan Chris Meledandri di Illumination Entertainment untuk memproduksi anime Mario. (4) Banyak orang mengatakan membuat permainan sama dengan membuat film. (5) Namun Miyamoto memiliki asumsi lain, bahwa keduanya sangat berbeda. (6) Dikatakan bahwa game merupakan pengalaman interaktif yang berbeda dengan film yang cenderung pasif."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Penulisan unsur serapan yang keliru ditulis pada kalimat...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Kalimat (1) dan (3)",
+        "B": "Kalimat (2) dan (4)",
+        "C": "Kalimat (3) dan (6)",
+        "D": "Kalimat (4) dan (5)",
+        "E": "Kalimat (5) dan (6)"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. Kalimat (3) dan (6)\nKalimat (3) memuat video game dan kalimat (6) memuat game, yaitu kata asing yang belum ditulis sesuai kaidah (ditulis miring atau diserap menjadi gim). Kalimat lain memakai kata serapan yang sudah sesuai kaidah."
+    },
+    {
+      "id_soal": "pbm-23",
+      "nomor": 23,
+      "stimulus": {
+        "instruksi": "Teks untuk soal nomor 21 sampai dengan 26.",
+        "paragraf": [
+          "(1) Nintento Jepang pada Kamis, 01 Februari lalu mengatakanmereka sedang menggarap sebuah anime yang menampilkan tokoh ikonis Super Mario. (2) Nintendo akan kolaborasi bersama studio Amerika Serikat (AS) yang memproduksi Despicable Me. (3) Shigeru Miyamoto pencipta Super Mario Bross dan Donkey Kong di raksasa video game yang berbasis di Kyoto itu, sudah lama bekerja sama dengan Chris Meledandri di Illumination Entertainment untuk memproduksi anime Mario. (4) Banyak orang mengatakan membuat permainan sama dengan membuat film. (5) Namun Miyamoto memiliki asumsi lain, bahwa keduanya sangat berbeda. (6) Dikatakan bahwa game merupakan pengalaman interaktif yang berbeda dengan film yang cenderung pasif."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Kata bercetak miring pada kalimat (2) dapat diperbaiki menjadi...",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "berkolaborasi",
+        "B": "kolabolator",
+        "C": "dikolaborasikan",
+        "D": "mengkolaborasi",
+        "E": "di kolaborasian"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "A",
+      "pembahasan": "Jawaban: A. berkolaborasi\nKata kolaborasi adalah nomina. Agar dapat menjadi predikat yang bermakna melakukan kerja sama, kata itu diberi awalan ber- menjadi berkolaborasi. Kolaborator berarti orang yang berkolaborasi, sedangkan bentuk lain tidak baku atau tidak sesuai konteks."
+    },
+    {
+      "id_soal": "pbm-24",
+      "nomor": 24,
+      "stimulus": {
+        "instruksi": "Teks untuk soal nomor 21 sampai dengan 26.",
+        "paragraf": [
+          "(1) Nintento Jepang pada Kamis, 01 Februari lalu mengatakanmereka sedang menggarap sebuah anime yang menampilkan tokoh ikonis Super Mario. (2) Nintendo akan kolaborasi bersama studio Amerika Serikat (AS) yang memproduksi Despicable Me. (3) Shigeru Miyamoto pencipta Super Mario Bross dan Donkey Kong di raksasa video game yang berbasis di Kyoto itu, sudah lama bekerja sama dengan Chris Meledandri di Illumination Entertainment untuk memproduksi anime Mario. (4) Banyak orang mengatakan membuat permainan sama dengan membuat film. (5) Namun Miyamoto memiliki asumsi lain, bahwa keduanya sangat berbeda. (6) Dikatakan bahwa game merupakan pengalaman interaktif yang berbeda dengan film yang cenderung pasif."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Pada kalimat (5) dapat diperbaiki dengan…",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Menghapus tanda koma (,) di depan lain",
+        "B": "Memberikan tanda koma (,) di depan namun",
+        "C": "Pada kata keduanya, seharusnya ditulis ke duanya",
+        "D": "Menambahkan kata memang di depan kata bahwa",
+        "E": "Menghapus kata bahwa di depan keduanya"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. Memberikan tanda koma (,) di depan namun\nKalimat (5) diawali konjungsi antarkalimat namun. Konjungsi antarkalimat di awal kalimat harus disertai tanda koma (Namun, Miyamoto memiliki asumsi lain, ...). Itulah perbaikan yang dimaksud pilihan B."
+    },
+    {
+      "id_soal": "pbm-25",
+      "nomor": 25,
+      "stimulus": {
+        "instruksi": "Teks untuk soal nomor 21 sampai dengan 26.",
+        "paragraf": [
+          "(1) Nintento Jepang pada Kamis, 01 Februari lalu mengatakanmereka sedang menggarap sebuah anime yang menampilkan tokoh ikonis Super Mario. (2) Nintendo akan kolaborasi bersama studio Amerika Serikat (AS) yang memproduksi Despicable Me. (3) Shigeru Miyamoto pencipta Super Mario Bross dan Donkey Kong di raksasa video game yang berbasis di Kyoto itu, sudah lama bekerja sama dengan Chris Meledandri di Illumination Entertainment untuk memproduksi anime Mario. (4) Banyak orang mengatakan membuat permainan sama dengan membuat film. (5) Namun Miyamoto memiliki asumsi lain, bahwa keduanya sangat berbeda. (6) Dikatakan bahwa game merupakan pengalaman interaktif yang berbeda dengan film yang cenderung pasif."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Kalimat yang cocok untuk dituliskan antara kalimat (3) dan (4)",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Kritik kemudian diutarakan oleh berbagai kalangan",
+        "B": "Banyak orang menyambut rencana kerja sama kerduanya",
+        "C": "Kerja sama keduanya akan menciptakan anime yang hebat",
+        "D": "Berbagai pihak memberikan komentar terhadap rencana ini",
+        "E": "Banyak kalangan meragukan rencana pembuatan Super Mario"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. Berbagai pihak memberikan komentar terhadap rencana ini\nKalimat (3) membahas kerja sama pembuatan anime Mario, sedangkan kalimat (4) berbunyi Banyak orang mengatakan membuat permainan sama dengan membuat film. Kalimat penghubung yang paling padu adalah Berbagai pihak memberikan komentar terhadap rencana ini, karena menjembatani rencana dengan komentar banyak orang."
+    },
+    {
+      "id_soal": "pbm-26",
+      "nomor": 26,
+      "stimulus": {
+        "instruksi": "Teks untuk soal nomor 21 sampai dengan 26.",
+        "paragraf": [
+          "(1) Nintento Jepang pada Kamis, 01 Februari lalu mengatakanmereka sedang menggarap sebuah anime yang menampilkan tokoh ikonis Super Mario. (2) Nintendo akan kolaborasi bersama studio Amerika Serikat (AS) yang memproduksi Despicable Me. (3) Shigeru Miyamoto pencipta Super Mario Bross dan Donkey Kong di raksasa video game yang berbasis di Kyoto itu, sudah lama bekerja sama dengan Chris Meledandri di Illumination Entertainment untuk memproduksi anime Mario. (4) Banyak orang mengatakan membuat permainan sama dengan membuat film. (5) Namun Miyamoto memiliki asumsi lain, bahwa keduanya sangat berbeda. (6) Dikatakan bahwa game merupakan pengalaman interaktif yang berbeda dengan film yang cenderung pasif."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Kesimpulan yang tepat untuk bacaan di atas",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Shigeru Myamoyo menyatakan bahwa pembuatan film dan permainan itu berbeda",
+        "B": "Super Mario akan diadaptasi dari permainan menjadi sebuah film",
+        "C": "Super Mario Bross dan Donkey Kong akan dibuat menjadi anime oleh Nintendo Jepang",
+        "D": "Kerja sama Nintendo Jepang dan Illumination Enterteinment membuat film",
+        "E": "Nintendo akan kolaborasi bersama studio Amerika Serikat (AS) memproduksi Despicable Me"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. Super Mario akan diadaptasi dari permainan menjadi sebuah film\nInti bacaan adalah Nintendo bekerja sama dengan studio Amerika Serikat untuk membuat anime Super Mario, yaitu permainan yang akan diadaptasi menjadi film. Pilihan lain hanya mengambil sebagian informasi atau memuat kesalahan."
+    },
+    {
+      "id_soal": "pbm-27",
+      "nomor": 27,
+      "stimulus": null,
+      "pertanyaan": "Penulisan kata berimbuhan yang tepat adalah ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "mempengaruhi",
+        "B": "merubah",
+        "C": "memengaruhi",
+        "D": "menterapkan",
+        "E": "mensukseskan"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. memengaruhi\nKata dasar pengaruh berawal huruf p, sehingga huruf p luluh bila diberi awalan meN-: memengaruhi. Bentuk yang benar untuk pilihan lain: mengubah, menerapkan, dan menyukseskan."
+    },
+    {
+      "id_soal": "pbm-28",
+      "nomor": 28,
+      "stimulus": null,
+      "pertanyaan": "Kalimat inti dari “Kemarin sore di halaman sekolah para siswa kelas XII bermain bola dengan gembira.” adalah ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Siswa bermain bola.",
+        "B": "Kelas XII bermain.",
+        "C": "Sekolah bermain bola.",
+        "D": "Siswa gembira.",
+        "E": "Bola dimainkan."
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "A",
+      "pembahasan": "Jawaban: A. Siswa bermain bola.\nKalimat inti hanya memuat unsur wajib, yaitu subjek, predikat, dan objek. Dari kalimat tersebut: para siswa kelas XII (S) bermain (P) bola (O), sehingga kalimat intinya Siswa bermain bola."
+    },
+    {
+      "id_soal": "pbm-29",
+      "nomor": 29,
+      "stimulus": null,
+      "pertanyaan": "Konjungsi korelatif yang tepat: “... Rini ... Dina ikut lomba itu.”",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Baik – maupun",
+        "B": "Bukan – melainkan",
+        "C": "Entah – tetapi",
+        "D": "Jangankan – serta",
+        "E": "Demikian – atau"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "A",
+      "pembahasan": "Jawaban: A. Baik – maupun\nKonjungsi korelatif yang berpasangan dan sesuai untuk menyatakan dua subjek yang sama-sama melakukan sesuatu adalah baik ... maupun ..., yaitu Baik Rini maupun Dina ikut lomba itu."
+    },
+    {
+      "id_soal": "pbm-30",
+      "nomor": 30,
+      "stimulus": null,
+      "pertanyaan": "Konjungsi antarkalimat yang tepat: “Semua syarat telah terpenuhi. ..., berkas itu dinyatakan lengkap.”",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Namun",
+        "B": "Sebaliknya",
+        "C": "Dengan demikian",
+        "D": "Misalnya",
+        "E": "Meskipun demikian"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. Dengan demikian\nKalimat pertama menyatakan semua syarat terpenuhi, dan kalimat kedua merupakan kesimpulan dari hal itu. Konjungsi antarkalimat yang menyatakan simpulan adalah dengan demikian."
+    }
+  ]
+}

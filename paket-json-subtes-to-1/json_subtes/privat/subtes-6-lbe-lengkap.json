@@ -1,0 +1,658 @@
+{
+  "urutan": 6,
+  "kode": "LBE",
+  "nama": "Literasi dalam Bahasa Inggris",
+  "jumlah_soal": 20,
+  "durasi_menit": 20,
+  "petunjuk": "Petunjuk: Read each text carefully, then choose the best answer (A, B, C, D, or E) for each question.",
+  "daftar_soal": [
+    {
+      "id_soal": "lbe-01",
+      "nomor": 1,
+      "stimulus": {
+        "instruksi": "Text for questions 1 – 4",
+        "paragraf": [],
+        "tabel": [
+          [
+            "Moderator",
+            "Welcome, everyone, to our discussion on boycotting products from irresponsible companies. Let’s begin by sharing our initial thoughts on whether or not boycotting is an effective strategy. I’ll start as the moderator. Boycotting can be a powerful tool to hold companies accountable, but it’s essential to consider various perspectives."
+          ],
+          [
+            "Participant 1",
+            "I believe boycotting is a necessary step to make companies more responsible. It sends a clear message that consumers won’t support unethical practices. If a company is causing harm to the environment or engaging in unfair labor practices, boycotting can be a way to push for change."
+          ],
+          [
+            "Participant 2",
+            "While I understand the intention behind boycotting, I question its effectiveness. Often, consumers might not have enough information, and boycotting can lead to job losses for innocent employees. Additionally, it’s challenging to find products completely free from controversy."
+          ],
+          [
+            "Participant 3",
+            "Boycotting might not be perfect, but it’s one of the few ways consumers can voice their concerns. Responsible consumerism is about making more informed choices. If a company doesn’t align with my values, I’d rather support a competitor that does."
+          ],
+          [
+            "Participant 4",
+            "It’s essential to strike a balance. Boycotting can be effective if done collectively and strategically. Companies fear losing revenue, so hitting them in the wallet might be the only language they understand. However, individual actions may not have a significant impact."
+          ],
+          [
+            "Participant 5",
+            "I believe in boycotting as a last resort. Engaging with companies, advocating for change, and supporting transparent businesses might be more constructive. Boycotting can sometimes be a knee-jerk reaction without addressing the root causes of the issues."
+          ]
+        ],
+        "gambar": null
+      },
+      "pertanyaan": "How would you characterize the overall tone of the comments in the discussion about boycotting a product from an irresponsible company?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Supportive and Encouraging",
+        "B": "Neutral and Analytical",
+        "C": "Divided and Controversial",
+        "D": "Critical and Skeptical",
+        "E": "Positive and Optimistic"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. Divided and Controversial\nPara peserta memegang pendapat yang berbeda: Participant 1 dan 3 mendukung boikot, Participant 2 dan 5 meragukan efektivitasnya, sedangkan Participant 4 mengambil jalan tengah. Moderator juga menekankan perlunya mempertimbangkan berbagai sudut pandang. Jadi nada keseluruhan diskusi terbelah dan kontroversial."
+    },
+    {
+      "id_soal": "lbe-02",
+      "nomor": 2,
+      "stimulus": {
+        "instruksi": "Text for questions 1 – 4",
+        "paragraf": [],
+        "tabel": [
+          [
+            "Moderator",
+            "Welcome, everyone, to our discussion on boycotting products from irresponsible companies. Let’s begin by sharing our initial thoughts on whether or not boycotting is an effective strategy. I’ll start as the moderator. Boycotting can be a powerful tool to hold companies accountable, but it’s essential to consider various perspectives."
+          ],
+          [
+            "Participant 1",
+            "I believe boycotting is a necessary step to make companies more responsible. It sends a clear message that consumers won’t support unethical practices. If a company is causing harm to the environment or engaging in unfair labor practices, boycotting can be a way to push for change."
+          ],
+          [
+            "Participant 2",
+            "While I understand the intention behind boycotting, I question its effectiveness. Often, consumers might not have enough information, and boycotting can lead to job losses for innocent employees. Additionally, it’s challenging to find products completely free from controversy."
+          ],
+          [
+            "Participant 3",
+            "Boycotting might not be perfect, but it’s one of the few ways consumers can voice their concerns. Responsible consumerism is about making more informed choices. If a company doesn’t align with my values, I’d rather support a competitor that does."
+          ],
+          [
+            "Participant 4",
+            "It’s essential to strike a balance. Boycotting can be effective if done collectively and strategically. Companies fear losing revenue, so hitting them in the wallet might be the only language they understand. However, individual actions may not have a significant impact."
+          ],
+          [
+            "Participant 5",
+            "I believe in boycotting as a last resort. Engaging with companies, advocating for change, and supporting transparent businesses might be more constructive. Boycotting can sometimes be a knee-jerk reaction without addressing the root causes of the issues."
+          ]
+        ],
+        "gambar": null
+      },
+      "pertanyaan": "Based on the discussion above, who is pessimistic about the effect of boycott?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Participant 1",
+        "B": "Participant 2",
+        "C": "Participant 3",
+        "D": "Participant 4",
+        "E": "Participant 5"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. Participant 2\nParticipant 2 menyatakan meragukan efektivitas boikot (I question its effectiveness), karena konsumen sering kurang informasi dan boikot dapat membuat karyawan yang tidak bersalah kehilangan pekerjaan. Participant 5 memandang boikot sebagai pilihan terakhir, bukan menganggapnya tidak berdampak."
+    },
+    {
+      "id_soal": "lbe-03",
+      "nomor": 3,
+      "stimulus": {
+        "instruksi": "Text for questions 1 – 4",
+        "paragraf": [],
+        "tabel": [
+          [
+            "Moderator",
+            "Welcome, everyone, to our discussion on boycotting products from irresponsible companies. Let’s begin by sharing our initial thoughts on whether or not boycotting is an effective strategy. I’ll start as the moderator. Boycotting can be a powerful tool to hold companies accountable, but it’s essential to consider various perspectives."
+          ],
+          [
+            "Participant 1",
+            "I believe boycotting is a necessary step to make companies more responsible. It sends a clear message that consumers won’t support unethical practices. If a company is causing harm to the environment or engaging in unfair labor practices, boycotting can be a way to push for change."
+          ],
+          [
+            "Participant 2",
+            "While I understand the intention behind boycotting, I question its effectiveness. Often, consumers might not have enough information, and boycotting can lead to job losses for innocent employees. Additionally, it’s challenging to find products completely free from controversy."
+          ],
+          [
+            "Participant 3",
+            "Boycotting might not be perfect, but it’s one of the few ways consumers can voice their concerns. Responsible consumerism is about making more informed choices. If a company doesn’t align with my values, I’d rather support a competitor that does."
+          ],
+          [
+            "Participant 4",
+            "It’s essential to strike a balance. Boycotting can be effective if done collectively and strategically. Companies fear losing revenue, so hitting them in the wallet might be the only language they understand. However, individual actions may not have a significant impact."
+          ],
+          [
+            "Participant 5",
+            "I believe in boycotting as a last resort. Engaging with companies, advocating for change, and supporting transparent businesses might be more constructive. Boycotting can sometimes be a knee-jerk reaction without addressing the root causes of the issues."
+          ]
+        ],
+        "gambar": null
+      },
+      "pertanyaan": "“Boycotting can be effective if done collectively and strategically” means …",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Boycotting is effective only when done individually and haphazardly",
+        "B": "Boycotting can be effective, regardless of the approach used.",
+        "C": "Boycotting is effective only when done collectively, but the strategy is irrelevant.",
+        "D": "Boycotting may not be effective unless implemented with both collective effort and a carefully devised strategy.",
+        "E": "Boycotting is ineffective unless done with a specific strategy but not necessarily collectively"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. Boycotting may not be effective unless implemented with both collective effort and a carefully devised strategy.\nKutipan itu berarti boikot dapat efektif bila dilakukan secara bersama-sama dan dengan strategi yang dirancang dengan baik. Dengan kata lain, boikot mungkin tidak efektif tanpa kombinasi usaha kolektif dan strategi, sesuai pilihan D."
+    },
+    {
+      "id_soal": "lbe-04",
+      "nomor": 4,
+      "stimulus": {
+        "instruksi": "Text for questions 1 – 4",
+        "paragraf": [],
+        "tabel": [
+          [
+            "Moderator",
+            "Welcome, everyone, to our discussion on boycotting products from irresponsible companies. Let’s begin by sharing our initial thoughts on whether or not boycotting is an effective strategy. I’ll start as the moderator. Boycotting can be a powerful tool to hold companies accountable, but it’s essential to consider various perspectives."
+          ],
+          [
+            "Participant 1",
+            "I believe boycotting is a necessary step to make companies more responsible. It sends a clear message that consumers won’t support unethical practices. If a company is causing harm to the environment or engaging in unfair labor practices, boycotting can be a way to push for change."
+          ],
+          [
+            "Participant 2",
+            "While I understand the intention behind boycotting, I question its effectiveness. Often, consumers might not have enough information, and boycotting can lead to job losses for innocent employees. Additionally, it’s challenging to find products completely free from controversy."
+          ],
+          [
+            "Participant 3",
+            "Boycotting might not be perfect, but it’s one of the few ways consumers can voice their concerns. Responsible consumerism is about making more informed choices. If a company doesn’t align with my values, I’d rather support a competitor that does."
+          ],
+          [
+            "Participant 4",
+            "It’s essential to strike a balance. Boycotting can be effective if done collectively and strategically. Companies fear losing revenue, so hitting them in the wallet might be the only language they understand. However, individual actions may not have a significant impact."
+          ],
+          [
+            "Participant 5",
+            "I believe in boycotting as a last resort. Engaging with companies, advocating for change, and supporting transparent businesses might be more constructive. Boycotting can sometimes be a knee-jerk reaction without addressing the root causes of the issues."
+          ]
+        ],
+        "gambar": null
+      },
+      "pertanyaan": "Which of the following is a synonym for “a knee-jerk reaction” as used by Participant 5?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Deliberate response",
+        "B": "Premeditated action",
+        "C": "Reflexive response",
+        "D": "Considered decision",
+        "E": "Strategic maneuver"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. Reflexive response\nA knee-jerk reaction adalah reaksi spontan tanpa dipikirkan lebih dulu, sepadan dengan reflexive response. Deliberate response, premeditated action, considered decision, dan strategic maneuver justru menunjukkan tindakan yang dipertimbangkan."
+    },
+    {
+      "id_soal": "lbe-05",
+      "nomor": 5,
+      "stimulus": {
+        "instruksi": "Text for questions 5 – 9",
+        "paragraf": [
+          "However, social media use can also negatively affect teens, distracting them, disrupting their sleep, and exposing them to bullying, rumor spreading, unrealistic views of other people’s lives and peer pressure. The risks might be related to how much social media teens use. A 2019 study of more than 6,500 12- to 15-year-olds in the U.S. found that those who spent more than three hours a day using social media might be at heightened risk for mental health problems. Another 2019 study of more than 12,000 13- to 16-year-olds in England found that using social media more than three times a day predicted poor mental health and well-being in teens.",
+          "Other studies also have observed links between high levels of social media use and depression or anxiety symptoms. A 2016 study of more than 450 teens found that greater social media use, nighttime social media use, and emotional investment in social media — such as feeling upset when prevented from logging on — were each linked with worse sleep quality and higher levels of anxiety and depression.",
+          "How teens use social media also might determine its impact. A 2015 study found that social comparison and feedback seeking by teens using social media and cellphones was linked with depressive symptoms. In addition, a small 2013 study found that older adolescents who used social media passively, such as by just viewing others’ photos, reported declines in life satisfaction. Those who used social media to interact with others or post their own content didn’t experience these declines."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "The paragraphs preceding this passage most likely discusses about…",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "The positive impact of social media on teenagers’ mental health.",
+        "B": "The correlation between excessive social media use and mental health problems in teens.",
+        "C": "The benefits of passive social media consumption for adolescents.",
+        "D": "The relationship between social media use and physical health in teenagers.",
+        "E": "The influence of social media on academic performance in adolescents."
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "A",
+      "pembahasan": "Jawaban: A. The positive impact of social media on teenagers’ mental health.\nTeks dibuka dengan kata penghubung kontras However ... can also negatively affect teens. Kata also dan However menandakan paragraf sebelumnya membahas sisi positif media sosial bagi remaja, sehingga pilihan A paling mungkin."
+    },
+    {
+      "id_soal": "lbe-06",
+      "nomor": 6,
+      "stimulus": {
+        "instruksi": "Text for questions 5 – 9",
+        "paragraf": [
+          "However, social media use can also negatively affect teens, distracting them, disrupting their sleep, and exposing them to bullying, rumor spreading, unrealistic views of other people’s lives and peer pressure. The risks might be related to how much social media teens use. A 2019 study of more than 6,500 12- to 15-year-olds in the U.S. found that those who spent more than three hours a day using social media might be at heightened risk for mental health problems. Another 2019 study of more than 12,000 13- to 16-year-olds in England found that using social media more than three times a day predicted poor mental health and well-being in teens.",
+          "Other studies also have observed links between high levels of social media use and depression or anxiety symptoms. A 2016 study of more than 450 teens found that greater social media use, nighttime social media use, and emotional investment in social media — such as feeling upset when prevented from logging on — were each linked with worse sleep quality and higher levels of anxiety and depression.",
+          "How teens use social media also might determine its impact. A 2015 study found that social comparison and feedback seeking by teens using social media and cellphones was linked with depressive symptoms. In addition, a small 2013 study found that older adolescents who used social media passively, such as by just viewing others’ photos, reported declines in life satisfaction. Those who used social media to interact with others or post their own content didn’t experience these declines."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Based on the passage, the followings are the negative impacts of social media, EXCEPT…",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Distraction and disrupted sleep.",
+        "B": "Exposure to bullying and rumor spreading.",
+        "C": "Unrealistic views of others’ lives.",
+        "D": "Improvements on academic performance.",
+        "E": "Peer pressure and heightened risk for mental health problems."
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. Improvements on academic performance.\nDampak negatif yang disebut dalam teks meliputi gangguan perhatian dan tidur, perundungan, penyebaran rumor, pandangan yang tidak realistis tentang kehidupan orang lain, tekanan teman sebaya, dan risiko masalah kesehatan mental. Peningkatan prestasi akademik tidak disebut sebagai dampak negatif."
+    },
+    {
+      "id_soal": "lbe-07",
+      "nomor": 7,
+      "stimulus": {
+        "instruksi": "Text for questions 5 – 9",
+        "paragraf": [
+          "However, social media use can also negatively affect teens, distracting them, disrupting their sleep, and exposing them to bullying, rumor spreading, unrealistic views of other people’s lives and peer pressure. The risks might be related to how much social media teens use. A 2019 study of more than 6,500 12- to 15-year-olds in the U.S. found that those who spent more than three hours a day using social media might be at heightened risk for mental health problems. Another 2019 study of more than 12,000 13- to 16-year-olds in England found that using social media more than three times a day predicted poor mental health and well-being in teens.",
+          "Other studies also have observed links between high levels of social media use and depression or anxiety symptoms. A 2016 study of more than 450 teens found that greater social media use, nighttime social media use, and emotional investment in social media — such as feeling upset when prevented from logging on — were each linked with worse sleep quality and higher levels of anxiety and depression.",
+          "How teens use social media also might determine its impact. A 2015 study found that social comparison and feedback seeking by teens using social media and cellphones was linked with depressive symptoms. In addition, a small 2013 study found that older adolescents who used social media passively, such as by just viewing others’ photos, reported declines in life satisfaction. Those who used social media to interact with others or post their own content didn’t experience these declines."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "What can be inferred from the last paragraph?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Passive use of social media is always associated with negative consequences.",
+        "B": "The impact of social media on teenagers is solely determined by the amount of time spent.",
+        "C": "Active use of social media is universally linked to positive mental health outcomes.",
+        "D": "The last paragraph emphasizes the exclusive focus on positive aspects of social media use.",
+        "E": "Individual experiences with social media may vary based on factors such as usage patterns."
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "E",
+      "pembahasan": "Jawaban: E. Individual experiences with social media may vary based on factors such as usage patterns.\nParagraf terakhir menjelaskan bahwa cara remaja memakai media sosial (membandingkan diri, mencari umpan balik, pasif atau aktif) ikut menentukan dampaknya. Jadi pengalaman setiap individu dapat berbeda sesuai pola penggunaan. Pilihan lain terlalu mutlak (always, solely, universally) atau bertentangan dengan teks."
+    },
+    {
+      "id_soal": "lbe-08",
+      "nomor": 8,
+      "stimulus": {
+        "instruksi": "Text for questions 5 – 9",
+        "paragraf": [
+          "However, social media use can also negatively affect teens, distracting them, disrupting their sleep, and exposing them to bullying, rumor spreading, unrealistic views of other people’s lives and peer pressure. The risks might be related to how much social media teens use. A 2019 study of more than 6,500 12- to 15-year-olds in the U.S. found that those who spent more than three hours a day using social media might be at heightened risk for mental health problems. Another 2019 study of more than 12,000 13- to 16-year-olds in England found that using social media more than three times a day predicted poor mental health and well-being in teens.",
+          "Other studies also have observed links between high levels of social media use and depression or anxiety symptoms. A 2016 study of more than 450 teens found that greater social media use, nighttime social media use, and emotional investment in social media — such as feeling upset when prevented from logging on — were each linked with worse sleep quality and higher levels of anxiety and depression.",
+          "How teens use social media also might determine its impact. A 2015 study found that social comparison and feedback seeking by teens using social media and cellphones was linked with depressive symptoms. In addition, a small 2013 study found that older adolescents who used social media passively, such as by just viewing others’ photos, reported declines in life satisfaction. Those who used social media to interact with others or post their own content didn’t experience these declines."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Which sentence in the text is an opinion?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "“A 2019 study of more than 6,500 12- to 15-year-olds in the U.S. found that those who spent more than three hours a day using social media might be at heightened risk for mental health problems.”",
+        "B": "“Using social media more than three times a day predicted poor mental health and well-being in teens, according to a 2019 study of more than 12,000 13- to 16-year-olds in England.”",
+        "C": "“Greater social media use, nighttime social media use, and emotional investment in social media were each linked with worse sleep quality and higher levels of anxiety and depression, according to a 2016 study of more than 450 teens.”",
+        "D": "“How teens use social media might determine its impact, as seen in a 2015 study that found social comparison and feedback seeking linked with depressive symptoms.”",
+        "E": "“Older adolescents who used social media passively, such as by just viewing others’ photos, reported declines in life satisfaction, according to a small 2013 study.”"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. “How teens use social media might determine its impact, as seen in a 2015 study that found social comparison and feedback seeking linked with depressive symptoms.”\nPilihan A, B, C, dan E melaporkan temuan studi lengkap dengan angka dan tahun sehingga bersifat faktual. Pilihan D memuat klaim yang bersifat dugaan (might determine its impact), sehingga paling mendekati opini atau pernyataan yang belum pasti."
+    },
+    {
+      "id_soal": "lbe-09",
+      "nomor": 9,
+      "stimulus": {
+        "instruksi": "Text for questions 5 – 9",
+        "paragraf": [
+          "However, social media use can also negatively affect teens, distracting them, disrupting their sleep, and exposing them to bullying, rumor spreading, unrealistic views of other people’s lives and peer pressure. The risks might be related to how much social media teens use. A 2019 study of more than 6,500 12- to 15-year-olds in the U.S. found that those who spent more than three hours a day using social media might be at heightened risk for mental health problems. Another 2019 study of more than 12,000 13- to 16-year-olds in England found that using social media more than three times a day predicted poor mental health and well-being in teens.",
+          "Other studies also have observed links between high levels of social media use and depression or anxiety symptoms. A 2016 study of more than 450 teens found that greater social media use, nighttime social media use, and emotional investment in social media — such as feeling upset when prevented from logging on — were each linked with worse sleep quality and higher levels of anxiety and depression.",
+          "How teens use social media also might determine its impact. A 2015 study found that social comparison and feedback seeking by teens using social media and cellphones was linked with depressive symptoms. In addition, a small 2013 study found that older adolescents who used social media passively, such as by just viewing others’ photos, reported declines in life satisfaction. Those who used social media to interact with others or post their own content didn’t experience these declines."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "What is the purpose of the author in discussing the negative effects of social media on teens?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "To emphasize the positive aspects of social media use among teens.",
+        "B": "To provide statistics and data on the prevalence of social media use among teens.",
+        "C": "To raise awareness about the potential risks and consequences of excessive social media use for teens.",
+        "D": "To promote the benefits of face-to-face communication over online interactions.",
+        "E": "To highlight the importance of parental control and monitoring in regulating teens’ social media activities."
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. To raise awareness about the potential risks and consequences of excessive social media use for teens.\nPenulis mengutip banyak studi tentang dampak negatif media sosial untuk meningkatkan kesadaran akan potensi risiko dan akibat penggunaan berlebihan pada remaja. Teks tidak bertujuan menonjolkan sisi positif, membahas komunikasi tatap muka, atau pengawasan orang tua."
+    },
+    {
+      "id_soal": "lbe-10",
+      "nomor": 10,
+      "stimulus": {
+        "instruksi": "Text for questions 10 – 16",
+        "paragraf": [
+          "The transition of the news industry away from print, television and radio into digital spaces has caused huge disruptions in the traditional news industry, especially the print news industry. It is also reflected in the ways individual Americans say they are getting their news. Today, an overwhelming majority of Americans get news at least sometimes from digital devices.",
+          "A large majority of U.S. adults (86%) say they often or sometimes get news from a smartphone, computer or tablet, including 56% who say they do so often. This is more than the 49% who said they often got news from digital devices in 2022 and the 51% of those who said the same in 2021. The portion that gets news from digital devices continues to outpace those who get news from television. The portion of Americans who often get news from television has stayed fairly consistent, at 31% in 2022 and 32% in 2023.",
+          "Americans turn to radio and print publications for news far less frequently than to digital devices and television. When asked which of these platforms they prefer to get news on, nearly six-in-ten Americans say they prefer a digital device (58%), more than say they prefer TV (27%). Even fewer Americans prefer radio (6%) or print (5%). Though digital devices are by far the most common way Americans access their news, where they get that news on their devices is divided among a number of different pathways. Today, news websites, apps and search engines are the digital pathways most Americans get news from at least sometimes. Half of Americans at least sometimes get news from social media, and three-in-ten say the same of podcasts."
+        ],
+        "tabel": null,
+        "gambar": "/images/soal/to-1-lbe-grafik.png"
+      },
+      "pertanyaan": "What do the words “these platforms” in paragraph 3 of the passage refer to?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Digital devices and television",
+        "B": "Radio and print publications",
+        "C": "Americans’ news consumption habits",
+        "D": "Preferences for news sources",
+        "E": "Six-in-ten Americans"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "A",
+      "pembahasan": "Jawaban: A. Digital devices and television\nKalimat sebelumnya membandingkan beberapa platform berita: perangkat digital, televisi, radio, dan media cetak. These platforms merujuk pada platform-platform yang dibandingkan itu, dan di antara pilihan yang tersedia, perangkat digital dan televisi adalah platform yang paling banyak dipilih responden (58% dan 27%). Pilihan lain bukan platform."
+    },
+    {
+      "id_soal": "lbe-11",
+      "nomor": 11,
+      "stimulus": {
+        "instruksi": "Text for questions 10 – 16",
+        "paragraf": [
+          "The transition of the news industry away from print, television and radio into digital spaces has caused huge disruptions in the traditional news industry, especially the print news industry. It is also reflected in the ways individual Americans say they are getting their news. Today, an overwhelming majority of Americans get news at least sometimes from digital devices.",
+          "A large majority of U.S. adults (86%) say they often or sometimes get news from a smartphone, computer or tablet, including 56% who say they do so often. This is more than the 49% who said they often got news from digital devices in 2022 and the 51% of those who said the same in 2021. The portion that gets news from digital devices continues to outpace those who get news from television. The portion of Americans who often get news from television has stayed fairly consistent, at 31% in 2022 and 32% in 2023.",
+          "Americans turn to radio and print publications for news far less frequently than to digital devices and television. When asked which of these platforms they prefer to get news on, nearly six-in-ten Americans say they prefer a digital device (58%), more than say they prefer TV (27%). Even fewer Americans prefer radio (6%) or print (5%). Though digital devices are by far the most common way Americans access their news, where they get that news on their devices is divided among a number of different pathways. Today, news websites, apps and search engines are the digital pathways most Americans get news from at least sometimes. Half of Americans at least sometimes get news from social media, and three-in-ten say the same of podcasts."
+        ],
+        "tabel": null,
+        "gambar": "/images/soal/to-1-lbe-grafik.png"
+      },
+      "pertanyaan": "What is the main topic of the text?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "The decline of traditional news mediums in the face of digital advancements.",
+        "B": "Americans’ evolving news consumption habits and preferences",
+        "C": "The consistent popularity of television as a primary news source.",
+        "D": "The impact of social media on the news industry.",
+        "E": "The resilience of print publications in the digital age."
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. Americans’ evolving news consumption habits and preferences\nSeluruh bacaan membahas bagaimana warga Amerika memperoleh berita dan platform apa yang mereka pilih, dengan kecenderungan beralih ke perangkat digital. Jadi topik utamanya adalah kebiasaan dan preferensi konsumsi berita yang berkembang."
+    },
+    {
+      "id_soal": "lbe-12",
+      "nomor": 12,
+      "stimulus": {
+        "instruksi": "Text for questions 10 – 16",
+        "paragraf": [
+          "The transition of the news industry away from print, television and radio into digital spaces has caused huge disruptions in the traditional news industry, especially the print news industry. It is also reflected in the ways individual Americans say they are getting their news. Today, an overwhelming majority of Americans get news at least sometimes from digital devices.",
+          "A large majority of U.S. adults (86%) say they often or sometimes get news from a smartphone, computer or tablet, including 56% who say they do so often. This is more than the 49% who said they often got news from digital devices in 2022 and the 51% of those who said the same in 2021. The portion that gets news from digital devices continues to outpace those who get news from television. The portion of Americans who often get news from television has stayed fairly consistent, at 31% in 2022 and 32% in 2023.",
+          "Americans turn to radio and print publications for news far less frequently than to digital devices and television. When asked which of these platforms they prefer to get news on, nearly six-in-ten Americans say they prefer a digital device (58%), more than say they prefer TV (27%). Even fewer Americans prefer radio (6%) or print (5%). Though digital devices are by far the most common way Americans access their news, where they get that news on their devices is divided among a number of different pathways. Today, news websites, apps and search engines are the digital pathways most Americans get news from at least sometimes. Half of Americans at least sometimes get news from social media, and three-in-ten say the same of podcasts."
+        ],
+        "tabel": null,
+        "gambar": "/images/soal/to-1-lbe-grafik.png"
+      },
+      "pertanyaan": "What can be inferred from the data presented in the graphic regarding Americans’ news platform preferences?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "A significant majority of Americans prefer radio as their primary news platform.",
+        "B": "Digital devices are the least preferred news platform among Americans.",
+        "C": "Television remains the most preferred news platform among Americans.",
+        "D": "A majority of Americans prefer news from print publications.",
+        "E": "A substantial proportion of Americans prefer digital devices over other platforms for news consumption."
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "E",
+      "pembahasan": "Jawaban: E. A substantial proportion of Americans prefer digital devices over other platforms for news consumption.\nMenurut data, pada 2023 sebanyak 58% orang dewasa Amerika lebih memilih perangkat digital, jauh di atas televisi (27%), radio (6%), dan media cetak (5%). Jadi sebagian besar yang cukup besar lebih memilih perangkat digital dibanding platform lain."
+    },
+    {
+      "id_soal": "lbe-13",
+      "nomor": 13,
+      "stimulus": {
+        "instruksi": "Text for questions 10 – 16",
+        "paragraf": [
+          "The transition of the news industry away from print, television and radio into digital spaces has caused huge disruptions in the traditional news industry, especially the print news industry. It is also reflected in the ways individual Americans say they are getting their news. Today, an overwhelming majority of Americans get news at least sometimes from digital devices.",
+          "A large majority of U.S. adults (86%) say they often or sometimes get news from a smartphone, computer or tablet, including 56% who say they do so often. This is more than the 49% who said they often got news from digital devices in 2022 and the 51% of those who said the same in 2021. The portion that gets news from digital devices continues to outpace those who get news from television. The portion of Americans who often get news from television has stayed fairly consistent, at 31% in 2022 and 32% in 2023.",
+          "Americans turn to radio and print publications for news far less frequently than to digital devices and television. When asked which of these platforms they prefer to get news on, nearly six-in-ten Americans say they prefer a digital device (58%), more than say they prefer TV (27%). Even fewer Americans prefer radio (6%) or print (5%). Though digital devices are by far the most common way Americans access their news, where they get that news on their devices is divided among a number of different pathways. Today, news websites, apps and search engines are the digital pathways most Americans get news from at least sometimes. Half of Americans at least sometimes get news from social media, and three-in-ten say the same of podcasts."
+        ],
+        "tabel": null,
+        "gambar": "/images/soal/to-1-lbe-grafik.png"
+      },
+      "pertanyaan": "What is the likely outcome if traditional news mediums continue to decline, and Americans increasingly prefer digital devices for news consumption?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "The dominance of traditional mediums will be restored.",
+        "B": "News consumption habits will remain unchanged.",
+        "C": "Social media will replace all other digital platforms.",
+        "D": "Diversification of news consumption through digital pathways is expected.",
+        "E": "Radio and print publications will regain popularity."
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. Diversification of news consumption through digital pathways is expected.\nJika media tradisional terus menurun dan perangkat digital makin dipilih, konsumsi berita akan makin beragam melalui jalur digital seperti situs berita, aplikasi, mesin pencari, media sosial, dan podcast. Pilihan lain bertentangan dengan tren atau terlalu ekstrem."
+    },
+    {
+      "id_soal": "lbe-14",
+      "nomor": 14,
+      "stimulus": {
+        "instruksi": "Text for questions 10 – 16",
+        "paragraf": [
+          "The transition of the news industry away from print, television and radio into digital spaces has caused huge disruptions in the traditional news industry, especially the print news industry. It is also reflected in the ways individual Americans say they are getting their news. Today, an overwhelming majority of Americans get news at least sometimes from digital devices.",
+          "A large majority of U.S. adults (86%) say they often or sometimes get news from a smartphone, computer or tablet, including 56% who say they do so often. This is more than the 49% who said they often got news from digital devices in 2022 and the 51% of those who said the same in 2021. The portion that gets news from digital devices continues to outpace those who get news from television. The portion of Americans who often get news from television has stayed fairly consistent, at 31% in 2022 and 32% in 2023.",
+          "Americans turn to radio and print publications for news far less frequently than to digital devices and television. When asked which of these platforms they prefer to get news on, nearly six-in-ten Americans say they prefer a digital device (58%), more than say they prefer TV (27%). Even fewer Americans prefer radio (6%) or print (5%). Though digital devices are by far the most common way Americans access their news, where they get that news on their devices is divided among a number of different pathways. Today, news websites, apps and search engines are the digital pathways most Americans get news from at least sometimes. Half of Americans at least sometimes get news from social media, and three-in-ten say the same of podcasts."
+        ],
+        "tabel": null,
+        "gambar": "/images/soal/to-1-lbe-grafik.png"
+      },
+      "pertanyaan": "What could be primary intention of the author in presenting the data on Americans’ news platform preferences?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "To advocate for the exclusive reliance on print publications for news.",
+        "B": "To downplay the significance of digital devices in news consumption.",
+        "C": "To underscore the enduring popularity of traditional news mediums.",
+        "D": "To highlight the evolving trends in Americans’ news consumption preferences.",
+        "E": "To criticize the decreasing preference for television over other platforms."
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. To highlight the evolving trends in Americans’ news consumption preferences.\nPenulis menyajikan data preferensi platform untuk menunjukkan tren yang sedang berkembang dalam kebiasaan Amerika mengonsumsi berita, yaitu pergeseran ke perangkat digital. Penulis tidak membela media cetak atau meremehkan perangkat digital."
+    },
+    {
+      "id_soal": "lbe-15",
+      "nomor": 15,
+      "stimulus": {
+        "instruksi": "Text for questions 10 – 16",
+        "paragraf": [
+          "The transition of the news industry away from print, television and radio into digital spaces has caused huge disruptions in the traditional news industry, especially the print news industry. It is also reflected in the ways individual Americans say they are getting their news. Today, an overwhelming majority of Americans get news at least sometimes from digital devices.",
+          "A large majority of U.S. adults (86%) say they often or sometimes get news from a smartphone, computer or tablet, including 56% who say they do so often. This is more than the 49% who said they often got news from digital devices in 2022 and the 51% of those who said the same in 2021. The portion that gets news from digital devices continues to outpace those who get news from television. The portion of Americans who often get news from television has stayed fairly consistent, at 31% in 2022 and 32% in 2023.",
+          "Americans turn to radio and print publications for news far less frequently than to digital devices and television. When asked which of these platforms they prefer to get news on, nearly six-in-ten Americans say they prefer a digital device (58%), more than say they prefer TV (27%). Even fewer Americans prefer radio (6%) or print (5%). Though digital devices are by far the most common way Americans access their news, where they get that news on their devices is divided among a number of different pathways. Today, news websites, apps and search engines are the digital pathways most Americans get news from at least sometimes. Half of Americans at least sometimes get news from social media, and three-in-ten say the same of podcasts."
+        ],
+        "tabel": null,
+        "gambar": "/images/soal/to-1-lbe-grafik.png"
+      },
+      "pertanyaan": "Which of the following best paraphrases the statement “Americans turn to radio and print publications for news far less frequently than to digital devices and television”?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Digital devices and television are the preferred sources for news among Americans, while radio and print publications being seldom chosen.",
+        "B": "Radio and print publications are the primary choices for Americans when seeking news, surpassing the popularity of digital devices and television.",
+        "C": "Americans show a higher preference for radio and print publications over digital devices and television in their news consumption habits.",
+        "D": "Digital devices and television are equally popular as news sources for Americans, overshadowing the infrequent use of radio and print publications.",
+        "E": "Radio and print publications are increasingly becoming the favored sources for news among Americans, surpassing the usage of digital devices and television."
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "A",
+      "pembahasan": "Jawaban: A. Digital devices and television are the preferred sources for news among Americans, while radio and print publications being seldom chosen.\nKalimat asli berarti radio dan media cetak jauh lebih jarang dipakai dibanding perangkat digital dan televisi. Pilihan A menyampaikan hal itu: perangkat digital dan televisi menjadi sumber yang lebih disukai, sedangkan radio dan media cetak jarang dipilih. Pilihan lain membalik atau mengubah makna."
+    },
+    {
+      "id_soal": "lbe-16",
+      "nomor": 16,
+      "stimulus": {
+        "instruksi": "Text for questions 10 – 16",
+        "paragraf": [
+          "The transition of the news industry away from print, television and radio into digital spaces has caused huge disruptions in the traditional news industry, especially the print news industry. It is also reflected in the ways individual Americans say they are getting their news. Today, an overwhelming majority of Americans get news at least sometimes from digital devices.",
+          "A large majority of U.S. adults (86%) say they often or sometimes get news from a smartphone, computer or tablet, including 56% who say they do so often. This is more than the 49% who said they often got news from digital devices in 2022 and the 51% of those who said the same in 2021. The portion that gets news from digital devices continues to outpace those who get news from television. The portion of Americans who often get news from television has stayed fairly consistent, at 31% in 2022 and 32% in 2023.",
+          "Americans turn to radio and print publications for news far less frequently than to digital devices and television. When asked which of these platforms they prefer to get news on, nearly six-in-ten Americans say they prefer a digital device (58%), more than say they prefer TV (27%). Even fewer Americans prefer radio (6%) or print (5%). Though digital devices are by far the most common way Americans access their news, where they get that news on their devices is divided among a number of different pathways. Today, news websites, apps and search engines are the digital pathways most Americans get news from at least sometimes. Half of Americans at least sometimes get news from social media, and three-in-ten say the same of podcasts."
+        ],
+        "tabel": null,
+        "gambar": "/images/soal/to-1-lbe-grafik.png"
+      },
+      "pertanyaan": "What is the relationship between the first paragraph and second paragraph of the passage?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "The second paragraph offers a counterargument to the information presented in the first paragraph.",
+        "B": "The second paragraph introduces a new topic unrelated to the information in the first paragraph.",
+        "C": "The second paragraph provides additional details that support and expand on the information in the first paragraph.",
+        "D": "The second paragraph introduces conflicting perspectives that contrast with the assertion in the first paragraph.",
+        "E": "The second paragraph repeats the information from the first paragraph without adding any new insights."
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. The second paragraph provides additional details that support and expand on the information in the first paragraph.\nParagraf pertama menjelaskan peralihan industri berita ke ruang digital. Paragraf kedua memberi rincian pendukung berupa persentase orang dewasa yang memperoleh berita dari perangkat digital dibanding televisi, sehingga memperluas informasi paragraf pertama."
+    },
+    {
+      "id_soal": "lbe-17",
+      "nomor": 17,
+      "stimulus": {
+        "instruksi": "Text for questions 17 – 20",
+        "paragraf": [
+          "Text A",
+          "As the Rohingya became increasingly prominent in Malaysia, certain quarters have come to perceive them as a social, economic, and security threat. At the recent 36th ASEAN Summit, Prime Minister Muhyiddin Yassin announced that Malaysia can no longer accept Rohingya refugees from Myanmar. Currently, Malaysia hosts the largest number of Rohingya refugees in ASEAN and the fourth highest number worldwide.",
+          "Increasingly, Malaysians see the registered and nonregistered refugees as competitors for the declining number of jobs. Malaysia houses around 180,000 UNHCR-registered refugees — including about 150,000 Rohingyas. There are at least half a million unregistered refugees in Malaysia. They have minimal legal protection so they engage in the informal sector, where exploitation and low wages are reportedly common. However, since the refugees provide cheap labor for […] have waxed and waned.",
+          "Significantly, in 2014, the Rohingya were the main suspects for brutal communal violence in Malaysia. From 2016, local complaints increased against the Rohingyas for operating businesses without licenses and using government land without permission for their own purposes. The Malays, especially, expressed their disgruntlement that the local government had not accorded this issue much attention.",
+          "As many of the Rohingya refugees have lived in Malaysia for generations, there is also a fear that they would demand rights such as naturalization in the future. In 2019, there were rising security concerns over the Rohingyas’ involvement in militant activities. They were perceived as easy targets for extremist radicalization, even though most of them disavow political violence.",
+          "Text B",
+          "Bangladesh sets an admirable example of solidarity with the Rohingya refugees from Myanmar by hosting more than a million Rohingyas despite its resource constraints. However, there is a perceptible shift from this rather unconditional solidarity to an anti-refugee sentiment.",
+          "Since 2017, more than half a million Rohingya refugees have sought refuge in Cox’s Bazar district of Bangladesh, in a bid to escape, Tatmadaw (the official name of the armed forces of Myanmar) led attacks, joining almost an equal number who had already been stranded there since 1978. Despite severe resource constraints, local communities mobilized resources of various types and volumes to improve the conditions of the refugees, even before the Bangladesh government officially engaged in the humanitarian effort.",
+          "However, within a year, since the last arrival of refugees in 2017, perceptible solidarity and support for the refugees faded away, and resentment against both refugees and humanitarian aid agencies, particularly among the impoverished local population in Cox’s Bazar district, is evident. A strong perception has been developed among the locals that the humanitarian aid agencies and the government of Bangladesh have failed to acknowledge the adverse impact on the impoverished population in many of their policies and programs."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "What is a common concern addressed in both Text A and Text B?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Economic challenges faced by Rohingya refugees",
+        "B": "Rohingya involvement in communal violence",
+        "C": "Changing sentiments towards Rohingya refugees",
+        "D": "Security concerns over Rohingya refugees",
+        "E": "Government policies and programs for refugee assistance"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. Changing sentiments towards Rohingya refugees\nText A menjelaskan makin menguatnya pandangan negatif warga Malaysia terhadap pengungsi Rohingya, sedangkan Text B menjelaskan pergeseran sikap warga Bangladesh dari solidaritas menjadi sentimen anti-pengungsi. Kekhawatiran yang sama pada kedua teks adalah perubahan sikap terhadap pengungsi Rohingya."
+    },
+    {
+      "id_soal": "lbe-18",
+      "nomor": 18,
+      "stimulus": {
+        "instruksi": "Text for questions 17 – 20",
+        "paragraf": [
+          "Text A",
+          "As the Rohingya became increasingly prominent in Malaysia, certain quarters have come to perceive them as a social, economic, and security threat. At the recent 36th ASEAN Summit, Prime Minister Muhyiddin Yassin announced that Malaysia can no longer accept Rohingya refugees from Myanmar. Currently, Malaysia hosts the largest number of Rohingya refugees in ASEAN and the fourth highest number worldwide.",
+          "Increasingly, Malaysians see the registered and nonregistered refugees as competitors for the declining number of jobs. Malaysia houses around 180,000 UNHCR-registered refugees — including about 150,000 Rohingyas. There are at least half a million unregistered refugees in Malaysia. They have minimal legal protection so they engage in the informal sector, where exploitation and low wages are reportedly common. However, since the refugees provide cheap labor for […] have waxed and waned.",
+          "Significantly, in 2014, the Rohingya were the main suspects for brutal communal violence in Malaysia. From 2016, local complaints increased against the Rohingyas for operating businesses without licenses and using government land without permission for their own purposes. The Malays, especially, expressed their disgruntlement that the local government had not accorded this issue much attention.",
+          "As many of the Rohingya refugees have lived in Malaysia for generations, there is also a fear that they would demand rights such as naturalization in the future. In 2019, there were rising security concerns over the Rohingyas’ involvement in militant activities. They were perceived as easy targets for extremist radicalization, even though most of them disavow political violence.",
+          "Text B",
+          "Bangladesh sets an admirable example of solidarity with the Rohingya refugees from Myanmar by hosting more than a million Rohingyas despite its resource constraints. However, there is a perceptible shift from this rather unconditional solidarity to an anti-refugee sentiment.",
+          "Since 2017, more than half a million Rohingya refugees have sought refuge in Cox’s Bazar district of Bangladesh, in a bid to escape, Tatmadaw (the official name of the armed forces of Myanmar) led attacks, joining almost an equal number who had already been stranded there since 1978. Despite severe resource constraints, local communities mobilized resources of various types and volumes to improve the conditions of the refugees, even before the Bangladesh government officially engaged in the humanitarian effort.",
+          "However, within a year, since the last arrival of refugees in 2017, perceptible solidarity and support for the refugees faded away, and resentment against both refugees and humanitarian aid agencies, particularly among the impoverished local population in Cox’s Bazar district, is evident. A strong perception has been developed among the locals that the humanitarian aid agencies and the government of Bangladesh have failed to acknowledge the adverse impact on the impoverished population in many of their policies and programs."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "How would you characterize the tone of the two passages?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Both passages convey a positive and supportive tone towards Rohingya refugees.",
+        "B": "Text A adopts a more critical and concerned tone, while Text B is neutral.",
+        "C": "Text A and Text B both maintain a neutral and informative tone.",
+        "D": "Text A expresses empathy towards Rohingya refugees, while Text B conveys a pessimistic tone.",
+        "E": "Both passages exhibit a pessimistic and critical tone towards the Rohingya refugee situation."
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. Text A and Text B both maintain a neutral and informative tone.\nKedua teks menyajikan fakta, angka, dan perkembangan situasi tanpa menyatakan dukungan atau penolakan penulis, sehingga bernada netral dan informatif. Sikap negatif atau positif yang muncul adalah sikap pihak-pihak yang dilaporkan, bukan sikap penulis."
+    },
+    {
+      "id_soal": "lbe-19",
+      "nomor": 19,
+      "stimulus": {
+        "instruksi": "Text for questions 17 – 20",
+        "paragraf": [
+          "Text A",
+          "As the Rohingya became increasingly prominent in Malaysia, certain quarters have come to perceive them as a social, economic, and security threat. At the recent 36th ASEAN Summit, Prime Minister Muhyiddin Yassin announced that Malaysia can no longer accept Rohingya refugees from Myanmar. Currently, Malaysia hosts the largest number of Rohingya refugees in ASEAN and the fourth highest number worldwide.",
+          "Increasingly, Malaysians see the registered and nonregistered refugees as competitors for the declining number of jobs. Malaysia houses around 180,000 UNHCR-registered refugees — including about 150,000 Rohingyas. There are at least half a million unregistered refugees in Malaysia. They have minimal legal protection so they engage in the informal sector, where exploitation and low wages are reportedly common. However, since the refugees provide cheap labor for […] have waxed and waned.",
+          "Significantly, in 2014, the Rohingya were the main suspects for brutal communal violence in Malaysia. From 2016, local complaints increased against the Rohingyas for operating businesses without licenses and using government land without permission for their own purposes. The Malays, especially, expressed their disgruntlement that the local government had not accorded this issue much attention.",
+          "As many of the Rohingya refugees have lived in Malaysia for generations, there is also a fear that they would demand rights such as naturalization in the future. In 2019, there were rising security concerns over the Rohingyas’ involvement in militant activities. They were perceived as easy targets for extremist radicalization, even though most of them disavow political violence.",
+          "Text B",
+          "Bangladesh sets an admirable example of solidarity with the Rohingya refugees from Myanmar by hosting more than a million Rohingyas despite its resource constraints. However, there is a perceptible shift from this rather unconditional solidarity to an anti-refugee sentiment.",
+          "Since 2017, more than half a million Rohingya refugees have sought refuge in Cox’s Bazar district of Bangladesh, in a bid to escape, Tatmadaw (the official name of the armed forces of Myanmar) led attacks, joining almost an equal number who had already been stranded there since 1978. Despite severe resource constraints, local communities mobilized resources of various types and volumes to improve the conditions of the refugees, even before the Bangladesh government officially engaged in the humanitarian effort.",
+          "However, within a year, since the last arrival of refugees in 2017, perceptible solidarity and support for the refugees faded away, and resentment against both refugees and humanitarian aid agencies, particularly among the impoverished local population in Cox’s Bazar district, is evident. A strong perception has been developed among the locals that the humanitarian aid agencies and the government of Bangladesh have failed to acknowledge the adverse impact on the impoverished population in many of their policies and programs."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "The word “refugees” as discussed in both texts can be best replaced by …",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Immigrants",
+        "B": "Defectors",
+        "C": "Asylums",
+        "D": "Displaced persons",
+        "E": "Migrants"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. Displaced persons\nRefugees adalah orang yang terpaksa meninggalkan tempat asalnya karena konflik atau penindasan, sehingga padanan terdekatnya adalah displaced persons. Immigrants dan migrants berpindah secara sukarela, defectors adalah orang yang membelot, dan asylums berarti tempat suaka, bukan orang."
+    },
+    {
+      "id_soal": "lbe-20",
+      "nomor": 20,
+      "stimulus": {
+        "instruksi": "Text for questions 17 – 20",
+        "paragraf": [
+          "Text A",
+          "As the Rohingya became increasingly prominent in Malaysia, certain quarters have come to perceive them as a social, economic, and security threat. At the recent 36th ASEAN Summit, Prime Minister Muhyiddin Yassin announced that Malaysia can no longer accept Rohingya refugees from Myanmar. Currently, Malaysia hosts the largest number of Rohingya refugees in ASEAN and the fourth highest number worldwide.",
+          "Increasingly, Malaysians see the registered and nonregistered refugees as competitors for the declining number of jobs. Malaysia houses around 180,000 UNHCR-registered refugees — including about 150,000 Rohingyas. There are at least half a million unregistered refugees in Malaysia. They have minimal legal protection so they engage in the informal sector, where exploitation and low wages are reportedly common. However, since the refugees provide cheap labor for […] have waxed and waned.",
+          "Significantly, in 2014, the Rohingya were the main suspects for brutal communal violence in Malaysia. From 2016, local complaints increased against the Rohingyas for operating businesses without licenses and using government land without permission for their own purposes. The Malays, especially, expressed their disgruntlement that the local government had not accorded this issue much attention.",
+          "As many of the Rohingya refugees have lived in Malaysia for generations, there is also a fear that they would demand rights such as naturalization in the future. In 2019, there were rising security concerns over the Rohingyas’ involvement in militant activities. They were perceived as easy targets for extremist radicalization, even though most of them disavow political violence.",
+          "Text B",
+          "Bangladesh sets an admirable example of solidarity with the Rohingya refugees from Myanmar by hosting more than a million Rohingyas despite its resource constraints. However, there is a perceptible shift from this rather unconditional solidarity to an anti-refugee sentiment.",
+          "Since 2017, more than half a million Rohingya refugees have sought refuge in Cox’s Bazar district of Bangladesh, in a bid to escape, Tatmadaw (the official name of the armed forces of Myanmar) led attacks, joining almost an equal number who had already been stranded there since 1978. Despite severe resource constraints, local communities mobilized resources of various types and volumes to improve the conditions of the refugees, even before the Bangladesh government officially engaged in the humanitarian effort.",
+          "However, within a year, since the last arrival of refugees in 2017, perceptible solidarity and support for the refugees faded away, and resentment against both refugees and humanitarian aid agencies, particularly among the impoverished local population in Cox’s Bazar district, is evident. A strong perception has been developed among the locals that the humanitarian aid agencies and the government of Bangladesh have failed to acknowledge the adverse impact on the impoverished population in many of their policies and programs."
+        ],
+        "tabel": null,
+        "gambar": null
+      },
+      "pertanyaan": "Based on the information provided in both texts, what conclusion can be drawn about the attitudes of the local populations towards Rohingya refugees in Malaysia and Bangladesh?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "The local populations in both Malaysia and Bangladesh overwhelmingly support and empathize with the Rohingya refugees.",
+        "B": "There is a shift from initial solidarity to increasing anti-refugee sentiment among the local population in both Malaysia and Bangladesh.",
+        "C": "The local populations in Malaysia express concerns about economic challenges, while those in Bangladesh remain supportive of the Rohingya refugees.",
+        "D": "Anti-refugee sentiment is prevalent in Malaysia, while Bangladesh continues to maintain unconditional solidarity with Rohingya refugees.",
+        "E": "Both Malaysia and Bangladesh show consistent positive sentiments and support for Rohingya refugees"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. There is a shift from initial solidarity to increasing anti-refugee sentiment among the local population in both Malaysia and Bangladesh.\nText A menunjukkan sikap warga Malaysia yang makin negatif karena persaingan kerja dan isu keamanan, sedangkan Text B menunjukkan solidaritas warga Bangladesh yang memudar dan berganti resentimen. Jadi kesimpulannya ada pergeseran dari solidaritas awal menuju sentimen anti-pengungsi di kedua negara."
+    }
+  ]
+}

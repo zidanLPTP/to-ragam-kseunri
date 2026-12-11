@@ -1,0 +1,74 @@
+{
+  "id_paket": "to-1",
+  "judul": "Try Out UTBK-SNBT 1 — PKSE UNRI",
+  "deskripsi": "Simulasi UTBK-SNBT 170 Soal (7 Subtes) dengan sistem penilaian skala UTBK 200-1000 dan pembahasan lengkap ala Sainsin.",
+  "kode_akses": "to-ragam",
+  "total_soal": 170,
+  "total_durasi_menit": 201,
+  "fitur_pembahasan_aktif": true,
+  "daftar_subtes": [
+    {
+      "urutan": 1,
+      "kode": "PU",
+      "nama": "Penalaran Umum",
+      "jumlah_soal": 30,
+      "durasi_menit": 30,
+      "file_privat": "subtes-1-pu-lengkap.json",
+      "file_publik": "subtes-1-pu-publik.json"
+    },
+    {
+      "urutan": 2,
+      "kode": "PPU",
+      "nama": "Pengetahuan dan Pemahaman Umum",
+      "jumlah_soal": 20,
+      "durasi_menit": 20,
+      "file_privat": "subtes-2-ppu-lengkap.json",
+      "file_publik": "subtes-2-ppu-publik.json"
+    },
+    {
+      "urutan": 3,
+      "kode": "PBM",
+      "nama": "Pemahaman Bacaan dan Menulis",
+      "jumlah_soal": 30,
+      "durasi_menit": 25,
+      "file_privat": "subtes-3-pbm-lengkap.json",
+      "file_publik": "subtes-3-pbm-publik.json"
+    },
+    {
+      "urutan": 4,
+      "kode": "PK",
+      "nama": "Pengetahuan Kuantitatif",
+      "jumlah_soal": 20,
+      "durasi_menit": 20,
+      "file_privat": "subtes-4-pk-lengkap.json",
+      "file_publik": "subtes-4-pk-publik.json"
+    },
+    {
+      "urutan": 5,
+      "kode": "LBI",
+      "nama": "Literasi dalam Bahasa Indonesia",
+      "jumlah_soal": 30,
+      "durasi_menit": 43,
+      "file_privat": "subtes-5-lbi-lengkap.json",
+      "file_publik": "subtes-5-lbi-publik.json"
+    },
+    {
+      "urutan": 6,
+      "kode": "LBE",
+      "nama": "Literasi dalam Bahasa Inggris",
+      "jumlah_soal": 20,
+      "durasi_menit": 20,
+      "file_privat": "subtes-6-lbe-lengkap.json",
+      "file_publik": "subtes-6-lbe-publik.json"
+    },
+    {
+      "urutan": 7,
+      "kode": "PM",
+      "nama": "Penalaran Matematika",
+      "jumlah_soal": 20,
+      "durasi_menit": 43,
+      "file_privat": "subtes-7-pm-lengkap.json",
+      "file_publik": "subtes-7-pm-publik.json"
+    }
+  ]
+}

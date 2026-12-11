@@ -1,0 +1,327 @@
+{
+  "urutan": 4,
+  "kode": "PK",
+  "nama": "Pengetahuan Kuantitatif",
+  "jumlah_soal": 20,
+  "durasi_menit": 20,
+  "petunjuk": "Petunjuk: Pilihlah satu jawaban yang paling tepat pada setiap soal.",
+  "daftar_soal": [
+    {
+      "id_soal": "pk-01",
+      "nomor": 1,
+      "stimulus": null,
+      "pertanyaan": "Suatu bilangan bulat positif jika dibagi 5 bersisa 2 dan jika dibagi 7 bersisa 3. Bilangan terkecil yang memenuhi kedua kondisi tersebut adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "12",
+        "B": "17",
+        "C": "22",
+        "D": "27",
+        "E": "32"
+      }
+    },
+    {
+      "id_soal": "pk-02",
+      "nomor": 2,
+      "stimulus": null,
+      "pertanyaan": "Dalam suatu kelas terdapat 40 siswa. Sebanyak 23 siswa menyukai Matematika, 19 siswa menyukai Bahasa Inggris, dan 8 siswa menyukai keduanya. Banyak siswa yang hanya menyukai salah satu dari kedua mata pelajaran tersebut adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "24",
+        "B": "25",
+        "C": "26",
+        "D": "27",
+        "E": "28"
+      }
+    },
+    {
+      "id_soal": "pk-03",
+      "nomor": 3,
+      "stimulus": null,
+      "pertanyaan": "Jika x1 dan x2 merupakan akar-akar persamaan kuadrat x2 − 7x + 12 = 0, maka nilai x12 + x22 adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "13",
+        "B": "17",
+        "C": "21",
+        "D": "25",
+        "E": "29"
+      }
+    },
+    {
+      "id_soal": "pk-04",
+      "nomor": 4,
+      "stimulus": null,
+      "pertanyaan": "Himpunan penyelesaian pertidaksamaan x2 − 5x + 6 ≤ 0 adalah interval bilangan real yang memenuhi ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "x < 2 atau x > 3",
+        "B": "2 < x < 3",
+        "C": "x ≤ 2 atau x ≥ 3",
+        "D": "2 ≤ x ≤ 3",
+        "E": "x ≥ 3"
+      }
+    },
+    {
+      "id_soal": "pk-05",
+      "nomor": 5,
+      "stimulus": null,
+      "pertanyaan": "Diketahui fungsi f(x) = 2x + 3 dan (f ∘ g)(x) = 4x2 − 2x + 7. Nilai g(2) adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "4",
+        "B": "6",
+        "C": "8",
+        "D": "10",
+        "E": "12"
+      }
+    },
+    {
+      "id_soal": "pk-06",
+      "nomor": 6,
+      "stimulus": null,
+      "pertanyaan": "Diketahui fungsi f(x) = √(2x − 4). Domain atau daerah asal fungsi tersebut adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "x ≤ 2",
+        "B": "x < 2",
+        "C": "x ≥ 2",
+        "D": "x > 2",
+        "E": "Semua bilangan real"
+      }
+    },
+    {
+      "id_soal": "pk-07",
+      "nomor": 7,
+      "stimulus": null,
+      "pertanyaan": "Enam orang pekerja dapat menyelesaikan suatu pekerjaan dalam waktu 12 hari. Jika kemampuan setiap pekerja sama dan pekerjaan tersebut harus diselesaikan dalam 9 hari, banyak pekerja tambahan yang diperlukan adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "1 orang",
+        "B": "2 orang",
+        "C": "3 orang",
+        "D": "4 orang",
+        "E": "5 orang"
+      }
+    },
+    {
+      "id_soal": "pk-08",
+      "nomor": 8,
+      "stimulus": null,
+      "pertanyaan": "Diketahui 2x+1 = 8x−1. Nilai x yang memenuhi persamaan tersebut adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      }
+    },
+    {
+      "id_soal": "pk-09",
+      "nomor": 9,
+      "stimulus": null,
+      "pertanyaan": "Perhatikan barisan bilangan berikut: 2, 6, 12, 20, 30, … Bilangan berikutnya dalam barisan tersebut adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "36",
+        "B": "38",
+        "C": "40",
+        "D": "42",
+        "E": "44"
+      }
+    },
+    {
+      "id_soal": "pk-10",
+      "nomor": 10,
+      "stimulus": null,
+      "pertanyaan": "Diketahui x + y = 10 dan xy = 21. Nilai dari x2 + y2 adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "42",
+        "B": "48",
+        "C": "52",
+        "D": "56",
+        "E": "58"
+      }
+    },
+    {
+      "id_soal": "pk-11",
+      "nomor": 11,
+      "stimulus": null,
+      "pertanyaan": "Rata-rata dari lima bilangan 4, 6, 7, x, dan 10 adalah 7. Nilai x adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "6",
+        "B": "7",
+        "C": "8",
+        "D": "9",
+        "E": "10"
+      }
+    },
+    {
+      "id_soal": "pk-12",
+      "nomor": 12,
+      "stimulus": null,
+      "pertanyaan": "Sebuah kotak berisi 3 bola merah, 2 bola biru, dan 5 bola hijau. Dua bola diambil secara acak berturut-turut tanpa pengembalian. Peluang terambilnya dua bola dengan warna yang sama adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "2/5",
+        "B": "1/2",
+        "C": "3/5",
+        "D": "7/10",
+        "E": "4/5"
+      }
+    },
+    {
+      "id_soal": "pk-13",
+      "nomor": 13,
+      "stimulus": null,
+      "pertanyaan": "Sebuah persegi panjang memiliki keliling 34 cm. Jika panjangnya 3 cm lebih besar daripada lebarnya, luas persegi panjang tersebut adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "60 cm²",
+        "B": "64 cm²",
+        "C": "66 cm²",
+        "D": "70 cm²",
+        "E": "72 cm²"
+      }
+    },
+    {
+      "id_soal": "pk-14",
+      "nomor": 14,
+      "stimulus": null,
+      "pertanyaan": "Sebuah segitiga siku-siku memiliki panjang kedua sisi tegaknya masing-masing 6 cm dan 8 cm. Luas segitiga tersebut adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "18 cm²",
+        "B": "20 cm²",
+        "C": "22 cm²",
+        "D": "24 cm²",
+        "E": "26 cm²"
+      }
+    },
+    {
+      "id_soal": "pk-15",
+      "nomor": 15,
+      "stimulus": null,
+      "pertanyaan": "Sebuah tabung memiliki jari-jari alas 7 cm dan tinggi 10 cm. Jika π = 22/7, volume tabung tersebut adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "1.320 cm³",
+        "B": "1.430 cm³",
+        "C": "1.540 cm³",
+        "D": "1.650 cm³",
+        "E": "1.760 cm³"
+      }
+    },
+    {
+      "id_soal": "pk-16",
+      "nomor": 16,
+      "stimulus": null,
+      "pertanyaan": "Pada suatu barisan aritmetika, suku ke-2 adalah 7 dan suku ke-5 adalah 16. Suku ke-10 barisan tersebut adalah ........",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "28",
+        "B": "31",
+        "C": "34",
+        "D": "37",
+        "E": "40"
+      }
+    },
+    {
+      "id_soal": "pk-17",
+      "nomor": 17,
+      "stimulus": null,
+      "pertanyaan": "Nilai dari 2log 16 + 3log 27 adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6",
+        "E": "7"
+      }
+    },
+    {
+      "id_soal": "pk-18",
+      "nomor": 18,
+      "stimulus": null,
+      "pertanyaan": "Sebuah larutan sebanyak 20 liter mengandung gula sebesar 30%. Agar konsentrasi gula dalam larutan menjadi 20%, banyak air yang harus ditambahkan adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "5 liter",
+        "B": "8 liter",
+        "C": "10 liter",
+        "D": "12 liter",
+        "E": "15 liter"
+      }
+    },
+    {
+      "id_soal": "pk-19",
+      "nomor": 19,
+      "stimulus": null,
+      "pertanyaan": "Sebuah toko mencatat pendapatan selama tiga bulan berturut-turut sebagai berikut.\nPersentase kenaikan pendapatan dari Januari hingga Maret adalah ....",
+      "tabel_soal": [
+        [
+          "Bulan",
+          "Pendapatan"
+        ],
+        [
+          "Januari",
+          "Rp80 juta"
+        ],
+        [
+          "Februari",
+          "Rp100 juta"
+        ],
+        [
+          "Maret",
+          "Rp120 juta"
+        ]
+      ],
+      "gambar_soal": null,
+      "opsi": {
+        "A": "25%",
+        "B": "40%",
+        "C": "45%",
+        "D": "50%",
+        "E": "60%"
+      }
+    },
+    {
+      "id_soal": "pk-20",
+      "nomor": 20,
+      "stimulus": null,
+      "pertanyaan": "Diketahui x + y = 8 dan x − y = 2. Nilai xy adalah ....",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "12",
+        "B": "15",
+        "C": "16",
+        "D": "18",
+        "E": "20"
+      }
+    }
+  ]
+}

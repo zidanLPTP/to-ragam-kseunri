@@ -1,0 +1,370 @@
+{
+  "urutan": 7,
+  "kode": "PM",
+  "nama": "Penalaran Matematika",
+  "jumlah_soal": 20,
+  "durasi_menit": 43,
+  "petunjuk": "Petunjuk: Bacalah setiap soal dengan cermat, pilih informasi yang relevan, susun model matematikanya, lalu pilih satu jawaban yang paling tepat.",
+  "daftar_soal": [
+    {
+      "id_soal": "pm-01",
+      "nomor": 1,
+      "stimulus": null,
+      "pertanyaan": "Dua layanan pengingat mengirim notifikasi setiap 17 menit dan 23 menit. Jika keduanya berbunyi bersama pada pukul 08.00, berapa menit lagi keduanya akan berbunyi bersama?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "469",
+        "B": "313",
+        "C": "430",
+        "D": "352",
+        "E": "391"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "E",
+      "pembahasan": "Jawaban: E. 391\nMateri: Bilangan\nPeristiwa berulang bersamaan setiap KPK(17, 23).\n17 dan 23 sama-sama bilangan prima, sehingga keduanya tidak memiliki faktor persekutuan selain 1.\nKPK = 17 × 23 = 391.\nJadi, keduanya berbunyi bersama lagi 391 menit kemudian (E)."
+    },
+    {
+      "id_soal": "pm-02",
+      "nomor": 2,
+      "stimulus": null,
+      "pertanyaan": "Sebuah panitia membeli 5 paket perlengkapan dengan harga Rp18.000 per paket. Toko memberi potongan 15%. Berapa total yang harus dibayar panitia?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "76.500",
+        "B": "68.850",
+        "C": "91.800",
+        "D": "84.150",
+        "E": "61.200"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "A",
+      "pembahasan": "Jawaban: A. 76.500\nMateri: Bilangan\nTotal sebelum diskon = 5 × Rp18.000 = Rp90.000.\nPotongan = 15% × Rp90.000 = Rp13.500.\nPembayaran = Rp90.000 − Rp13.500 = Rp76.500.\nJadi, jawaban yang benar adalah 76.500 (A)."
+    },
+    {
+      "id_soal": "pm-03",
+      "nomor": 3,
+      "stimulus": null,
+      "pertanyaan": "Koperasi menjual air mineral dengan harga tetap Rp7.500 per dus. Sekolah membeli 36 dus untuk kegiatan pertama. Jika kegiatan berikutnya memerlukan 48 dus, berapa biaya pembeliannya?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "396.000",
+        "B": "324.000",
+        "C": "432.000",
+        "D": "360.000",
+        "E": "288.000"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. 360.000\nMateri: Perbandingan Senilai\nKarena harga per dus tetap, biaya berbanding senilai dengan jumlah dus.\nInformasi 36 dus pada kegiatan pertama tidak diperlukan, karena yang ditanyakan adalah biaya kegiatan berikutnya.\nBiaya = 48 × Rp7.500 = Rp360.000.\nJadi, jawaban yang benar adalah 360.000 (D)."
+    },
+    {
+      "id_soal": "pm-04",
+      "nomor": 4,
+      "stimulus": null,
+      "pertanyaan": "Sebuah kendaraan menghabiskan 4 liter bahan bakar untuk setiap 20 km. Jika kendaraan menempuh 220 km dengan kondisi sama, berapa liter bahan bakar yang diperlukan?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "46 liter",
+        "B": "43 liter",
+        "C": "44 liter",
+        "D": "45 liter",
+        "E": "42 liter"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. 44 liter\nMateri: Perbandingan Senilai\nKonsumsi per km = 4/20 liter.\nUntuk 220 km: 220 × 4/20 = 44 liter.\nJadi, jawaban yang benar adalah 44 liter (C)."
+    },
+    {
+      "id_soal": "pm-05",
+      "nomor": 5,
+      "stimulus": null,
+      "pertanyaan": "6 mesin identik menghasilkan 1650 unit dalam 11 jam. Jika jumlah mesin tetap dan produksi berlangsung 14 jam, berapa unit yang dihasilkan oleh setiap mesin?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "398 unit",
+        "B": "350 unit",
+        "C": "375 unit",
+        "D": "352 unit",
+        "E": "327 unit"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. 350 unit\nMateri: Perbandingan Tidak Senilai\nLaju satu mesin = 1650/(6 × 11) = 25 unit per jam.\nDalam 14 jam, satu mesin menghasilkan 25 × 14 = 350 unit.\nJadi, jawaban yang benar adalah 350 unit (B)."
+    },
+    {
+      "id_soal": "pm-06",
+      "nomor": 6,
+      "stimulus": null,
+      "pertanyaan": "Sebanyak 14 pekerja dapat menyelesaikan renovasi dalam 32 hari. Jika jumlah pekerja menjadi 28 orang dan produktivitas tiap pekerja sama, berapa hari yang diperlukan?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "18 hari",
+        "B": "17 hari",
+        "C": "16 hari",
+        "D": "14 hari",
+        "E": "15 hari"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. 16 hari\nMateri: Perbandingan Tidak Senilai\nBeban kerja tetap = 14 × 32 = 448 orang-hari.\nWaktu baru = 448/28 = 16 hari.\nJumlah pekerja dan waktu berbanding terbalik.\nJadi, jawaban yang benar adalah 16 hari (C)."
+    },
+    {
+      "id_soal": "pm-07",
+      "nomor": 7,
+      "stimulus": null,
+      "pertanyaan": "Luas taman persegi panjang dinyatakan oleh (x + 4)(x + 4). Jika x = 11, berapa luas taman dalam satuan luas?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "225 satuan luas",
+        "B": "227 satuan luas",
+        "C": "224 satuan luas",
+        "D": "223 satuan luas",
+        "E": "226 satuan luas"
+      },
+      "bobot_kesulitan": 1.0,
+      "kunci_jawaban": "A",
+      "pembahasan": "Jawaban: A. 225 satuan luas\nMateri: Dasar-Dasar Aljabar\nSubstitusi x = 11 ke dalam (x + 4)(x + 4).\n(11 + 4)(11 + 4) = 15 × 15 = 225.\nJadi, jawaban yang benar adalah 225 satuan luas (A)."
+    },
+    {
+      "id_soal": "pm-08",
+      "nomor": 8,
+      "stimulus": null,
+      "pertanyaan": "Koperasi memberi bunga tunggal 8% per tahun untuk simpanan Rp1.400.000 selama 10 bulan. Berapa bunga yang diperoleh?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "84.000",
+        "B": "93.333",
+        "C": "111.999",
+        "D": "74.667",
+        "E": "102.666"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. 93.333\nMateri: Aritmetika Sosial\nBunga tunggal = modal × suku bunga × waktu.\nWaktu 10 bulan = 10/12 tahun.\nBunga = Rp1.400.000 × 8/100 × 10/12 = Rp93.333 (dibulatkan).\nJadi, jawaban yang benar adalah 93.333 (B)."
+    },
+    {
+      "id_soal": "pm-09",
+      "nomor": 9,
+      "stimulus": null,
+      "pertanyaan": "Pedagang membeli sebuah alat seharga Rp170.000 lalu menjualnya Rp210.000. Berapa persentase keuntungan terhadap harga beli?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "22,53%",
+        "B": "24,53%",
+        "C": "25,53%",
+        "D": "21,53%",
+        "E": "23,53%"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "E",
+      "pembahasan": "Jawaban: E. 23,53%\nMateri: Aritmetika Sosial\nUntung = Rp210.000 − Rp170.000 = Rp40.000.\nPersentase untung = (Rp40.000/Rp170.000) × 100% = 23,53%.\nPersentase dihitung terhadap harga beli, bukan harga jual.\nJadi, jawaban yang benar adalah 23,53% (E)."
+    },
+    {
+      "id_soal": "pm-10",
+      "nomor": 10,
+      "stimulus": null,
+      "pertanyaan": "Jumlah usia kakak dan adik adalah 33 tahun. Kakak 5 tahun lebih tua daripada adik. Berapa usia adik?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "15 tahun",
+        "B": "17 tahun",
+        "C": "13 tahun",
+        "D": "14 tahun",
+        "E": "16 tahun"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. 14 tahun\nMateri: Persamaan Linear\nMisalkan usia adik x tahun, maka usia kakak x + 5.\nPersamaan: x + (x + 5) = 33, sehingga 2x = 28 dan x = 14.\nJadi, usia adik adalah 14 tahun (D)."
+    },
+    {
+      "id_soal": "pm-11",
+      "nomor": 11,
+      "stimulus": null,
+      "pertanyaan": "Biaya paket kegiatan memenuhi persamaan 4(x − 2) = 44. Berapa nilai x yang memenuhi?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "14",
+        "B": "15",
+        "C": "16",
+        "D": "12",
+        "E": "13"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "E",
+      "pembahasan": "Jawaban: E. 13\nMateri: Persamaan Linear\nBagi kedua ruas dengan 4: x − 2 = 44/4 = 11.\nTambahkan 2 pada kedua ruas: x = 11 + 2 = 13.\nJadi, jawaban yang benar adalah 13 (E)."
+    },
+    {
+      "id_soal": "pm-12",
+      "nomor": 12,
+      "stimulus": null,
+      "pertanyaan": "Dua jenis tiket memiliki harga 3 dan 5 ribu rupiah. Terjual 11 tiket dengan total penerimaan 39 ribu rupiah. Berapa banyak tiket jenis pertama?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "9 tiket",
+        "B": "8 tiket",
+        "C": "10 tiket",
+        "D": "11 tiket",
+        "E": "7 tiket"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. 8 tiket\nMateri: Sistem Persamaan Linear\nMisalkan x tiket jenis pertama dan y tiket jenis kedua: x + y = 11 dan 3x + 5y = 39.\nSubstitusi y = 11 − x: 3x + 5(11 − x) = 39.\n3x + 55 − 5x = 39, sehingga −2x = −16 dan x = 8 (y = 3).\nJadi, banyak tiket jenis pertama adalah 8 tiket (B)."
+    },
+    {
+      "id_soal": "pm-13",
+      "nomor": 13,
+      "stimulus": null,
+      "pertanyaan": "Jumlah dua bilangan adalah 16. Tiga kali bilangan pertama ditambah dua kali bilangan kedua adalah 43. Berapa bilangan pertama?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "14",
+        "B": "12",
+        "C": "10",
+        "D": "13",
+        "E": "11"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "E",
+      "pembahasan": "Jawaban: E. 11\nMateri: Sistem Persamaan Linear\nMisalkan bilangan pertama x dan bilangan kedua y: x + y = 16 dan 3x + 2y = 43.\nSubstitusi y = 16 − x: 3x + 2(16 − x) = 43.\n3x + 32 − 2x = 43, sehingga x = 11 (y = 5).\nJadi, bilangan pertama adalah 11 (E)."
+    },
+    {
+      "id_soal": "pm-14",
+      "nomor": 14,
+      "stimulus": null,
+      "pertanyaan": "Panitia memiliki anggaran Rp100.000 untuk membeli paket perlengkapan seharga Rp7.000 per paket. Berapa jumlah maksimum paket utuh yang dapat dibeli?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "17 paket",
+        "B": "14 paket",
+        "C": "13 paket",
+        "D": "16 paket",
+        "E": "12 paket"
+      },
+      "bobot_kesulitan": 1.25,
+      "kunci_jawaban": "B",
+      "pembahasan": "Jawaban: B. 14 paket\nMateri: Pertidaksamaan Linear\nJumlah paket x memenuhi 7.000x ≤ 100.000.\nMaka x ≤ 100.000/7.000 ≈ 14,29.\nKarena paket harus utuh, jumlah maksimum adalah 14 paket (hasil tidak boleh dibulatkan ke atas).\nJadi, jawaban yang benar adalah 14 paket (B)."
+    },
+    {
+      "id_soal": "pm-15",
+      "nomor": 15,
+      "stimulus": null,
+      "pertanyaan": "Skor akhir peserta memenuhi 4x + 2 > 41. Berapa nilai x terkecil jika x bilangan bulat?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "13",
+        "B": "9",
+        "C": "8",
+        "D": "12",
+        "E": "10"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "E",
+      "pembahasan": "Jawaban: E. 10\nMateri: Pertidaksamaan Linear\nKurangi kedua ruas dengan 2: 4x > 39.\nBagi 4: x > 9,75.\nTanda \">\" berarti x = 9,75 tidak termasuk; bilangan bulat terkecil yang memenuhi adalah 10.\nJadi, jawaban yang benar adalah 10 (E)."
+    },
+    {
+      "id_soal": "pm-16",
+      "nomor": 16,
+      "stimulus": null,
+      "pertanyaan": "Usaha memproduksi produk X (x unit) dan Y (y unit). Kendala bahan dan waktu adalah x + y ≤ 42, 2x + y ≤ 54, x, y ≥ 0. Keuntungan (ribu rupiah) adalah 3x + 2y. Berapa keuntungan maksimum?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "96 ribu rupiah",
+        "B": "94 ribu rupiah",
+        "C": "100 ribu rupiah",
+        "D": "98 ribu rupiah",
+        "E": "92 ribu rupiah"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "A",
+      "pembahasan": "Jawaban: A. 96 ribu rupiah\nMateri: Sistem Pertidaksamaan Linear\nTitik pojok daerah layak: (0, 0), (27, 0), (12, 30), dan (0, 42).\n(12, 30) diperoleh dari perpotongan x + y = 42 dan 2x + y = 54.\nNilai 3x + 2y berturut-turut: 0, 81, 96, dan 84.\nNilai terbesar 96 dicapai di titik (12, 30).\nJadi, keuntungan maksimum adalah 96 ribu rupiah (A)."
+    },
+    {
+      "id_soal": "pm-17",
+      "nomor": 17,
+      "stimulus": null,
+      "pertanyaan": "Usaha memproduksi produk X (x unit) dan Y (y unit). Kendala bahan dan waktu adalah x + y ≤ 40, 2x + y ≤ 52, x, y ≥ 0. Keuntungan (ribu rupiah) adalah 3x + 2y. Berapa keuntungan maksimum?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "96 ribu rupiah",
+        "B": "90 ribu rupiah",
+        "C": "94 ribu rupiah",
+        "D": "88 ribu rupiah",
+        "E": "92 ribu rupiah"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "E",
+      "pembahasan": "Jawaban: E. 92 ribu rupiah\nMateri: Sistem Pertidaksamaan Linear\nTitik pojok daerah layak: (0, 0), (26, 0), (12, 28), dan (0, 40).\n(12, 28) diperoleh dari perpotongan x + y = 40 dan 2x + y = 52.\nNilai 3x + 2y berturut-turut: 0, 78, 92, dan 80.\nNilai terbesar 92 dicapai di titik (12, 28).\nJadi, keuntungan maksimum adalah 92 ribu rupiah (E)."
+    },
+    {
+      "id_soal": "pm-18",
+      "nomor": 18,
+      "stimulus": null,
+      "pertanyaan": "Sudut pusat sebuah wahana adalah 105°. Berapa besar sudut tersebut dalam radian dalam bentuk paling sederhana?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "7/12 π rad",
+        "B": "1/2 π rad",
+        "C": "2/3 π rad",
+        "D": "5/12 π rad",
+        "E": "3/4 π rad"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "A",
+      "pembahasan": "Jawaban: A. 7/12 π rad\nMateri: Konsep Trigonometri\nRadian = derajat × π/180°.\n105° × π/180° = 105π/180 = 7π/12 (dibagi 15).\nJadi, jawaban yang benar adalah 7/12 π rad (A)."
+    },
+    {
+      "id_soal": "pm-19",
+      "nomor": 19,
+      "stimulus": null,
+      "pertanyaan": "Panitia olimpiade sains sekolah menyelenggarakan tes seleksi yang diikuti 40 peserta. Rata-rata nilai seluruh peserta adalah 62. Rata-rata nilai 24 peserta putri adalah 64, sedangkan sisanya adalah peserta putra. Selisih rata-rata nilai peserta putri dan rata-rata nilai peserta putra adalah ….",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6",
+        "E": "7"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "C",
+      "pembahasan": "Jawaban: C. 5\nMateri: Data dan Ketidakpastian\nJumlah nilai seluruh peserta = 40 × 62 = 2.480.\nJumlah nilai peserta putri = 24 × 64 = 1.536.\nBanyak peserta putra = 40 − 24 = 16 orang, dengan jumlah nilai = 2.480 − 1.536 = 944.\nRata-rata putra = 944/16 = 59.\nSelisih = 64 − 59 = 5. Jadi, jawaban yang benar adalah 5 (C)."
+    },
+    {
+      "id_soal": "pm-20",
+      "nomor": 20,
+      "stimulus": null,
+      "pertanyaan": "Sebuah kolam berbentuk persegi panjang berukuran 8 m × 5 m. Dasar kolam akan dipasangi ubin. Jika satu ubin menutup luas 0,25 m², berapa ubin minimum yang dibutuhkan?",
+      "tabel_soal": null,
+      "gambar_soal": null,
+      "opsi": {
+        "A": "40",
+        "B": "80",
+        "C": "100",
+        "D": "160",
+        "E": "200"
+      },
+      "bobot_kesulitan": 1.5,
+      "kunci_jawaban": "D",
+      "pembahasan": "Jawaban: D. 160\nMateri: Pengukuran dan Geometri Dasar\nLuas kolam = 8 × 5 = 40 m².\nBanyak ubin = 40 ÷ 0,25 = 160 ubin.\nJadi, jawaban yang benar adalah 160 ubin (D)."
+    }
+  ]
+}
