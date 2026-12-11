@@ -3,6 +3,10 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { ArrowLeft, BookOpen, CheckCircle2, XCircle } from "lucide-react";
+import {
+  RenderStimulus,
+  type TipeStimulus,
+} from "@/components/ujian/RenderStimulus";
 import type { DataSubtesLengkap } from "@/lib/pemuat-soal-privat";
 import type {
   KodeSubtes,
@@ -309,17 +313,10 @@ export function DaftarPembahasanSubtes({
               </span>
             </div>
 
-            {itemTerpilih.soal.stimulus && (
-              <div
-                className="teks-wacana-utbk mb-5 whitespace-pre-line rounded-xl border p-4"
-                style={{
-                  backgroundColor: "var(--warna-latar-utama)",
-                  borderColor: "var(--warna-garis-batas)",
-                }}
-              >
-                {itemTerpilih.soal.stimulus}
-              </div>
-            )}
+            <RenderStimulus
+              stimulus={itemTerpilih.soal.stimulus as TipeStimulus}
+              nomorSoal={itemTerpilih.soal.nomor}
+            />
 
             {itemTerpilih.soal.gambar_soal && (
               <div className="mb-5 overflow-hidden rounded-xl border p-2" style={{ borderColor: "var(--warna-garis-batas)" }}>

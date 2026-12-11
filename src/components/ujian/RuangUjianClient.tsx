@@ -19,6 +19,7 @@ import type {
 import { LayarIstirahatSubtes } from "./LayarIstirahatSubtes";
 import { LayarPilihSubtes } from "./LayarPilihSubtes";
 import { ModalPeringatanTab } from "./ModalPeringatanTab";
+import { RenderStimulus, type TipeStimulus } from "./RenderStimulus";
 
 interface RuangUjianClientProps {
   sesiId: string;
@@ -613,17 +614,10 @@ export function RuangUjianClient({ sesiId }: RuangUjianClientProps) {
                 </button>
               </div>
 
-              {soalAktif.stimulus && (
-                <div
-                  className="teks-wacana-utbk mb-5 whitespace-pre-line rounded-xl border p-4"
-                  style={{
-                    backgroundColor: "var(--warna-latar-utama)",
-                    borderColor: "var(--warna-garis-batas)",
-                  }}
-                >
-                  {soalAktif.stimulus}
-                </div>
-              )}
+              <RenderStimulus
+                stimulus={soalAktif.stimulus as TipeStimulus}
+                nomorSoal={soalAktif.nomor}
+              />
 
               {soalAktif.gambar_soal && (
                 <div className="mb-5 overflow-hidden rounded-xl border p-2" style={{ borderColor: "var(--warna-garis-batas)" }}>
