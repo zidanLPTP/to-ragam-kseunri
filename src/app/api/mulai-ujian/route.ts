@@ -129,15 +129,24 @@ export async function POST(request: Request) {
       pesertaId = pesertaBaru.id;
     }
 
-    // Buat sesi ujian baru
+    // Buat sesi ujian baru (awal: peserta memilih subtes)
     const { data: sesiBaru, error: errorBuatSesi } = await supabase
       .from("sesi_ujian")
       .insert({
         peserta_id: pesertaId,
         paket_id: paketId,
         subtes_aktif: 1,
-        status_ujian: "berlangsung",
-        waktu_mulai_subtes: new Date().toISOString(),
+        status_subtes: {
+          "1": "belum",
+          "2": "belum",
+          "3": "belum",
+          "4": "belum",
+          "5": "belum",
+          "6": "belum",
+          "7": "belum",
+        },
+        status_ujian: "memilih_subtes",
+        waktu_mulai_subtes: null,
       })
       .select("id, subtes_aktif, paket_id")
       .single();

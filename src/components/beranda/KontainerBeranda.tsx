@@ -10,7 +10,6 @@ import {
   GraduationCap,
   Lock,
   ShieldAlert,
-  Sparkles,
 } from "lucide-react";
 import { ModalMulaiTryOut } from "./ModalMulaiTryOut";
 
@@ -102,19 +101,8 @@ export function KontainerBeranda({ manifest }: KontainerBerandaProps) {
         <section className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-16">
           <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-7">
-              <span
-                className="inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-semibold"
-                style={{
-                  backgroundColor: "var(--warna-primer-lembut)",
-                  color: "var(--warna-primer)",
-                }}
-              >
-                <Sparkles className="h-3.5 w-3.5" />
-                Simulasi UTBK-SNBT Resmi PKSE UNRI
-              </span>
-
               <h1
-                className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl lg:leading-[1.15]"
+                className="text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl lg:leading-[1.15]"
                 style={{ color: "var(--warna-teks-utama)" }}
               >
                 Uji Kesiapan UTBK-SNBT dengan Simulasi Nyata &amp; Pembahasan
@@ -164,26 +152,8 @@ export function KontainerBeranda({ manifest }: KontainerBerandaProps) {
                   boxShadow: "var(--bayangan-kartu)",
                 }}
               >
-                <div className="flex items-center justify-between">
-                  <span
-                    className="rounded-lg px-2.5 py-1 text-xs font-bold uppercase"
-                    style={{
-                      backgroundColor: "var(--warna-permukaan-lembut)",
-                      color: "var(--warna-primer)",
-                    }}
-                  >
-                    Paket Simulasi TO 1
-                  </span>
-                  <span
-                    className="text-xs font-medium"
-                    style={{ color: "var(--warna-teks-sekunder)" }}
-                  >
-                    Gratis &bull; Akses Terverifikasi
-                  </span>
-                </div>
-
                 <h2
-                  className="mt-3 text-xl font-bold"
+                  className="text-xl font-bold"
                   style={{ color: "var(--warna-teks-utama)" }}
                 >
                   {manifest.judul}
@@ -382,20 +352,11 @@ export function KontainerBeranda({ manifest }: KontainerBerandaProps) {
                   borderColor: "var(--warna-garis-batas)",
                 }}
               >
-                <span
-                  className="angka-tabular inline-block rounded-lg px-2.5 py-1 text-xs font-bold"
-                  style={{
-                    backgroundColor: "var(--warna-permukaan-lembut)",
-                    color: "var(--warna-primer)",
-                  }}
-                >
-                  Langkah {langkah.nomor}
-                </span>
                 <h3
-                  className="mt-3 text-base font-bold"
+                  className="text-base font-bold"
                   style={{ color: "var(--warna-teks-utama)" }}
                 >
-                  {langkah.judul}
+                  {Number(langkah.nomor)}. {langkah.judul}
                 </h3>
                 <p
                   className="mt-1.5 text-sm leading-relaxed"

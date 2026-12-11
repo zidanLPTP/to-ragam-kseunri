@@ -6,7 +6,12 @@ interface PermintaanSimpanProgres {
   jawaban_peserta?: Record<string, string>;
   ragu_ragu?: Record<string, boolean>;
   jumlah_keluar_tab?: number;
-  aksi?: "simpan" | "selesaikan_subtes" | "mulai_subtes_berikutnya";
+  aksi?:
+    | "simpan"
+    | "selesaikan_subtes"
+    | "mulai_subtes_berikutnya"
+    | "mulai_subtes_tertentu";
+  subtes_tujuan?: number;
 }
 
 export async function POST(request: Request) {
@@ -32,7 +37,10 @@ export async function POST(request: Request) {
         mode_simulasi: true,
         aksi,
         waktu_mulai_subtes:
-          aksi === "mulai_subtes_berikutnya" ? new Date().toISOString() : null,
+          aksi === "mulai_subtes_berikutnya" ||
+          aksi === "mulai_subtes_tertentu"
+            ? new Date().toISOString()
+            : null,
       });
     }
 
@@ -89,6 +97,8 @@ export async function POST(request: Request) {
       );
     }
 
+    let semuaSubtesSelesai = false;
+
     if (aksi === "selesaikan_subtes") {
       if (statusSubtes[String(subtesAktif)] === "selesai") {
         return NextResponse.json(
@@ -101,9 +111,34 @@ export async function POST(request: Request) {
       pembaruan.status_subtes = statusSubtes;
       pembaruan.waktu_mulai_subtes = null;
 
-      if (subtesAktif < 7) {
-        pembaruan.status_ujian = "istirahat";
+      semuaSubtesSelesai = [1, 2, 3, 4, 5, 6, 7].every(
+        (n) => statusSubtes[String(n)] === "selesai"
+      );
+
+      if (!semuaSubtesSelesai) {
+        pembaruan.status_ujian = "memilih_subtes";
       }
+    } else if (aksi === "mulai_subtes_tertentu") {
+      const subtesTujuan = Number(body.subtes_tujuan);
+      if (!subtesTujuan || subtesTujuan < 1 || subtesTujuan > 7) {
+        return NextResponse.json(
+          { pesan: "Nomor subtes tujuan tidak valid." },
+          { status: 400 }
+        );
+      }
+
+      if (statusSubtes[String(subtesTujuan)] === "selesai") {
+        return NextResponse.json(
+          { pesan: "Subtes ini sudah selesai dan terkunci." },
+          { status: 409 }
+        );
+      }
+
+      statusSubtes[String(subtesTujuan)] = "aktif";
+      pembaruan.subtes_aktif = subtesTujuan;
+      pembaruan.status_subtes = statusSubtes;
+      pembaruan.status_ujian = "berlangsung";
+      pembaruan.waktu_mulai_subtes = new Date().toISOString();
     } else if (aksi === "mulai_subtes_berikutnya") {
       const subtesBerikutnya = subtesAktif + 1;
       if (subtesBerikutnya > 7) {
@@ -144,6 +179,7 @@ export async function POST(request: Request) {
       aksi,
       status_ujian: pembaruan.status_ujian ?? sesi.status_ujian,
       subtes_aktif: pembaruan.subtes_aktif ?? subtesAktif,
+      semua_subtes_selesai: semuaSubtesSelesai,
       waktu_mulai_subtes: pembaruan.waktu_mulai_subtes ?? null,
     });
   } catch {

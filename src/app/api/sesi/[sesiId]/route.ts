@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import manifestPaket from "@/data/publik/manifest-to-1-publik.json";
 import { buatKlienSupabaseServer } from "@/lib/supabase-server";
 import {
   ambilInfoSubtes,
@@ -49,13 +50,14 @@ export async function GET(
       return NextResponse.json({
         mode_simulasi: true,
         sesi_id: sesiId,
-        status_ujian: "berlangsung",
+        status_ujian: searchParams.get("status") || "memilih_subtes",
         subtes_aktif: subtesAktif,
         sisa_waktu_detik: sisaWaktuDetik,
-        waktu_mulai_subtes: waktuMulaiParam || new Date().toISOString(),
+        waktu_mulai_subtes: waktuMulaiParam || null,
         jawaban_peserta: {},
         ragu_ragu: {},
         jumlah_keluar_tab: 0,
+        daftar_subtes: manifestPaket.daftar_subtes,
         subtes: dataSubtes,
         info_subtes_berikutnya:
           subtesAktif < 7 ? ambilInfoSubtes(subtesAktif + 1) : null,
@@ -95,7 +97,8 @@ export async function GET(
     }
 
     const sisaWaktuDetik =
-      sesi.status_ujian === "istirahat"
+      sesi.status_ujian === "istirahat" ||
+      sesi.status_ujian === "memilih_subtes"
         ? 0
         : hitungSisaDetik(sesi.waktu_mulai_subtes, dataSubtes.durasi_menit);
 
@@ -110,6 +113,7 @@ export async function GET(
       jawaban_peserta: sesi.jawaban_peserta ?? {},
       ragu_ragu: sesi.ragu_ragu ?? {},
       jumlah_keluar_tab: sesi.jumlah_keluar_tab ?? 0,
+      daftar_subtes: manifestPaket.daftar_subtes,
       subtes: dataSubtes,
       info_subtes_berikutnya:
         sesi.subtes_aktif < 7 ? ambilInfoSubtes(sesi.subtes_aktif + 1) : null,

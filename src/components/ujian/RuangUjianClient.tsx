@@ -17,6 +17,7 @@ import type {
   InfoSubtesRingkas,
 } from "@/lib/pemuat-soal-publik";
 import { LayarIstirahatSubtes } from "./LayarIstirahatSubtes";
+import { LayarPilihSubtes } from "./LayarPilihSubtes";
 import { ModalPeringatanTab } from "./ModalPeringatanTab";
 
 interface RuangUjianClientProps {
@@ -29,11 +30,13 @@ interface DataSesiApi {
   status_ujian: string;
   arahkan_ke_hasil?: boolean;
   subtes_aktif: number;
+  status_subtes?: Record<string, string>;
   sisa_waktu_detik: number;
   waktu_mulai_subtes: string | null;
   jawaban_peserta: Record<string, string>;
   ragu_ragu: Record<string, boolean>;
   jumlah_keluar_tab: number;
+  daftar_subtes?: InfoSubtesRingkas[];
   subtes: DataSubtesPublik;
   info_subtes_berikutnya: InfoSubtesRingkas | null;
 }
@@ -51,8 +54,10 @@ export function RuangUjianClient({ sesiId }: RuangUjianClientProps) {
   const router = useRouter();
   const [sedangMemuat, setSedangMemuat] = useState(true);
   const [pesanError, setPesanError] = useState<string | null>(null);
-  const [statusUjian, setStatusUjian] = useState<string>("berlangsung");
+  const [statusUjian, setStatusUjian] = useState<string>("memilih_subtes");
   const [subtesAktif, setSubtesAktif] = useState<number>(1);
+  const [statusSubtes, setStatusSubtes] = useState<Record<string, string>>({});
+  const [daftarSubtes, setDaftarSubtes] = useState<InfoSubtesRingkas[]>([]);
   const [dataSubtes, setDataSubtes] = useState<DataSubtesPublik | null>(null);
   const [infoBerikutnya, setInfoBerikutnya] =
     useState<InfoSubtesRingkas | null>(null);
@@ -77,13 +82,18 @@ export function RuangUjianClient({ sesiId }: RuangUjianClientProps) {
   const kunciLokal = `progres_ujian_${sesiId}`;
 
   const muatSesi = useCallback(
-    async (subtesSimulasi?: number, waktuMulaiSimulasi?: string) => {
+    async (
+      subtesSimulasi?: number,
+      waktuMulaiSimulasi?: string,
+      statusSimulasi?: string
+    ) => {
       sudahAutoSelesaiRef.current = false;
 
       try {
         const query = new URLSearchParams();
         if (subtesSimulasi) query.set("subtes", String(subtesSimulasi));
         if (waktuMulaiSimulasi) query.set("waktu_mulai", waktuMulaiSimulasi);
+        if (statusSimulasi) query.set("status", statusSimulasi);
 
         const qs = query.toString() ? `?${query.toString()}` : "";
         const respons = await fetch(`/api/sesi/${sesiId}${qs}`, {
@@ -129,6 +139,8 @@ export function RuangUjianClient({ sesiId }: RuangUjianClientProps) {
 
         setStatusUjian(data.status_ujian);
         setSubtesAktif(data.subtes_aktif);
+        if (data.status_subtes) setStatusSubtes(data.status_subtes);
+        if (data.daftar_subtes) setDaftarSubtes(data.daftar_subtes);
         setDataSubtes(data.subtes);
         setInfoBerikutnya(data.info_subtes_berikutnya);
         setSisaDetik(data.sisa_waktu_detik);
@@ -202,6 +214,78 @@ export function RuangUjianClient({ sesiId }: RuangUjianClientProps) {
     [kunciLokal, sesiId]
   );
 
+  const tanganiSelesaikanSemua = useCallback(async () => {
+    let namaPeserta = "Peserta";
+    let asalSma = "-";
+    try {
+      const infoSesi = localStorage.getItem("sesi_tryout_aktif");
+      if (infoSesi) {
+        const parsed = JSON.parse(infoSesi) as {
+          nama_lengkap?: string;
+          asal_sma?: string;
+        };
+        namaPeserta = parsed.nama_lengkap || namaPeserta;
+        asalSma = parsed.asal_sma || asalSma;
+      }
+    } catch {
+      // Abaikan error localStorage
+    }
+
+    const respSelesai = await fetch("/api/selesaikan-ujian", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        sesi_id: sesiId,
+        jawaban_peserta_lokal: jawabanPeserta,
+        nama_lengkap: namaPeserta,
+        asal_sma: asalSma,
+        jumlah_keluar_tab: jumlahKeluarTab,
+      }),
+    });
+
+    if (respSelesai.ok) {
+      const dataHasil = await respSelesai.json();
+      try {
+        localStorage.setItem(
+          `hasil_ujian_${sesiId}`,
+          JSON.stringify({
+            ...dataHasil,
+            nama_lengkap: namaPeserta,
+            asal_sma: asalSma,
+          })
+        );
+      } catch {
+        // Abaikan error localStorage
+      }
+    }
+
+    router.push(`/hasil/${sesiId}`);
+  }, [jawabanPeserta, jumlahKeluarTab, router, sesiId]);
+
+  const tanganiPilihSubtes = useCallback(
+    async (urutan: number) => {
+      if (sedangTransisi) return;
+      setSedangTransisi(true);
+      try {
+        const respons = await fetch("/api/simpan-progres", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            sesi_id: sesiId,
+            aksi: "mulai_subtes_tertentu",
+            subtes_tujuan: urutan,
+          }),
+        });
+        const data = await respons.json();
+        setSedangMemuat(true);
+        await muatSesi(urutan, data.waktu_mulai_subtes, "berlangsung");
+      } finally {
+        setSedangTransisi(false);
+      }
+    },
+    [muatSesi, sedangTransisi, sesiId]
+  );
+
   const tanganiSelesaikanSubtes = useCallback(async () => {
     if (sedangTransisi) return;
     setSedangTransisi(true);
@@ -211,7 +295,7 @@ export function RuangUjianClient({ sesiId }: RuangUjianClientProps) {
     }
 
     try {
-      await fetch("/api/simpan-progres", {
+      const respons = await fetch("/api/simpan-progres", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -222,57 +306,21 @@ export function RuangUjianClient({ sesiId }: RuangUjianClientProps) {
           aksi: "selesaikan_subtes",
         }),
       });
+      const data = await respons.json();
 
-      if (subtesAktif >= 7) {
-        let namaPeserta = "Peserta";
-        let asalSma = "-";
-        try {
-          const infoSesi = localStorage.getItem("sesi_tryout_aktif");
-          if (infoSesi) {
-            const parsed = JSON.parse(infoSesi) as {
-              nama_lengkap?: string;
-              asal_sma?: string;
-            };
-            namaPeserta = parsed.nama_lengkap || namaPeserta;
-            asalSma = parsed.asal_sma || asalSma;
-          }
-        } catch {
-          // Abaikan error localStorage
-        }
+      const statusBaru = { ...statusSubtes, [String(subtesAktif)]: "selesai" };
+      setStatusSubtes(statusBaru);
 
-        const respSelesai = await fetch("/api/selesaikan-ujian", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            sesi_id: sesiId,
-            jawaban_peserta_lokal: jawabanPeserta,
-            nama_lengkap: namaPeserta,
-            asal_sma: asalSma,
-            jumlah_keluar_tab: jumlahKeluarTab,
-          }),
-        });
+      const semuaSelesai =
+        Boolean(data.semua_subtes_selesai) ||
+        [1, 2, 3, 4, 5, 6, 7].every((n) => statusBaru[String(n)] === "selesai");
 
-        if (respSelesai.ok) {
-          const dataHasil = await respSelesai.json();
-          try {
-            localStorage.setItem(
-              `hasil_ujian_${sesiId}`,
-              JSON.stringify({
-                ...dataHasil,
-                nama_lengkap: namaPeserta,
-                asal_sma: asalSma,
-              })
-            );
-          } catch {
-            // Abaikan error localStorage
-          }
-        }
-
-        router.push(`/hasil/${sesiId}`);
+      if (semuaSelesai) {
+        await tanganiSelesaikanSemua();
         return;
       }
 
-      setStatusUjian("istirahat");
+      setStatusUjian("memilih_subtes");
     } finally {
       setSedangTransisi(false);
     }
@@ -280,10 +328,11 @@ export function RuangUjianClient({ sesiId }: RuangUjianClientProps) {
     jawabanPeserta,
     jumlahKeluarTab,
     raguRagu,
-    router,
     sedangTransisi,
     sesiId,
+    statusSubtes,
     subtesAktif,
+    tanganiSelesaikanSemua,
   ]);
 
   const tanganiMulaiBerikutnya = useCallback(async () => {
@@ -405,6 +454,18 @@ export function RuangUjianClient({ sesiId }: RuangUjianClientProps) {
           </button>
         </div>
       </div>
+    );
+  }
+
+  if (statusUjian === "memilih_subtes") {
+    return (
+      <LayarPilihSubtes
+        daftarSubtes={daftarSubtes}
+        statusSubtes={statusSubtes}
+        sedangMemuat={sedangTransisi}
+        onPilihSubtes={tanganiPilihSubtes}
+        onSelesaikanSemua={tanganiSelesaikanSemua}
+      />
     );
   }
 

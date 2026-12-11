@@ -2,7 +2,7 @@
 
 import { useState, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
-import { Eye, EyeOff, Loader2, X, ShieldCheck } from "lucide-react";
+import { Eye, EyeOff, Loader2, X } from "lucide-react";
 
 interface ModalMulaiTryOutProps {
   terbuka: boolean;
@@ -108,19 +108,9 @@ export function ModalMulaiTryOut({
       >
         <div className="mb-5 flex items-start justify-between gap-4">
           <div>
-            <span
-              className="inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold"
-              style={{
-                backgroundColor: "var(--warna-primer-lembut)",
-                color: "var(--warna-primer)",
-              }}
-            >
-              <ShieldCheck className="h-3.5 w-3.5" />
-              Registrasi Peserta
-            </span>
             <h2
               id="judul-modal-mulai"
-              className="mt-2 text-xl font-bold"
+              className="text-xl font-bold"
               style={{ color: "var(--warna-teks-utama)" }}
             >
               Mulai Try Out UTBK-SNBT
